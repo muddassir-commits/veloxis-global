@@ -52,7 +52,7 @@
       "answer": "There is no national fixed rate. In resale, rental and land deals the fee is agreed in writing between the broker and the buyer, seller or tenant, usually as a percentage of the price or linked to rent. On new projects the developer pays the channel partner. Haryana's rules allow 1% of the agreed price, half from each side."
     },
     {
-      "question": "How much is land broker commission in India?",
+      "question": "What is the land broker commission percentage in India?",
       "answer": "Land broker commission is a negotiated percentage of the sale price, with no national rate. It is usually paid by the buyer, the seller or both on registration of the sale deed, sometimes in stages. Agree the rate, payer, stages and the work included, such as title and land-record checks, in writing."
     },
     {
@@ -80,9 +80,9 @@
       "answer": "It is how a brokerage firm and its agent share a commission: the agent keeps 70% and the firm keeps 30% for office, leads, software and support. The term comes mainly from the US; in India firms use many models, from salary plus incentive to a share of each deal."
     },
     {
-      "question": "When does a developer pay a channel partner?",
-      "answer": "At the milestone written in the CP agreement, for example after the buyer has paid a set share of the price or after the agreement for sale is registered. The agreement should also say how buyers are registered to a CP and what happens to commission if a booking is cancelled."
+      "question": "How do you calculate broker commission on a property sale?",
+      "answer": "Multiply the sale price in the deed by the agreed percentage, then add 18% GST if the broker is GST-registered. As an illustrative example only, 1% on a ₹40 lakh plot is ₹40,000 plus ₹7,200 GST. If buyer and seller split the fee, each pays half. Agree the rate and payer in writing first."
     }
   ],
-  "updated": "2026-11-05"
+  "updated": "2026-11-29"
 }
