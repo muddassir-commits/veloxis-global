@@ -1,0 +1,76 @@
+{
+  "title": "Meta Ads Audit Checklist: How to Audit a Meta Ad Account Step by Step",
+  "seoTitle": "Meta Ads Audit Checklist: Audit Your Account Step by Step",
+  "excerpt": "Meta ads audit checklist: check Pixel and Conversions API tracking, account health, structure, creatives and landing pages, and match Meta sales to orders.",
+  "date": "2026-12-02",
+  "category": "Paid Ads",
+  "industry": "ecommerce",
+  "service": "paid-ads",
+  "image": "/images/people/blog/meta-ads-audit-checklist-cover.jpg",
+  "imageAlt": "A brass magnifying glass with a red wooden handle lying on a white surface",
+  "inlineImages": [
+    {
+      "src": "/images/people/blog/meta-ads-audit-checklist-1.jpg",
+      "alt": "A hand writing with a pink pen on a pink clipboard",
+      "beforeHeading": "audit-tracking",
+      "caption": "Work through the checks in order and note each fix in a change log."
+    },
+    {
+      "src": "/images/people/blog/meta-ads-audit-checklist-2.jpg",
+      "alt": "Hands typing on a laptop on a desk with a clipboard, notebook, thermometer and stethoscope",
+      "beforeHeading": "prioritise-fixes"
+    }
+  ],
+  "about": [
+    {
+      "name": "Facebook",
+      "sameAs": "https://en.wikipedia.org/wiki/Facebook"
+    },
+    {
+      "name": "Online advertising",
+      "sameAs": "https://en.wikipedia.org/wiki/Online_advertising"
+    },
+    {
+      "name": "Audit",
+      "sameAs": "https://en.wikipedia.org/wiki/Audit"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How do you audit a Facebook ad account?",
+      "answer": "Work in the order problems cause damage. Check tracking first (Pixel, Conversions API, deduplication and match quality), then account health, billing and access, then campaign structure, audiences, creatives, delivery and the landing page. Finish by comparing Meta's reported purchases with real orders, then fix issues in priority order."
+    },
+    {
+      "question": "What should a Meta ads audit include?",
+      "answer": "A full audit covers conversion tracking, Account Quality and billing, user access, campaign objectives and structure, learning phase status, audiences and exclusions, creative variety and fatigue, policy compliance, the product catalog, the landing page on mobile, and a reconciliation of Meta's reported sales against your store's real, delivered orders."
+    },
+    {
+      "question": "What is the first thing to check in a Meta ads audit?",
+      "answer": "Check tracking first. Use Test events in Events Manager to confirm Purchase fires once per order with the right value and INR currency, and that the Pixel and Conversions API events are deduplicated with matching event names and IDs. If the data is wrong, every later judgement about campaigns and creatives will be wrong too."
+    },
+    {
+      "question": "How often should you audit Meta ads?",
+      "answer": "Run the full audit when you take over an account, before big sale seasons and whenever results drop without an obvious cause. In between, a short weekly check of Account Quality, billing, delivery statuses, creative fatigue and Meta purchases against store orders catches most problems. Re-test tracking after any website or checkout change."
+    },
+    {
+      "question": "What is a good event match quality score on Meta?",
+      "answer": "Meta scores event match quality from 1 to 10 and, in its Conversions API documentation, recommends aiming for 6.0 or higher where possible. You can see the score on your dataset's Overview page in Events Manager. Sending more customer details, such as hashed email and phone number, with each event usually helps."
+    },
+    {
+      "question": "How do I know if my Pixel and Conversions API are double counting?",
+      "answer": "Open the Purchase event in Events Manager and check the Event deduplication tab; Meta shows a warning when the deduplication rate is too low. Deduplication needs the Pixel's eventID to match the Conversions API's event_id, with the same event name. Also compare Meta's purchase count with your store's orders for the same days."
+    },
+    {
+      "question": "Why do Meta ads purchases not match my Shopify orders?",
+      "answer": "Some gap is normal, because Meta credits sales to the day of the ad interaction within its attribution window, while Shopify counts the order date. Large gaps usually mean duplicate or missing Purchase events, a wrong value or currency, or, for Indian stores, COD orders that were later refused or returned."
+    },
+    {
+      "question": "Does a high opportunity score mean my Meta ads are healthy?",
+      "answer": "No. Meta describes opportunity score as a 0 to 100 measure of how optimised your campaigns are, based on recommendations you apply, and says it does not reflect or guarantee actual or future performance. Use its recommendations as suggestions and still check tracking, billing and real orders yourself."
+    },
+    {
+      "question": "Is there a free tool to audit Meta ads?",
+      "answer": "Ads Manager, Events Manager and Account Quality are free and cover most checks. For a quick first pass, the free BrightROAS Meta ads health check reads an Ads Manager CSV export in your browser in about 2 minutes, with no sign-up, and flags creative fatigue, flagged ads, learning-limited ad sets, stalled campaigns and cost overruns."
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+<p><strong>A Meta ads audit checks an ad account in the order problems cause damage: tracking first (Pixel, Conversions API, deduplication, match quality), then account health and billing, campaign structure, audiences, creatives, delivery and the landing page. Fix anything broken at one layer before you judge the layer below it, because bad data makes every later decision wrong.</strong></p>
+<p>This guide is for Indian D2C and e-commerce founders, in-house marketers and small agencies who want to audit a Meta (Facebook and Instagram) ad account themselves, or check the work of whoever runs it. Most checklists that rank for this keyword are written by tool vendors and full of "benchmarks" with no source: a frequency cap here, a CTR target there. This one uses only what Meta's own help and developer pages say, puts the checks in the order you should run them, and adds the things Indian stores need that global checklists skip, such as cash-on-delivery orders and returns to origin (RTO).</p>
+<p><em>Ads Manager menus and Meta's guidance change often. Everything below was checked against Meta's Business Help Center, Meta for Developers and Meta's Transparency Center on 29 November 2026.</em></p>
+
+<h2 id="what-is-a-meta-ads-audit">What is a Meta ads audit?</h2>
+<p><strong>A Meta ads audit is a structured review of an ad account that finds wasted spend, broken tracking and setup mistakes, and turns them into a ranked list of fixes.</strong> It is not a monthly report. A report tells you what happened; an audit tells you whether you can trust those numbers and what to change.</p>
+<p>A good audit answers five questions, in this order:</p>
+<ol>
+  <li>Is Meta receiving the right conversion data, once, with the right value?</li>
+  <li>Is the account healthy: no restrictions, no billing problems, the right people with the right access?</li>
+  <li>Is the structure giving Meta enough data per ad set to learn?</li>
+  <li>Are the audiences, creatives and placements doing their job?</li>
+  <li>Does the landing page deliver on what the ad promised, and do the sales Meta reports match real orders?</li>
+</ol>
+<p>If you only have an hour, do the first two. A beautiful campaign structure is worthless if the Purchase event fires twice or the payment method failed last night.</p>
+
+<h2 id="before-you-start">What do you need before you start an audit?</h2>
+<p><strong>You need view access to the ad account, Events Manager and Business Settings, plus your own order data for the same dates.</strong> Without your store's order export you can't check whether Meta's reported purchases are real.</p>
+<ul>
+  <li><strong>Access:</strong> ask the account owner to add you in Business Settings with at least view access to the ad account, the Pixel or dataset and the Page. Never ask for someone's personal Facebook login.</li>
+  <li><strong>A date range:</strong> pick the last 30 days and the 30 days before it, so you can see trends rather than a single snapshot.</li>
+  <li><strong>Order data:</strong> a Shopify (or other platform) order export for the same dates, with payment method (prepaid or COD) and order status, including cancelled and RTO orders.</li>
+  <li><strong>Your numbers:</strong> average order value and gross margin, so you can work out the cost per purchase the business can afford. Our guide to a <a href="/blog/good-roas-for-ecommerce">good ROAS for e-commerce</a> shows how to calculate a break-even ROAS from your margin.</li>
+  <li><strong>A change log:</strong> a simple sheet where you note every issue, its severity and the fix. You'll use it in the last step.</li>
+</ul>
+
+<h2 id="meta-ads-audit-checklist">The Meta ads audit checklist (copy-ready table)</h2>
+<p><strong>Run these checks top to bottom and mark each one Pass, Fix or Not applicable.</strong> The order matters: each layer depends on the one above it. The sections after the table explain how to check each item and where to find it.</p>
+<table>
+  <thead>
+    <tr><th>#</th><th>Area</th><th>Check</th><th>Where to look</th><th>Fail means</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>1</td><td>Tracking</td><td>Purchase, Add to cart, Initiate checkout and View content fire on the right pages</td><td>Events Manager, Test events</td><td>Meta optimises for the wrong thing or nothing</td></tr>
+    <tr><td>2</td><td>Tracking</td><td>Pixel and Conversions API both send Purchase, with matching event names and event IDs</td><td>Events Manager, Event details, Event deduplication</td><td>Purchases counted twice or lost</td></tr>
+    <tr><td>3</td><td>Tracking</td><td>Purchase sends value and currency (INR)</td><td>Events Manager, event parameters</td><td>ROAS and value optimisation are wrong</td></tr>
+    <tr><td>4</td><td>Tracking</td><td>Event match quality at or above Meta's recommended level; events arrive close to real time</td><td>Events Manager, dataset Overview, Event freshness</td><td>Fewer conversions matched to people who saw ads</td></tr>
+    <tr><td>5</td><td>Tracking</td><td>Domain verified in Business Settings</td><td>Business Settings, Brand safety, Domains</td><td>Weaker control over links and editing on your domain</td></tr>
+    <tr><td>6</td><td>Account health</td><td>No restricted assets or unresolved rejected ads</td><td>Account Quality</td><td>Ads blocked or account at risk</td></tr>
+    <tr><td>7</td><td>Account health</td><td>Payment method works; no spending limit about to be hit</td><td>Billing and payments, Payment settings</td><td>Ads stop without warning</td></tr>
+    <tr><td>8</td><td>Account health</td><td>Only current people and partners have access, with the lowest role they need</td><td>Business Settings, Users and Partners</td><td>Security and ownership risk</td></tr>
+    <tr><td>9</td><td>Structure</td><td>Each campaign has one clear objective; Sales campaigns optimise for Purchase where volume allows</td><td>Ads Manager, campaign settings</td><td>Budget spent on the wrong result</td></tr>
+    <tr><td>10</td><td>Structure</td><td>Few ad sets showing Learning limited; no near-identical ad sets competing</td><td>Delivery column, auction overlap</td><td>Budget split too thin to learn</td></tr>
+    <tr><td>11</td><td>Structure</td><td>Naming convention shows objective, audience and offer</td><td>Ads Manager</td><td>Reports can't be read or compared</td></tr>
+    <tr><td>12</td><td>Audiences</td><td>Buyers excluded from acquisition campaigns where that is the goal; retargeting windows make sense</td><td>Ad set audience settings</td><td>Paying to re-acquire existing customers</td></tr>
+    <tr><td>13</td><td>Creative</td><td>Several materially different creatives per ad set; no Creative limited or Creative fatigue status left unhandled</td><td>Delivery column, ad-level breakdown</td><td>Rising cost per purchase</td></tr>
+    <tr><td>14</td><td>Creative</td><td>Ads and landing pages follow Meta's Advertising Standards</td><td>Transparency Center, rejected ads</td><td>Rejections and account restrictions</td></tr>
+    <tr><td>15</td><td>Delivery</td><td>No ad sets stuck at low or no delivery; no ad volume warnings</td><td>Delivery column, Account Overview</td><td>Budget not spent or spent badly</td></tr>
+    <tr><td>16</td><td>Catalog</td><td>Product catalog is connected, in sync and free of item errors</td><td>Commerce Manager, Catalog diagnostics</td><td>Wrong prices or out-of-stock products in ads</td></tr>
+    <tr><td>17</td><td>Landing page</td><td>The page matches the ad's offer, loads fast on mobile and has a working checkout</td><td>Your site on a phone, mobile data</td><td>Clicks that never become orders</td></tr>
+    <tr><td>18</td><td>Reconciliation</td><td>Meta's reported purchases are compared with real, delivered orders (COD and RTO separated)</td><td>Ads Manager export vs order export</td><td>Scaling campaigns that look profitable but aren't</td></tr>
+  </tbody>
+</table>
+
+<h2 id="audit-tracking">How do you audit Meta Pixel and Conversions API tracking?</h2>
+<p><strong>Check that each key event fires once, on the right page, with the right value, from both the browser Pixel and the Conversions API, and that Meta deduplicates the two.</strong> This is the step most audits rush, and the one that changes everything else.</p>
+<h3>Step 1: Test the events yourself</h3>
+<ol>
+  <li>Open Events Manager, choose your dataset (Pixel), and open the <strong>Test events</strong> tab.</li>
+  <li>Enter your store URL and open it from there. Browse a product, add it to cart, start checkout and, if you can, place a real low-value or test order.</li>
+  <li>Watch each event appear: ViewContent, AddToCart, InitiateCheckout, Purchase. Each should appear once per action, not twice.</li>
+  <li>Open the Purchase event and confirm it carries a <code>value</code> and <code>currency</code> of INR that match the order.</li>
+</ol>
+<p>For server events, Meta's <a href="https://developers.facebook.com/docs/marketing-api/conversions-api/using-the-api" target="_blank" rel="noopener">Conversions API documentation</a> explains that the Test events tool gives you a test code to send with server events so they show in the same window. Remove the test code once you're done.</p>
+<h3>Step 2: Check deduplication</h3>
+<p>If the browser Pixel and the Conversions API both send Purchase, Meta needs to know they are the same order. <a href="https://developers.facebook.com/docs/marketing-api/conversions-api/deduplicate-pixel-and-server-events" target="_blank" rel="noopener">Meta's deduplication guide</a> says the Pixel's <code>eventID</code> must match the Conversions API's <code>event_id</code>, and the event names must match too. In Events Manager, open the Purchase event's details and the <strong>Event deduplication</strong> tab. Meta's <a href="https://developers.facebook.com/docs/marketing-api/conversions-api/verifying-setup" target="_blank" rel="noopener">guide to verifying your setup</a> says a warning appears there when your deduplication rate is too low.</p>
+<h3>Step 3: Check match quality and freshness</h3>
+<p>Event match quality shows how well the customer details you send (such as hashed email or phone) let Meta match an event to a person. Meta's <a href="https://developers.facebook.com/docs/marketing-api/conversions-api/verifying-setup" target="_blank" rel="noopener">verifying setup guide</a> says the score runs from 1 to 10 and recommends aiming for 6.0 or higher where possible. The same page says to send events as close to real time as possible, and shows an <strong>Event freshness</strong> tab with the average delay. A Purchase event that arrives hours late is a common sign of a batch-style integration.</p>
+<h3>Step 4: Verify the domain</h3>
+<p>In Business Settings, go to Brand safety, then Domains, and confirm your store domain shows as verified. Meta's <a href="https://developers.facebook.com/docs/sharing/domain-verification" target="_blank" rel="noopener">domain verification documentation</a> offers three methods (DNS TXT record, meta tag or HTML file upload), and you only need one. On Shopify, the <a href="https://help.shopify.com/en/manual/online-sales-channels/facebook/domain-verification" target="_blank" rel="noopener">Facebook &amp; Instagram channel guide</a> walks through it.</p>
+<p>For Indian stores, add one more check: does Purchase fire for COD orders at the moment the order is placed, and is that what you want Meta to optimise for? A COD order that is later refused still counted as a purchase in Meta. Keep that in mind for the reconciliation step below.</p>
+
+<h2 id="audit-account-health">How do you check Meta ad account health and billing?</h2>
+<p><strong>Open Account Quality, Billing and Business Settings, and confirm nothing is restricted, nothing is about to stop spending and only the right people have access.</strong> These checks take ten minutes and catch the problems that switch ads off overnight.</p>
+<ol>
+  <li><strong>Account Quality:</strong> go to Account Quality (facebook.com/accountquality) and look for restricted assets and rejected ads. Meta's <a href="https://transparency.meta.com/policies/ad-standards/" target="_blank" rel="noopener">Advertising Standards</a> say a restricted account or asset can't be used to advertise, and that you can request a review in Account Quality if you think a decision was wrong.</li>
+  <li><strong>Billing:</strong> in Billing and payments, check the payment method is valid and has no failed charge. Then check whether an account spending limit is set and how close you are to it. Meta's help page <a href="https://www.facebook.com/business/help/141820733085330" target="_blank" rel="noopener">about ad account spending limits</a> explains that ads stop when the limit is reached until it is raised or reset.</li>
+  <li><strong>People and partners:</strong> in Business Settings, list every person and partner with access. Remove former staff and old agencies. Give everyone the lowest role they need.</li>
+  <li><strong>Ownership:</strong> confirm the business owns the ad account, Pixel, Page and catalog, not a freelancer's or agency's Business portfolio. If you ever change agencies, you want to keep the account history.</li>
+</ol>
+
+<h2 id="audit-campaign-structure">How do you audit Meta campaign structure?</h2>
+<p><strong>Check that each campaign has a clear objective and that the budget isn't spread across so many ad sets that none can finish learning.</strong> Structure is about giving Meta enough data in each ad set.</p>
+<p>Meta's <a href="https://www.facebook.com/business/help/112167992830700" target="_blank" rel="noopener">learning phase guide</a> explains that an ad set usually leaves learning once it has had around 50 optimisation events in the week after its last significant edit. If many ad sets show <strong>Learning limited</strong> in the Delivery column, Meta's page <a href="https://www.facebook.com/business/help/269269737396981" target="_blank" rel="noopener">about learning limited</a> suggests the usual fixes: combine ad sets, widen the audience, raise the budget or choose an optimisation event that happens more often. Our guide to <a href="/blog/meta-ads-learning-limited">fixing learning limited</a> covers each one.</p>
+<p>Look for these structure problems:</p>
+<ul>
+  <li><strong>Many small ad sets with near-identical audiences.</strong> Meta's help page on <a href="https://www.facebook.com/business/help/537699989762051" target="_blank" rel="noopener">auction overlap</a> explains that when ad sets from the same account compete for the same people, Meta stops some of them from entering the auction, which can slow delivery.</li>
+  <li><strong>The wrong objective.</strong> A store that wants sales but runs Traffic or Engagement campaigns is buying clicks or likes, not orders.</li>
+  <li><strong>Too many ads.</strong> Meta's page on <a href="https://www.facebook.com/business/help/2720085414702598" target="_blank" rel="noopener">managing ad volume</a> explains that running too many ads at once can mean fewer of them get enough delivery to learn.</li>
+  <li><strong>Frequent edits.</strong> Budgets and creatives changed every day keep resetting learning. Note in your change log how often the account is edited.</li>
+  <li><strong>No naming convention.</strong> A name like "Sales | Prospecting | Broad | Diwali offer | Nov 2026" makes every later report easy to read.</li>
+</ul>
+<p>Advantage+ sales campaigns, where Meta automates audience and placement, are common for stores now. Audit them the same way: is the objective right, is the catalog clean, and are existing customers handled the way you intend?</p>
+
+<h2 id="audit-audiences-creatives">How do you audit audiences and ad creatives?</h2>
+<p><strong>Check that the audiences match each campaign's job and that every ad set has several materially different creatives, with no fatigue warnings left unhandled.</strong></p>
+<h3>Audiences</h3>
+<ul>
+  <li>Prospecting campaigns: are recent buyers excluded if the goal is new customers? If not, note it as a decision to make, not an automatic fix.</li>
+  <li>Retargeting: are the windows (for example, site visitors in the last 7, 14 or 30 days) sensible for how long people take to buy your product?</li>
+  <li>Custom audiences: are customer lists up to date and uploaded with consent? Old lists quietly shrink.</li>
+  <li>Overlap: do two campaigns target the same people with different offers? Shoppers may see conflicting messages.</li>
+</ul>
+<h3>Creatives</h3>
+<ul>
+  <li>Sort ads by spend for the last 30 days. Usually a few ads take most of the budget. Check those first.</li>
+  <li>Look for <strong>Creative limited</strong> or <strong>Creative fatigue</strong> in the Delivery column. Meta's help page <a href="https://www.facebook.com/business/help/1346816142327858" target="_blank" rel="noopener">about creative fatigue</a> explains both statuses and recommends adding a materially different image or video. Our guide to <a href="/blog/meta-ads-creative-fatigue">creative fatigue on Meta ads</a> shows the full check.</li>
+  <li>Check variety: does each ad set have different formats (video, static, carousel) and different angles (problem, proof, offer), or five versions of the same image?</li>
+  <li>Check compliance: before-and-after claims, health claims and personal attribute wording ("Are you overweight?") are common reasons for rejection. Meta's <a href="https://transparency.meta.com/policies/ad-standards/" target="_blank" rel="noopener">Advertising Standards</a> also say review covers the ad's landing page, and that ads can be re-reviewed at any time after they go live.</li>
+</ul>
+
+<h2 id="audit-delivery-landing-page">How do you check delivery, the catalog and the landing page?</h2>
+<p><strong>Check the Delivery column for stuck ad sets, the catalog for errors, and the landing page on a real phone.</strong> Many "Meta problems" are page problems.</p>
+<ol>
+  <li><strong>Delivery:</strong> filter for ad sets that are active but spending little or nothing. Meta's <a href="https://www.facebook.com/business/help/650774041651557" target="_blank" rel="noopener">delivery status guide</a> explains each status. If spend has stopped, our guide to <a href="/blog/meta-ads-not-spending">Meta ads not spending</a> lists the causes in check order.</li>
+  <li><strong>Opportunity score and recommendations:</strong> look at the account's opportunity score and its recommendations, but treat them as suggestions. Meta's own <a href="https://developers.facebook.com/blog/post/2025/11/10/unlock-peak-performance-with-new-opportunity-score-features-in-the-marketing-api/" target="_blank" rel="noopener">developer blog</a> describes it as a 0 to 100 measure of how optimised your campaigns are, and says it does not reflect or guarantee actual or future performance.</li>
+  <li><strong>Catalog:</strong> in Commerce Manager, check the catalog's diagnostics for item errors, and spot-check that prices and stock match your store. Meta's page <a href="https://www.facebook.com/business/help/890714097648074" target="_blank" rel="noopener">about catalogs</a> explains how catalogs feed dynamic and Advantage+ catalog ads.</li>
+  <li><strong>Landing page:</strong> click your top three ads on a phone using mobile data, not office Wi-Fi. Does the page show the product and offer from the ad? Does it load quickly? Can you reach checkout and see COD and UPI options without hunting? Our <a href="/blog/product-page-conversion-rate-optimization">product page conversion guide</a> has a full checklist.</li>
+</ol>
+
+<h2 id="reconcile-meta-with-orders">How do you check Meta's reported sales against real orders?</h2>
+<p><strong>Export purchases from Ads Manager and compare them with your store's orders for the same dates, separating prepaid, COD, cancelled and RTO orders.</strong> Meta and your store will never match exactly, but the size and direction of the gap tells you whether to trust the numbers.</p>
+<p>Some gap is normal. <a href="https://help.shopify.com/en/manual/reports-and-analytics/discrepancies" target="_blank" rel="noopener">Shopify's help page on analytics discrepancies</a> explains that ad platforms and stores count conversions differently. Meta credits a sale to the day of the ad click or view within its attribution window, and those windows have changed: <a href="https://www.jonloomer.com/meta-ads-attribution-2026/" target="_blank" rel="noopener">Jon Loomer's 2026 attribution guide</a>, by an independent Meta ads specialist, reports that in March 2026 Meta started counting only link clicks as click-through. Check which attribution setting your reports use before you compare.</p>
+<table>
+  <thead>
+    <tr><th>What you see</th><th>Most likely cause</th><th>What to check</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Meta shows far more purchases than the store</td><td>Purchase counted twice, or fired on a page reload</td><td>Deduplication tab and Test events</td></tr>
+    <tr><td>Meta shows far fewer purchases than the store</td><td>Conversions API missing or Purchase not firing on some checkouts</td><td>Test a full checkout, including COD and UPI</td></tr>
+    <tr><td>Purchase counts match but revenue doesn't</td><td>Wrong value, currency or tax/shipping handling</td><td>Purchase event parameters</td></tr>
+    <tr><td>Meta ROAS looks good, bank balance doesn't</td><td>High COD refusal or RTO on ad-driven orders</td><td>Delivered orders by payment method</td></tr>
+  </tbody>
+</table>
+<p>For COD-heavy stores, work out ROAS on <em>delivered</em> revenue, not placed orders. Our guide to <a href="/blog/meta-ads-shopify-sales-mismatch">Meta ads and Shopify sales not matching</a> goes through each cause step by step.</p>
+
+<h2 id="prioritise-fixes">How do you prioritise what you found?</h2>
+<p><strong>Fix in three tiers: anything that stops ads or corrupts data first, then structure, then creative and page improvements.</strong> Change one layer at a time so you can tell which fix worked.</p>
+<table>
+  <thead>
+    <tr><th>Priority</th><th>What goes here</th><th>When</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>1. Stop the bleeding</td><td>Restricted assets, failed payments, spending limits, double-counted or missing Purchase events, wrong currency</td><td>Today</td></tr>
+    <tr><td>2. Let Meta learn</td><td>Consolidate ad sets, fix objectives, stop daily edits, handle learning limited</td><td>This week, in one batch</td></tr>
+    <tr><td>3. Improve results</td><td>New creatives, landing page fixes, audience exclusions, catalog clean-up</td><td>Over the next two to four weeks</td></tr>
+  </tbody>
+</table>
+<p>Batch your tier-2 changes into one sitting. Meta's learning phase guide notes that significant edits can restart learning, so ten small changes over ten days do more harm than the same changes made once. Write each change and its date in your change log, then judge results after the ad sets have had time to settle.</p>
+
+<h2 id="how-often-to-audit">How often should you audit Meta ads?</h2>
+<p><strong>Run the full audit when you take over an account, before a big sale season and whenever results drop without an obvious reason; run a short weekly check in between.</strong> Meta doesn't publish an audit schedule, so base it on how much you spend and how often things change.</p>
+<p>A practical rhythm for a small store:</p>
+<ul>
+  <li><strong>Weekly (15 minutes):</strong> Account Quality, billing, the Delivery column, Creative fatigue statuses and Meta purchases against store orders.</li>
+  <li><strong>Monthly:</strong> the tracking checks (Test events, deduplication, match quality) and a review of the top-spending creatives.</li>
+  <li><strong>Before sale seasons</strong> such as Diwali or end-of-season sales: the full checklist, so you don't scale a broken setup.</li>
+  <li><strong>After any site change:</strong> a new theme, checkout app or payment gateway can break the Purchase event. Re-test the same day.</li>
+</ul>
+<p>To make the weekly check faster, try the free <a href="https://brightroas.veloxisglobal.com/check" target="_blank" rel="noopener">BrightROAS Meta ads health check</a>, our Meta ads dashboard. It takes about 2 minutes and needs no sign-up: in Ads Manager go to Reports, then Export, choose CSV with Breakdown set to Day and Level set to Ad for the last 14 to 30 days, and upload the file. You get a health score out of 100 and a list of the problems it found, including creative fatigue, flagged ads, learning-limited ad sets, stalled campaigns and cost overruns. The file is read in your browser and never uploaded. It is not affiliated with Meta, and it doesn't replace the tracking, billing and access checks above, which only Events Manager and Business Settings can show.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+  <li><a href="https://developers.facebook.com/docs/marketing-api/conversions-api/verifying-setup" target="_blank" rel="noopener">Meta for Developers: Conversions API, verifying your setup (event match quality, deduplication, event freshness)</a></li>
+  <li><a href="https://developers.facebook.com/docs/marketing-api/conversions-api/deduplicate-pixel-and-server-events" target="_blank" rel="noopener">Meta for Developers: Handling duplicate Pixel and Conversions API events</a></li>
+  <li><a href="https://developers.facebook.com/docs/marketing-api/conversions-api/using-the-api" target="_blank" rel="noopener">Meta for Developers: Conversions API, using the API (Test events)</a></li>
+  <li><a href="https://developers.facebook.com/docs/sharing/domain-verification" target="_blank" rel="noopener">Meta for Developers: Domain verification</a></li>
+  <li><a href="https://help.shopify.com/en/manual/online-sales-channels/facebook/domain-verification" target="_blank" rel="noopener">Shopify Help Center: Verifying your domain with Facebook &amp; Instagram by Meta</a></li>
+  <li><a href="https://transparency.meta.com/policies/ad-standards/" target="_blank" rel="noopener">Meta Transparency Center: Advertising Standards</a></li>
+  <li><a href="https://www.facebook.com/business/help/141820733085330" target="_blank" rel="noopener">Meta Business Help Center: About ad account spending limits</a></li>
+  <li><a href="https://www.facebook.com/business/help/112167992830700" target="_blank" rel="noopener">Meta Business Help Center: About the learning phase</a></li>
+  <li><a href="https://www.facebook.com/business/help/269269737396981" target="_blank" rel="noopener">Meta Business Help Center: About learning limited</a></li>
+  <li><a href="https://www.facebook.com/business/help/537699989762051" target="_blank" rel="noopener">Meta Business Help Center: Understand auction overlap</a></li>
+  <li><a href="https://www.facebook.com/business/help/2720085414702598" target="_blank" rel="noopener">Meta Business Help Center: About managing ad volume</a></li>
+  <li><a href="https://www.facebook.com/business/help/1346816142327858" target="_blank" rel="noopener">Meta Business Help Center: About creative fatigue recommendations in Meta Ads Manager</a></li>
+  <li><a href="https://www.facebook.com/business/help/650774041651557" target="_blank" rel="noopener">Meta Business Help Center: View campaign, ad set or ad delivery status in Meta Ads Manager</a></li>
+  <li><a href="https://www.facebook.com/business/help/890714097648074" target="_blank" rel="noopener">Meta Business Help Center: About catalogs for products and services</a></li>
+  <li><a href="https://developers.facebook.com/blog/post/2025/11/10/unlock-peak-performance-with-new-opportunity-score-features-in-the-marketing-api/" target="_blank" rel="noopener">Meta for Developers blog: Opportunity score features in the Marketing API (November 2025)</a></li>
+  <li><a href="https://help.shopify.com/en/manual/reports-and-analytics/discrepancies" target="_blank" rel="noopener">Shopify Help Center: Analytics discrepancies</a></li>
+  <li><a href="https://www.jonloomer.com/meta-ads-attribution-2026/" target="_blank" rel="noopener">Jon Loomer Digital: How Meta Ads attribution works in 2026</a></li>
+</ul>
+
+<p>Want a second pair of eyes? Our <a href="/services/paid-ads">Meta and Google ads team</a> and <a href="/services/ecommerce-marketing">e-commerce marketing service</a> start every engagement with this kind of audit, and you keep full ownership of your ad accounts. See how we work with <a href="/industries/ecommerce">e-commerce and D2C brands</a>, or <a href="/free-audit">book a free audit</a> and we'll walk through your account with you.</p>
