@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     template: '%s | Veloxis Global',
   },
   applicationName: 'Veloxis Global',
-  openGraph: { siteName: 'Veloxis Global', locale: 'en_IN', type: 'website', images: [DEFAULT_OG_IMAGE] },
+  openGraph: { siteName: 'Veloxis Global', locale: 'en_US', type: 'website', images: [DEFAULT_OG_IMAGE] },
   twitter: { card: 'summary_large_image' },
   icons: {
     icon: [
@@ -48,7 +48,7 @@ export default function RootLayout({
   // hoists it and Next also kept the original tag), so it is requested through React's preload() API.
   preload('/fonts/PlusJakartaSans.woff2', { as: 'font', type: 'font/woff2', crossOrigin: 'anonymous' });
   return (
-    <html lang="en-IN" className="scroll-smooth">
+    <html lang="en" className="scroll-smooth">
       <head>
         <meta name="google-site-verification" content={process.env.NEXT_PUBLIC_GSC_TOKEN || "CVRVYJuDB29ung6LskjcSWvfZwi1q4L4b21cJxpbcX8"} />
         <SchemaMarkup schema={getSiteGraph()} />

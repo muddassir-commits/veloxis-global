@@ -60,6 +60,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/playbooks',
     '/case-studies',
     '/free-audit',
+    '/partners/agencies',
     '/real-estate-lead-system',
     '/about',
     '/contact',
