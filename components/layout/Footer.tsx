@@ -64,6 +64,7 @@ const footerColumns = [
 
 // One compact line so the real estate sub-pages and city pages stay linked from every page.
 const moreLinks = [
+  { label: 'For Agencies (White-label)', href: '/partners/agencies' },
   { label: 'Real Estate Lead System', href: '/real-estate-lead-system' },
   { label: 'Channel Partners', href: '/channel-partners' },
   { label: 'NRI Buyer Campaigns', href: '/industries/real-estate/nri-buyers' },

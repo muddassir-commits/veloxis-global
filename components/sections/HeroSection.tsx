@@ -97,6 +97,17 @@ export const HeroSection: React.FC = () => {
             </Link>
           </p>
 
+          <p className="text-sm text-white/70 mb-6">
+            Run a marketing agency?{' '}
+            <Link
+              href="/partners/agencies"
+              data-cta="hero_agency_partner"
+              className="font-bold text-white underline decoration-white/40 underline-offset-4 hover:decoration-emerald-400 hover:text-emerald-400 transition-colors"
+            >
+              Use us as your white-label ads and tracking partner
+            </Link>
+          </p>
+
           <div className="hero-fade-in flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-white/70" style={{ animationDelay: '0.35s' }}>
             {['Google certified team', 'Your ad accounts, your data', 'Month-to-month, no lock-in'].map((t) => (
               <div key={t} className="flex items-center gap-1.5">

@@ -51,7 +51,7 @@ export function constructMetadata({
       url,
       siteName: 'Veloxis Global',
       images: [{ url: ogImage, width: ogImageWidth, height: ogImageHeight, alt: title }],
-      locale: 'en_IN',
+      locale: 'en_US',
       type: ogType,
       ...(ogType === 'article' ? { publishedTime, modifiedTime, authors: [`${SITE_URL}/about`] } : {}),
     },
@@ -68,10 +68,16 @@ export function constructMetadata({
 // docs/SEO.md — keep one primary intent per page.
 export const pageMeta = {
   home: {
-    title: 'E-commerce & D2C Marketing Agency in India | Veloxis Global',
+    title: 'E-commerce & D2C Marketing Agency | Veloxis Global',
     description:
       'Performance marketing for e-commerce and D2C brands: Meta and Google ads, Shopify stores, CRO, email and WhatsApp. Judged on orders, not clicks. Free audit.',
     path: '/',
+  },
+  agencies: {
+    title: 'White-Label Google Ads & Meta Ads Partner | Veloxis Global',
+    description:
+      'White-label Google Ads, Meta Ads, tracking and reporting for marketing agencies in the US, UK, Canada and Australia. Month to month. Free sample audit.',
+    path: '/partners/agencies',
   },
   industries: {
     title: 'Industries: E-commerce, Local & Real Estate | Veloxis Global',
