@@ -1,6 +1,7 @@
 {
   "about": "Topic backlog for the daily blog writer (scripts/blog/WRITER.md). The writer takes the first topic with status 'todo', researches what ranks now, writes the post, and sets status to 'done' with the slug and date. Keep at least 10 'todo' topics; add new ones at the end with the same fields. Volumes are from our Sep 2026 keyword research (memory keyword-research) where known, otherwise null: never invent one. Competitor URLs are what ranked when the topic was added (5 Nov 2026); re-check them at write time.",
   "rules": [
+    "International audience (owner, 29 Nov 2026): topics marked audience 'international' are written for US, UK, Canada and Australia readers: US English, dollar examples only when sourced, no India-only assumptions. They take priority over the older mix order until used.",
     "Mix: e-commerce and D2C first since 10 Nov 2026. Queue order is two e-commerce topics, then one AI, local or real estate topic; keep that order when adding topics.",
     "Every topic has an industry (ecommerce, local-business, real-estate or general for AI topics). The post.json of the finished post must carry the same value.",
     "No invented numbers, results, clients or testimonials. Every figure needs a cited source in the post.",
@@ -368,6 +369,114 @@
       ],
       "status": "done",
       "date": "2026-11-24"
+    },
+    {
+      "slug": "white-label-google-ads-management",
+      "industry": "general",
+      "keyword": "white label google ads management",
+      "volume": null,
+      "intent": "informational",
+      "question": "How does an agency set up white-label Google Ads management with an outside partner?",
+      "category": "Paid Ads",
+      "service": "paid-ads",
+      "competitors": [],
+      "gaps": "Access setup, ownership, reporting rhythm, NDA points and a handover checklist.",
+      "internalLinks": [
+        "/partners/agencies",
+        "/services/paid-ads"
+      ],
+      "audience": "international",
+      "status": "todo"
+    },
+    {
+      "slug": "google-ads-conversion-tracking-shopify",
+      "industry": "ecommerce",
+      "keyword": "shopify google ads conversion tracking",
+      "volume": null,
+      "intent": "informational",
+      "question": "How do you set up and test Google Ads conversion tracking on a Shopify store?",
+      "category": "Paid Ads",
+      "service": "paid-ads",
+      "competitors": [],
+      "gaps": "Exact menu paths, test purchase check, duplicate conversion fixes.",
+      "internalLinks": [
+        "/industries/ecommerce",
+        "/services/paid-ads"
+      ],
+      "audience": "international",
+      "status": "todo"
+    },
+    {
+      "slug": "google-merchant-center-suspension-fix",
+      "industry": "ecommerce",
+      "keyword": "google merchant center suspended",
+      "volume": null,
+      "intent": "informational",
+      "question": "How do you fix a suspended Google Merchant Center account and request a review?",
+      "category": "Paid Ads",
+      "service": "paid-ads",
+      "competitors": [],
+      "gaps": "Check order by suspension reason with official policy links.",
+      "internalLinks": [
+        "/industries/ecommerce",
+        "/services/paid-ads"
+      ],
+      "audience": "international",
+      "status": "todo"
+    },
+    {
+      "slug": "google-ads-search-terms-report",
+      "industry": "general",
+      "keyword": "google ads search terms report",
+      "volume": null,
+      "intent": "informational",
+      "question": "How do you review the search terms report and add negative keywords each week?",
+      "category": "Paid Ads",
+      "service": "paid-ads",
+      "competitors": [],
+      "gaps": "Weekly routine, decision table, shared negative lists.",
+      "internalLinks": [
+        "/partners/agencies",
+        "/services/paid-ads"
+      ],
+      "audience": "international",
+      "status": "todo"
+    },
+    {
+      "slug": "server-side-tracking-google-tag-manager",
+      "industry": "ecommerce",
+      "keyword": "server side tracking google tag manager",
+      "volume": null,
+      "intent": "informational",
+      "question": "How do you set up server-side tracking with Google Tag Manager?",
+      "category": "Guides",
+      "service": "paid-ads",
+      "competitors": [],
+      "gaps": "Cost sources, setup steps, testing and consent notes.",
+      "internalLinks": [
+        "/industries/ecommerce",
+        "/services/paid-ads"
+      ],
+      "audience": "international",
+      "status": "todo"
+    },
+    {
+      "slug": "ppc-client-report-template",
+      "industry": "general",
+      "keyword": "ppc client report template",
+      "volume": null,
+      "intent": "informational",
+      "question": "What should a monthly PPC report to a client contain?",
+      "category": "Paid Ads",
+      "service": "paid-ads",
+      "competitors": [],
+      "gaps": "Copy-ready template and what to leave out.",
+      "internalLinks": [
+        "/partners/agencies",
+        "/services/paid-ads"
+      ],
+      "audience": "international",
+      "status": "todo"
     },
     {
       "slug": "meta-ads-for-ecommerce-india",
