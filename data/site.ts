@@ -12,8 +12,8 @@ export const siteData = {
   // City we are based in (no street address: service-area business).
   baseCity: "Noida",
   areaServed: ["Noida", "Greater Noida", "Delhi NCR", "Lucknow", "Kanpur"],
-  // Countries we take work from (schema areaServed). Local businesses and online brands in the UK and US are served remotely.
-  countriesServed: ["India", "United States", "United Kingdom"],
+  // Countries we take work from (schema areaServed). Agencies, local businesses and online brands abroad are served remotely (international focus from 1 Dec 2026).
+  countriesServed: ["India", "United States", "United Kingdom", "Canada", "Australia", "United Arab Emirates"],
   // Legal venue referenced in the Terms of Service.
   jurisdiction: "Kanpur, Uttar Pradesh",
   // One definition used everywhere AI tools and search engines read about us (schema, llms.txt, About).

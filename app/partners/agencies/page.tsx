@@ -11,13 +11,15 @@ import { constructMetadata, pageMeta, SITE_URL } from '../../../lib/seo-config';
 // White-label partner offer for marketing agencies (29 Nov 2026). US English on this page.
 export const metadata: Metadata = constructMetadata(pageMeta.agencies);
 
-const services = [
-  { title: 'Google Ads management', desc: 'Search, Performance Max and app campaigns: setup, search term reviews, negative keywords, budget pacing and weekly changes.' },
-  { title: 'Meta Ads management', desc: 'Campaign setup on Facebook and Instagram, creative testing plans, audiences and weekly optimization.' },
-  { title: 'Tracking and analytics', desc: 'Google Tag Manager, GA4, conversion tracking, Meta Pixel and Conversions API, tested before spend goes up.' },
-  { title: 'Reports under your brand', desc: 'Plain-English reports with your logo: what was spent, what it produced, what changed and what is next.' },
-  { title: 'Landing pages', desc: 'Fast, focused pages for the campaigns, so clicks have somewhere useful to go.' },
-  { title: 'Account audits', desc: 'A second pair of eyes on an account before a client call or a pitch.' },
+const services: { title: string; href: string; desc: string }[] = [
+  { title: 'Google Ads management', href: '/services/paid-ads', desc: 'Search, Performance Max and app campaigns: setup, search term reviews, negative keywords, budget pacing and weekly changes.' },
+  { title: 'Meta Ads management', href: '/services/paid-ads', desc: 'Campaign setup on Facebook and Instagram, creative testing plans, audiences and weekly optimization.' },
+  { title: 'Tracking and analytics', href: '/services/conversion-rate-optimization', desc: 'Google Tag Manager, GA4, conversion tracking, Meta Pixel and Conversions API, tested before spend goes up.' },
+  { title: 'Reports under your brand', href: '', desc: 'Plain-English reports with your logo: what was spent, what it produced, what changed and what is next.' },
+  { title: 'Landing pages', href: '/services/high-converting-landing-pages', desc: 'Fast, focused pages for the campaigns, so clicks have somewhere useful to go.' },
+  { title: 'Account audits', href: '/tools/website-audit', desc: 'A second pair of eyes on an account before a client call or a pitch.' },
+  { title: 'WhatsApp and AI automation', href: '/services/ai-automation', desc: 'Instant replies to new leads, follow-up reminders and simple AI assistants that hand hot leads to your team.' },
+  { title: 'Social media management', href: '/services/social-media-marketing', desc: 'Content calendars, posting and community replies for client pages, under your brand.' },
 ];
 
 const steps = [
@@ -30,6 +32,7 @@ const faqs = [
   { question: 'Will you contact our clients?', answer: 'No. We work behind your agency. We do not contact your clients, pitch them or name them in our marketing.' },
   { question: 'Who owns the ad accounts and data?', answer: 'Your agency or your client. We ask for partner or user access, which you can remove at any time. Ad spend is paid directly to Google and Meta.' },
   { question: 'Where is your team, and when are you online?', answer: 'We are based in India and plan calls for US mornings (Eastern Time). We send written updates you can read at the start of your day.' },
+  { question: 'Which countries do you work with?', answer: 'Agencies in the United States, the United Kingdom, Canada and Australia, and brands in the UAE and India. All work is remote, in English, with written updates.' },
   { question: 'What does it cost?', answer: 'A fixed monthly quote per client account, based on platforms and workload. No long contract.' },
   { question: 'Will you sign an NDA?', answer: 'Yes. We are happy to sign your non-disclosure agreement before you share access.' },
   { question: 'What proof can you show?', answer: 'Our anonymized case studies are on the Case Studies page. The sample audit lets you judge the quality of the work before you pay.' },
@@ -81,7 +84,9 @@ export default function AgencyPartnerPage() {
           <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {services.map((s) => (
               <li key={s.title} className="border border-slate-200 rounded-xl p-6 bg-slate-50">
-                <h3 className="font-bold text-slate-900 text-lg mb-2">{s.title}</h3>
+                <h3 className="font-bold text-slate-900 text-lg mb-2">
+                  {s.href ? <a className="hover:text-blue-700 underline-offset-4 hover:underline" href={s.href}>{s.title}</a> : s.title}
+                </h3>
                 <p className="text-sm text-slate-600 leading-relaxed">{s.desc}</p>
               </li>
             ))}

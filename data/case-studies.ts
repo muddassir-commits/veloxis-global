@@ -62,7 +62,7 @@ export const caseStudies: CaseStudy[] = [
     slug: 'clinic-google-ads-competitor-names-wasted-spend',
     category: 'clinics',
     title: 'Why an Ayurveda clinic’s Google Ads kept paying for other clinics’ names',
-    seoTitle: 'Clinic Google Ads Case Study: Stop Paying for Competitor Searches',
+    seoTitle: 'Clinic Google Ads: Stop Paying for Competitor Searches',
     metaDescription:
       'An Ayurveda clinic in Delhi was paying for searches of other clinics and doctors. How a 133-word block list and keyword clean-up fixed it, with screenshots.',
     client: 'An Ayurveda hospital and wellness clinic',
@@ -110,7 +110,7 @@ export const caseStudies: CaseStudy[] = [
     slug: 'google-ads-auto-apply-recommendations-clinic',
     category: 'clinics',
     title: 'Google’s auto-apply added 365 keywords to a clinic’s account without anyone noticing',
-    seoTitle: 'Google Ads Auto-Apply Recommendations: Should You Turn Them Off?',
+    seoTitle: 'Google Ads Auto-Apply: Should You Turn It Off?',
     metaDescription:
       'All 21 auto-apply recommendation types were on in a clinic’s Google Ads account and Google had added 365 keywords. What we turned off and why.',
     client: 'An Ayurveda hospital and wellness clinic',
@@ -152,7 +152,7 @@ export const caseStudies: CaseStudy[] = [
     slug: 'clinic-google-ads-display-network-night-ads',
     category: 'clinics',
     title: '343 clicks, 0 patients: the Display Network and midnight ads draining a clinic’s budget',
-    seoTitle: 'Clinic Google Ads: Display Network, Ad Schedule and Location Fixes',
+    seoTitle: 'Clinic Google Ads: Display, Ad Schedule and Location Fixes',
     metaDescription:
       'A clinic’s Search campaigns were also running on Display sites, at night and outside the city. 343 Display clicks gave 0 conversions. The settings we changed.',
     client: 'An Ayurveda hospital and wellness clinic',
@@ -198,7 +198,7 @@ export const caseStudies: CaseStudy[] = [
     slug: 'clinic-call-tracking-fake-conversions',
     category: 'clinics',
     title: '105 ad calls, 2 bookings: what a clinic’s call list revealed about its Google Ads “conversions”',
-    seoTitle: 'Google Ads Call Conversions for Clinics: Count Real Patients, Not Rings',
+    seoTitle: 'Google Ads Call Conversions: Count Patients, Not Rings',
     metaDescription:
       'A clinic’s Google Ads showed dozens of call conversions, but the call list told another story. How we matched calls to real enquiries and fixed what counts.',
     client: 'An Ayurveda hospital and wellness clinic',
@@ -242,7 +242,7 @@ export const caseStudies: CaseStudy[] = [
     slug: 'google-ads-launch-new-wellness-centre',
     category: 'clinics',
     title: 'Launching Google Ads for a new wellness centre in Shillong: the full build',
-    seoTitle: 'Google Ads Setup for a Wellness Centre: Keywords, Negatives, Assets',
+    seoTitle: 'Google Ads Setup for a Wellness Centre: The Full Build',
     metaDescription:
       'A new Ayurveda wellness centre in Meghalaya: 24 keywords, 28 negatives, 15 headlines, 4 sitelinks and 6 callouts, rated Excellent ad strength on launch day.',
     client: 'A new Ayurveda and Siddha wellness centre',
@@ -373,7 +373,7 @@ export const caseStudies: CaseStudy[] = [
     slug: 'sitemap-fix-indexed-pages-search-console',
     category: 'app-marketing',
     title: 'From a 44-URL sitemap to 189 indexed pages: the fix for “Service Not Found”',
-    seoTitle: 'Search Console Indexing Case Study: 189 Pages Indexed After a Sitemap Fix',
+    seoTitle: 'Sitemap Fix Case Study: 189 Pages Indexed in Search Console',
     metaDescription:
       'A services website listed 44 URLs in its sitemap and its service pages showed “Service Not Found”. After the fix Search Console reported 189 indexed pages.',
     client: 'A home-services marketplace app (its website)',

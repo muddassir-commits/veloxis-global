@@ -108,7 +108,7 @@ export default function AboutPage() {
               <Link href="/industries/ecommerce" className="font-semibold text-royal-blue hover:underline">e-commerce and D2C brands</Link>,{' '}
               <Link href="/industries/local-business" className="font-semibold text-royal-blue hover:underline">local businesses and clinics</Link>{' '}
               and <Link href="/industries/real-estate" className="font-semibold text-royal-blue hover:underline">real estate developers and brokers</Link>{' '}
-              across Noida, Greater Noida, the wider Delhi NCR, Lucknow and Kanpur, and with online brands elsewhere in India and abroad.
+              across Noida, Greater Noida, the wider Delhi NCR, Lucknow and Kanpur, and remotely with agencies and online brands in the US, the UK, Canada, Australia and the UAE.
             </p>
           </div>
 

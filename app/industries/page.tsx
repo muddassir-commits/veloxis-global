@@ -33,7 +33,7 @@ const faqs = [
   {
     question: 'Do you work with businesses outside India?',
     answer:
-      'Yes. We are based in Noida and work remotely with online brands and local businesses in the UK and the US as well as across India.',
+      'Yes. We are based in Noida and work remotely with agencies, online brands and local businesses in the US, the UK, Canada, Australia and the UAE, as well as across India.',
   },
   {
     question: 'My business is not in these industries. Can you still help?',
