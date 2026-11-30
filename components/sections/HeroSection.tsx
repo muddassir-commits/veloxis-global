@@ -97,6 +97,17 @@ export const HeroSection: React.FC = () => {
             </Link>
           </p>
 
+          <p className="text-sm text-white/70 mb-4">
+            Want to see the work first?{' '}
+            <Link
+              href="/case-studies"
+              data-cta="hero_case_studies"
+              className="font-bold text-white underline decoration-white/40 underline-offset-4 hover:decoration-emerald-400 hover:text-emerald-400 transition-colors"
+            >
+              Read our case studies, with screenshots
+            </Link>
+          </p>
+
           <p className="text-sm text-white/70 mb-6">
             Run a marketing agency?{' '}
             <Link
