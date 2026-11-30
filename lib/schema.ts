@@ -59,7 +59,7 @@ export const getSiteGraph = () => ({
         telephone: siteData.phoneRaw,
         email: siteData.email,
         contactType: 'sales',
-        areaServed: ['IN', 'US', 'GB'],
+        areaServed: ['US', 'GB', 'CA', 'AU', 'AE', 'IN'],
         availableLanguage: ['en', 'hi'],
       },
     },

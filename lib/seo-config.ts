@@ -148,7 +148,7 @@ export const pageMeta = {
   caseStudies: {
     title: 'Case Studies: Google Ads, Meta Ads, SEO & Automation Results',
     description:
-      'Real case studies with screenshots: clinic Google Ads clean-ups, app-install campaigns, SEO indexing fixes and WhatsApp automation. Client names hidden, numbers shown.',
+      'Real case studies with screenshots: clinic Google Ads clean-ups, app-install campaigns, SEO indexing fixes and WhatsApp automation. Client names hidden.',
     path: '/case-studies',
   },
   freeAudit: {

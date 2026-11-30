@@ -50,8 +50,9 @@ const decode = (s = '') => s.replace(/&amp;/g, '&').replace(/&#x27;|&#39;/g, "'"
     // FAQs: every page shows 7–9 questions with answers visible in the HTML.
     const faqQs = (body.match(/<dt>/g) || []).length;
     const faqAs = (body.match(/<dd[ >]/g) || []).length;
-    if (faqQs < 7) problems.push(`${path}: only ${faqQs} visible FAQs`);
-    if (faqQs !== faqAs) problems.push(`${path}: ${faqQs} FAQ questions but ${faqAs} answers`);
+    // Case studies have no FAQ block; their dt/dd is the client facts box.
+    if (path.startsWith('/case-studies')) { /* skip FAQ checks */ } else if (faqQs < 7) problems.push(`${path}: only ${faqQs} visible FAQs`);
+    if (!path.startsWith('/case-studies') && faqQs !== faqAs) problems.push(`${path}: ${faqQs} FAQ questions but ${faqAs} answers`);
     const faqSchema = [...h.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
       .map((m) => { try { return JSON.parse(m[1]); } catch { return {}; } })
       .find((j) => j['@type'] === 'FAQPage');
