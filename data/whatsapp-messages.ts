@@ -468,6 +468,10 @@ export const BLOG_MESSAGES: Record<string, { ref: string; message: string }> = {
     ref: 'blog-meta-not-spending',
     message: 'I read your guide on Meta ads not spending. My ads show active but are hardly spending. Can you help me find what is blocking them?',
   },
+  'white-label-google-ads-management': {
+    ref: 'blog-white-label-gads',
+    message: 'I read your guide on white label Google Ads management. My agency has clients who want Google Ads and I am looking for a partner to run them. Can we talk?',
+  },
   'meta-ads-client-reporting': {
     ref: 'blog-meta-client-report',
     message: 'I read your guide on Meta ads client reports. I run Meta ads for a few clients and want clearer reports they trust. Can you help me set this up?',

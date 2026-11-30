@@ -1,0 +1,76 @@
+{
+  "title": "White Label Google Ads Management: Setup, Access and Handover Guide",
+  "seoTitle": "White Label Google Ads Management: Setup and Checklist",
+  "excerpt": "Set up white label Google Ads management: who owns the account, partner access levels, Google's third-party rules, NDA clauses and a handover checklist.",
+  "date": "2026-12-03",
+  "category": "Paid Ads",
+  "industry": "general",
+  "service": "paid-ads",
+  "image": "/images/people/blog/white-label-google-ads-management-cover.jpg",
+  "imageAlt": "Two people shaking hands across a wooden boardroom table, one in a dark suit jacket and one in a grey sweater",
+  "inlineImages": [
+    {
+      "src": "/images/people/blog/white-label-google-ads-management-2.jpg",
+      "alt": "An empty, bright meeting room with a long white table, black chairs and tall windows",
+      "beforeHeading": "how-to-give-access",
+      "caption": "Give a partner the lowest access that lets them do the work, and keep admin rights on your side."
+    },
+    {
+      "src": "/images/people/blog/white-label-google-ads-management-1.jpg",
+      "alt": "Hands typing on a laptop showing a line chart and pie chart, next to a cup of black coffee and cookies",
+      "beforeHeading": "reporting-rhythm"
+    }
+  ],
+  "about": [
+    {
+      "name": "Google Ads",
+      "sameAs": "https://en.wikipedia.org/wiki/Google_Ads"
+    },
+    {
+      "name": "White-label product",
+      "sameAs": "https://en.wikipedia.org/wiki/White-label_product"
+    },
+    {
+      "name": "Non-disclosure agreement",
+      "sameAs": "https://en.wikipedia.org/wiki/Non-disclosure_agreement"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is white label Google Ads management?",
+      "answer": "It is an arrangement where an outside team runs Google Ads for your agency's clients while you keep the client relationship, branding and billing. The partner builds and optimizes campaigns and drafts reports, and you send those reports under your own logo. The client deals only with your agency."
+    },
+    {
+      "question": "Who should own the Google Ads account in a white label setup?",
+      "answer": "The end client or your agency should own it, never the white label partner. The client creates the account and pays Google directly, your manager account links to it and holds ownership if needed, and the partner works through access you can remove. That way the history and data stay with you if the partnership ends."
+    },
+    {
+      "question": "What access level should a white label Google Ads partner get?",
+      "answer": "Standard access is right for most partners. Google says Standard users can edit campaigns but cannot add users, change access levels or manage manager account links. Keep Admin access for the client and your agency, and add Google Analytics or other product links yourself, because Standard users cannot add them."
+    },
+    {
+      "question": "How do I link a client's Google Ads account to a manager account?",
+      "answer": "In the manager account, open the Accounts icon, choose Sub-account settings, click the plus button, select Link existing account, enter the customer ID and send the request. An admin on the client account then opens Admin, Access and security, the Managers tab, and accepts the request."
+    },
+    {
+      "question": "Does Google allow white label Google Ads management?",
+      "answer": "Yes. Google's third-party policy covers anyone who buys or manages Google ads for others. It requires honesty about costs and results, a separate account for each end advertiser, written disclosure of management fees, account-level cost reporting and giving clients their customer IDs when they ask."
+    },
+    {
+      "question": "Do I have to tell clients about my management fee?",
+      "answer": "Yes, if you charge a management fee separate from Google Ads costs. Google's transparency requirements say you must tell new customers in writing before their first purchase and show the fee on invoices. Performance reports must show the amount Google charged without your fees."
+    },
+    {
+      "question": "What should a white label Google Ads contract include?",
+      "answer": "Include the scope for each account, account and data ownership, the access level, an NDA, a non-solicitation clause, data protection terms, which changes need your approval, the reporting schedule, the notice period and the handover steps. Ask a lawyer in your country to review it before you sign."
+    },
+    {
+      "question": "How often should a white label partner report to my agency?",
+      "answer": "A short written update every week and a client-ready report every month suit most agencies. The weekly update covers spend, conversions, changes, problems and decisions needed. Urgent issues such as disapproved ads, suspensions or broken tracking should reach you the same working day."
+    },
+    {
+      "question": "How do I end a white label Google Ads partnership safely?",
+      "answer": "Get a final report, change log and list of running tests, export any scripts or rules the partner built, hold a handover call, then remove the partner's users, unlink their manager account and confirm ownership and billing are still yours or the client's."
+    }
+  ]
+}
