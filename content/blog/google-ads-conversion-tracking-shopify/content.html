@@ -1,0 +1,155 @@
+<p><strong>To set up Google Ads conversion tracking on Shopify, install Google's Google &amp; YouTube app, connect your Google Ads account, confirm the Purchase event, and turn on enhanced conversions. Then make Purchase your only primary conversion, remove old Google tags from your theme and customer events, and confirm a test order in Tag Assistant and Google Ads.</strong></p>
+<p>This guide is for Shopify store owners and marketers in the US, UK, Canada and Australia who run, or are about to run, Google Ads and want every sale counted once, with the right order value. It walks through the setup step by step with the exact menu names, shows how to test it with a real order, explains what each conversion status in Google Ads means, and covers the two problems that break most Shopify setups: duplicate purchases and add-to-cart events that end up steering your bids.</p>
+<p>Most pages that rank for this keyword were written before Shopify moved the Thank you and Order status pages to its new checkout, so they still tell you to paste code into "Additional scripts". That route no longer works for most stores. Every step below links to Google's or Shopify's own help pages, which we checked on 1 December 2026. Menu labels change often; if one differs in your account, look for the closest match.</p>
+
+<h2 id="which-method">Which way should you track Google Ads conversions on Shopify?</h2>
+<p><strong>For most stores, use the Google &amp; YouTube app.</strong> <a href="https://support.google.com/google-ads/answer/13494537" target="_blank" rel="noopener">Google's help page for Shopify</a> calls it the easiest way to set up conversion tracking, and it sends purchase data from Shopify's checkout without you editing any code. The other two methods still have a place, but only for specific needs.</p>
+<table>
+  <thead>
+    <tr><th>Method</th><th>Best for</th><th>Watch out for</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Google &amp; YouTube app (recommended)</td><td>Single store, one Google Ads account, Merchant Center feed from Shopify</td><td>It links one Google Ads account directly; it suggests Add to cart and Begin checkout as default conversions too</td></tr>
+    <tr><td>App with a custom conversion ID and label</td><td>A second Google Ads account, or an account you lack admin access to</td><td>You copy the <code>AW-ID/LABEL</code> string from Google Ads by hand, so a typo means no data</td></tr>
+    <tr><td>Google Tag Manager or a custom pixel</td><td>Stores with an analyst who needs full control or server-side tagging</td><td>Easy to double count if the app is also tracking; more to maintain</td></tr>
+  </tbody>
+</table>
+<p>The rule that matters most: pick one method for each conversion. If the app tracks purchases, nothing else should send a Google Ads purchase for the same order. Running both is the most common reason a store sees two conversions for one sale.</p>
+
+<h2 id="before-you-start">What do you need before you start?</h2>
+<p><strong>You need admin access to Shopify and to the Google Ads account.</strong> Gather these first so you do not get stuck halfway:</p>
+<ul>
+  <li><strong>Shopify:</strong> owner or staff access with permission to install apps and edit settings.</li>
+  <li><strong>Google account:</strong> the one that has admin access to your Google Ads account (and to Merchant Center, if you will connect your product feed in the same app).</li>
+  <li><strong>A list of what already tracks sales:</strong> any Google Ads, Google Analytics or Tag Manager code someone added in the past, plus apps that add tracking. You will remove the Google Ads ones later.</li>
+  <li><strong>A cookie banner decision:</strong> if you sell to visitors in regions that require consent, set up Shopify's customer privacy banner or a privacy app first (see the consent section below).</li>
+</ul>
+<p>If you are also building the product feed for Shopping ads, our guide to <a href="/blog/google-shopping-ads-india">setting up Google Shopping ads</a> covers Merchant Center step by step.</p>
+
+<h2 id="setup-steps">How do you set up Google Ads conversion tracking with the Google &amp; YouTube app?</h2>
+<p><strong>Install the app, connect Google Ads, review the Shopify events, confirm the Google tag, and finish setup.</strong> These steps follow <a href="https://support.google.com/google-ads/answer/13494537" target="_blank" rel="noopener">Google's setup guide for the app</a>:</p>
+<ol>
+  <li><strong>Install the app.</strong> In Shopify admin, search for "Google &amp; YouTube", open it in the Shopify App Store, install it and approve the permissions.</li>
+  <li><strong>Connect your Google account.</strong> Sign in with the Google account that owns or administers your Google Ads account.</li>
+  <li><strong>Start conversion setup.</strong> In the section titled "Just want to set up Google Ads conversion measurement?", click <strong>Get started</strong>.</li>
+  <li><strong>Pick the Google Ads account.</strong> Under the Google account section, select your Google Ads account and click <strong>Connect</strong>. (Choose <strong>Skip account connection</strong> only if you need a custom conversion ID, covered below.)</li>
+  <li><strong>Review "Measure conversions".</strong> The app lists Shopify events and where each one is sent. Purchase, Add to cart and Checkout started are the suggested defaults. Click <strong>Manage</strong> and the pencil icon next to an event to change it: create a new conversion action, pick an existing one, or stop measuring it in that account. Click <strong>Save</strong>, then <strong>Confirm</strong>.</li>
+  <li><strong>Turn on enhanced conversions</strong> when prompted (details in the next section).</li>
+  <li><strong>Confirm the Google tags.</strong> Check the listed tag IDs match your account. Click <strong>Add Google tag</strong> only if you need to send data to an extra account. Then click <strong>Save</strong>, <strong>Confirm</strong> and <strong>Complete setup</strong>.</li>
+</ol>
+<p>You must finish every step before the app lets you change its settings. Later, open the app's <strong>Settings</strong> tab and click <strong>Manage</strong> next to "Conversion event settings" or "Google tags" to edit anything.</p>
+<h3>Using a second Google Ads account or a custom conversion</h3>
+<p>The app connects one Google Ads account directly. For another account, or if you are not an admin on it, tick <strong>Add custom conversion ID/label</strong> next to the event and paste the string from your Google Ads event snippet in the form <code>AW-CONVERSION_ID/CONVERSION_LABEL</code>. You find it in Google Ads under Goals, then Conversions, then the conversion action's tag setup. Save each event, then confirm.</p>
+
+<h2 id="enhanced-conversions">Should you turn on enhanced conversions?</h2>
+<p><strong>Yes, for most stores.</strong> Enhanced conversions send a hashed copy of first-party customer data, such as the email address entered at checkout, alongside the conversion so Google can match more sales to ad clicks. <a href="https://support.google.com/google-ads/answer/9888656?hl=en" target="_blank" rel="noopener">Google's enhanced conversions page</a> says the data is hashed with SHA256, a one-way algorithm, before it is sent.</p>
+<p>To switch it on after setup: open the Google &amp; YouTube app, go to <strong>Settings</strong>, find <strong>Google Ads settings</strong>, click <strong>Turn on</strong> next to Enhanced conversions and accept the customer data terms. Mention it in your privacy policy, since you are sharing hashed customer data with Google.</p>
+
+<h2 id="primary-secondary">Which conversion actions should be primary?</h2>
+<p><strong>Make Purchase the only primary conversion for your shopping campaigns, and set Add to cart and Begin checkout to secondary.</strong> According to <a href="https://support.google.com/google-ads/answer/13494537" target="_blank" rel="noopener">Google's app guide</a>, the app's suggested events are set as account defaults. That means Smart Bidding can treat an add to cart as a "conversion" and chase cheap carts instead of sales, and your reported conversion count climbs for no real reason.</p>
+<p><a href="https://support.google.com/google-ads/answer/11461796" target="_blank" rel="noopener">Google's page on primary and secondary actions</a> explains the difference: primary actions are used for bidding and appear in the Conversions column; secondary actions are observation only and appear in All conversions. To change one:</p>
+<ol>
+  <li>In Google Ads, open <strong>Goals</strong>, then <strong>Conversions</strong>, then <strong>Summary</strong>.</li>
+  <li>Find the goal that holds the action (Add to cart or Begin checkout) and click <strong>Edit goal</strong>.</li>
+  <li>Under "Conversion action optimization", set it to <strong>Secondary (observe only)</strong> and save.</li>
+  <li>Open the Purchase action and check two settings: <strong>Count</strong> set to <strong>Every</strong>, and <strong>Value</strong> using the value from each order.</li>
+</ol>
+<p>Why "Every"? <a href="https://support.google.com/google-ads/answer/3438531?hl=en" target="_blank" rel="noopener">Google's counting options page</a> recommends counting every conversion for sales, because two orders after one ad click are two sales. "One" is meant for leads.</p>
+<p>Check the old actions too. If a purchase action from a previous setup, or a purchase key event imported from Google Analytics, is still primary, set it to secondary. Google notes that conversions imported from Google Analytics are secondary by default, but someone may have changed that.</p>
+
+<h2 id="test-purchase">How do you test that Shopify purchases reach Google Ads?</h2>
+<p><strong>Place one real order, watch the purchase event in Tag Assistant, then confirm the conversion in Google Ads within a few hours.</strong> A real order tests the exact path your customers take. Use a discount code to keep it cheap, then refund and cancel it in Shopify.</p>
+<ol>
+  <li>Turn off ad blockers and privacy extensions in your browser.</li>
+  <li>Open <a href="https://support.google.com/merchants/answer/15458661" target="_blank" rel="noopener">Tag Assistant</a> at tagassistant.google.com, click <strong>Add domain</strong>, enter your store URL and click <strong>Connect</strong>. Your store opens in a new tab.</li>
+  <li>Accept the cookie banner, add a product to the cart and complete checkout.</li>
+  <li>In Tag Assistant, click your Google Ads tag (it starts with <code>AW-</code>) and open the <strong>Hits sent</strong> tab. You should see one purchase conversion with the order value and currency.</li>
+  <li>If the same purchase appears twice, you have a duplicate. Fix it with the next section before you spend more.</li>
+  <li>In Google Ads, open the Purchase conversion action a few hours later. Google's <a href="https://support.google.com/google-ads/answer/2544985" target="_blank" rel="noopener">data freshness page</a> lists conversion data as ready in 3 hours under last-click attribution and 15 hours under other attribution models.</li>
+</ol>
+<p>Keep in mind that Google Ads only records a conversion against an ad click. A test order from typing your URL will show in Tag Assistant but will not appear as a conversion in your campaigns. The status of the action will still change once Google sees the tag fire.</p>
+
+<h2 id="conversion-status">What do the conversion statuses in Google Ads mean?</h2>
+<p><strong>The status tells you whether Google is receiving your tag and recording conversions.</strong> These are the statuses listed on <a href="https://support.google.com/google-ads/answer/1722021" target="_blank" rel="noopener">Google's conversion status troubleshooting page</a>, with what to do about each:</p>
+<table>
+  <thead>
+    <tr><th>Status</th><th>What it means</th><th>What to do</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Active</td><td>Everything is working</td><td>Nothing; check it again after theme or app changes</td></tr>
+    <tr><td>Needs attention</td><td>Recording continues, but there are issues to fix</td><td>Hover over the status and follow the steps listed</td></tr>
+    <tr><td>Awaiting conversions</td><td>No conversions recorded in the last 7 days</td><td>Normal for an action created under 48 hours ago, paused campaigns or low traffic; otherwise run the test above</td></tr>
+    <tr><td>Misconfigured</td><td>Recording has stopped because of a setup error or broken tag</td><td>Check the app is still connected, the right account is linked, and the tag fires in Tag Assistant</td></tr>
+    <tr><td>Removed</td><td>The action was deleted or archived</td><td>Make sure no campaign still bids on it</td></tr>
+  </tbody>
+</table>
+<p>Older guides mention "Unverified" and "No recent conversions". Google says some statuses are still rolling out, so you may still see the older labels in some accounts. They mean the tag has not fired yet, or has fired but recorded nothing recently.</p>
+
+<h2 id="fix-duplicate-conversions">How do you fix duplicate purchase conversions on Shopify?</h2>
+<p><strong>Find every place that sends a Google purchase event, keep the app's, and remove the rest.</strong> <a href="https://support.google.com/merchants/answer/15458661" target="_blank" rel="noopener">Google says</a> one action can be counted more than once when several Google tags are installed or when tracking was set up before the app. Its <a href="https://support.google.com/analytics/answer/16424072" target="_blank" rel="noopener">guide to removing duplicate tags</a> lists where to look. Duplicate your theme first, so you have a backup.</p>
+<ol>
+  <li><strong>Customer events:</strong> in Shopify admin go to <strong>Settings</strong>, then <strong>Customer events</strong>. If a custom pixel sends Google Ads or Google Analytics purchases that the app now handles, click <strong>Disconnect</strong> (or Delete).</li>
+  <li><strong>Additional scripts:</strong> go to <strong>Settings</strong>, then <strong>Checkout</strong>. If an "Additional scripts" box still shows, disable any Google script in it. If your Thank you page is already upgraded, these scripts no longer run.</li>
+  <li><strong>Theme code:</strong> go to <strong>Online Store</strong>, <strong>Themes</strong>, <strong>Edit code</strong>, and open <code>theme.liquid</code> under Layout. Search for <code>gtag</code>, <code>AW-</code>, <code>GTM-</code> and <code>googletagmanager.com</code>. Remove old Google snippets, keep Shopify's own Liquid code, and save.</li>
+  <li><strong>Other apps:</strong> check apps that offer "Google Ads tracking" or "pixel" features and switch off their Google Ads purchase event.</li>
+  <li><strong>Google Ads side:</strong> set any older purchase action to secondary or remove it, so only the app's Purchase action is primary. Google advises disabling only the duplicated events, not every event.</li>
+  <li><strong>Retest</strong> with the steps above and confirm one purchase hit per order.</li>
+</ol>
+<p>If you use Google Tag Manager for Google Analytics, that is fine; just make sure the container does not also fire a Google Ads purchase tag.</p>
+
+<h2 id="checkout-upgrade">Does the Shopify Thank you page upgrade affect your tracking?</h2>
+<p><strong>Yes, if your tracking relied on Additional scripts or script tags on the Order status page.</strong> Shopify's <a href="https://shopify.dev/docs/apps/build/online-store/script-tag-deprecation/order-status" target="_blank" rel="noopener">developer documentation</a> says script tags stopped running on the Order status page for Plus stores on August 28, 2025 and for all other stores on August 26, 2026. Any Google Ads code that lived there no longer fires.</p>
+<p>That is why a store that "always had tracking" can suddenly show Awaiting conversions or Misconfigured. The fix is the setup above: let the Google &amp; YouTube app send the purchase through Shopify's customer events, then retest. Shopify's <a href="https://help.shopify.com/en/manual/checkout-settings/checkout-extensibility/checkout-upgrade" target="_blank" rel="noopener">checkout upgrade guide</a> explains how to review what your old scripts did, in case other tools also depended on them.</p>
+
+<h2 id="consent">How does cookie consent affect Shopify conversion tracking?</h2>
+<p><strong>Where you collect consent, Google only gets full conversion data from visitors who accept, so reported conversions will be lower than your Shopify orders.</strong> <a href="https://help.shopify.com/en/manual/privacy-and-security/privacy/consent" target="_blank" rel="noopener">Shopify's privacy settings page</a> says that in regions where you show a banner, data is collected only after consent, and that without Google Consent Mode v2 and valid consent, event data from customers in the European Economic Area is not used for personalized advertising.</p>
+<ul>
+  <li>Use Shopify's own cookie banner or a privacy app that connects to Shopify's customer privacy settings, so the Google &amp; YouTube app receives the visitor's choice.</li>
+  <li>If you add a custom pixel, Shopify notes that it needs its own consent snippet.</li>
+  <li>Expect a gap between Shopify orders and Google Ads conversions. Compare trends, not exact totals. Our guide on <a href="/blog/meta-ads-shopify-sales-mismatch">why ad platforms and Shopify disagree on sales</a> explains the other reasons, such as attribution windows and view-through credit.</li>
+</ul>
+<p><em>This is general information, not legal advice. Privacy rules differ by country; check what applies to your store. Settings checked on 1 December 2026.</em></p>
+
+<h2 id="checklist">Shopify Google Ads conversion tracking checklist</h2>
+<p><strong>Run through this table after setup and again after any theme change, checkout change or new tracking app.</strong></p>
+<table>
+  <thead>
+    <tr><th>Check</th><th>Where</th><th>Pass when</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>App connected to the right Google Ads account</td><td>Google &amp; YouTube app, Settings</td><td>The account ID matches the one your campaigns run in</td></tr>
+    <tr><td>Purchase event sent to Google Ads</td><td>App, Customer event settings, Manage</td><td>Purchase has a Google Ads destination</td></tr>
+    <tr><td>Enhanced conversions on</td><td>App, Settings, Google Ads settings</td><td>Shows as turned on</td></tr>
+    <tr><td>Purchase is the only primary sales action</td><td>Google Ads, Goals, Conversions, Summary</td><td>Add to cart, Begin checkout and old purchase actions are secondary</td></tr>
+    <tr><td>Count and value</td><td>Purchase action settings</td><td>Count is Every; value comes from each order</td></tr>
+    <tr><td>No duplicate tags</td><td>Customer events, theme.liquid, other apps</td><td>One Google Ads purchase hit per order in Tag Assistant</td></tr>
+    <tr><td>Test order recorded</td><td>Tag Assistant, then Google Ads</td><td>Correct value and currency; status not Misconfigured</td></tr>
+    <tr><td>Consent set up</td><td>Shopify, Customer privacy</td><td>Banner shows where required and passes choices to Google</td></tr>
+  </tbody>
+</table>
+
+<h2 id="after-setup">What should you do after tracking works?</h2>
+<p><strong>Give your campaigns time to learn from clean data, then judge them on profit, not just reported conversions.</strong> If you changed which action is primary, bidding is now aiming at a different target, so avoid big budget or bid changes for a while.</p>
+<ul>
+  <li>Launch or restructure campaigns on clean data. Our <a href="/blog/performance-max-for-ecommerce">Performance Max for e-commerce guide</a> covers the setup once purchases are tracked.</li>
+  <li>Set your targets from real margins. Our guide to <a href="/blog/good-roas-for-ecommerce">what a good ROAS is for e-commerce</a> shows how to work out your break-even ROAS.</li>
+  <li>Fix the store, not just the ads. Tracking shows where buyers drop off; the <a href="/blog/shopify-store-conversion-checklist">Shopify store conversion checklist</a> helps you fix product and checkout pages.</li>
+  <li>Recheck tracking monthly and after every theme update or app install, since both can add or remove tags.</li>
+</ul>
+<p>Our <a href="/services/paid-ads">Google and Meta ads service</a> sets up and audits this tracking as the first step of any campaign, and our <a href="/services/shopify-development">Shopify development team</a> handles theme clean-up and checkout changes. You can see how we work with stores on the <a href="/industries/ecommerce">e-commerce marketing page</a>.</p>
+<p>Not sure your purchases are counted once? Ask for a <a href="/free-audit">free audit</a> and we will check your Shopify and Google Ads tracking with you, step by step.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+  <li><a href="https://support.google.com/google-ads/answer/13494537" target="_blank" rel="noopener">Google Ads Help: Set up conversion tracking with the Google &amp; YouTube app on Shopify</a></li>
+  <li><a href="https://support.google.com/merchants/answer/15458661" target="_blank" rel="noopener">Merchant Center Help: How to avoid duplicated tracking events (Google &amp; YouTube app on Shopify)</a></li>
+  <li><a href="https://support.google.com/analytics/answer/16424072" target="_blank" rel="noopener">Google Help: Remove duplicate tags after migrating to the Google &amp; YouTube app on Shopify</a></li>
+  <li><a href="https://support.google.com/google-ads/answer/11461796" target="_blank" rel="noopener">Google Ads Help: About primary and secondary conversion actions</a></li>
+  <li><a href="https://support.google.com/google-ads/answer/3438531?hl=en" target="_blank" rel="noopener">Google Ads Help: About conversion counting options</a></li>
+  <li><a href="https://support.google.com/google-ads/answer/9888656?hl=en" target="_blank" rel="noopener">Google Ads Help: About enhanced conversions</a></li>
+  <li><a href="https://support.google.com/google-ads/answer/1722021" target="_blank" rel="noopener">Google Ads Help: Troubleshooting conversion tracking status</a></li>
+  <li><a href="https://support.google.com/google-ads/answer/2544985" target="_blank" rel="noopener">Google Ads Help: About data freshness</a></li>
+  <li><a href="https://shopify.dev/docs/apps/build/online-store/script-tag-deprecation/order-status" target="_blank" rel="noopener">Shopify Dev Docs: Order status script tags</a></li>
+  <li><a href="https://help.shopify.com/en/manual/checkout-settings/checkout-extensibility/checkout-upgrade" target="_blank" rel="noopener">Shopify Help: Checkout Extensibility upgrade guide</a></li>
+  <li><a href="https://help.shopify.com/en/manual/privacy-and-security/privacy/consent" target="_blank" rel="noopener">Shopify Help: Understanding customer privacy settings</a></li>
+</ul>
