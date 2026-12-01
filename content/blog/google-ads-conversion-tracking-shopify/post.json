@@ -1,0 +1,67 @@
+{
+  "title": "Google Ads Conversion Tracking on Shopify: Setup, Test and Fix Duplicates",
+  "seoTitle": "Shopify Google Ads Conversion Tracking: Setup and Test",
+  "excerpt": "Set up Shopify Google Ads conversion tracking with the Google & YouTube app: exact menu paths, primary actions, a test order, statuses and duplicate fixes.",
+  "date": "2026-12-04",
+  "category": "Paid Ads",
+  "industry": "ecommerce",
+  "service": "paid-ads",
+  "image": "/images/people/blog/google-ads-conversion-tracking-shopify-cover.jpg",
+  "imageAlt": "Illustration of a laptop and desktop monitor showing a shopping cart icon, linked by cables to a phone, tablet, router and globe",
+  "inlineImages": [
+    {
+      "src": "/images/people/blog/google-ads-conversion-tracking-shopify-1.jpg",
+      "alt": "Orange, yellow and white measuring tapes curled loosely on a dark table",
+      "beforeHeading": "test-purchase",
+      "caption": "Measure one real order end to end before you trust the numbers."
+    },
+    {
+      "src": "/images/people/blog/google-ads-conversion-tracking-shopify-2.jpg",
+      "alt": "A brass magnifying glass with a red wooden handle lying on a white surface",
+      "beforeHeading": "fix-duplicate-conversions"
+    }
+  ],
+  "about": [
+    { "name": "Google Ads", "sameAs": "https://en.wikipedia.org/wiki/Google_Ads" },
+    { "name": "Shopify", "sameAs": "https://en.wikipedia.org/wiki/Shopify" },
+    { "name": "Conversion tracking", "sameAs": "https://en.wikipedia.org/wiki/Conversion_marketing" }
+  ],
+  "faqs": [
+    {
+      "question": "What is the easiest way to add Google Ads conversion tracking to Shopify?",
+      "answer": "Use Google's Google & YouTube app for Shopify. Google's help center calls it the easiest way to set up conversion tracking. You install the app, connect your Google Ads account, confirm the Purchase event and finish setup, and the app sends purchase data from Shopify's checkout without you editing theme code."
+    },
+    {
+      "question": "Why does Google Ads show two conversions for one Shopify order?",
+      "answer": "Usually because two things send the same purchase: the Google & YouTube app plus an older tag in theme.liquid, a custom pixel, another app, or Tag Manager. Google says duplicates happen when several Google tags are installed or tracking existed before the app. Keep the app's event, remove the others, and retest."
+    },
+    {
+      "question": "Should Add to cart be a primary conversion in Google Ads?",
+      "answer": "Not for campaigns that should drive sales. If Add to cart is primary, Smart Bidding can optimize toward cheap carts instead of orders and your conversion count inflates. Set Add to cart and Begin checkout to secondary so they stay visible in All conversions, and keep Purchase as the only primary sales action."
+    },
+    {
+      "question": "How long does it take for a Shopify purchase to show in Google Ads?",
+      "answer": "Google's data freshness page lists conversion tracking data as ready in about 3 hours under last-click attribution and 15 hours under other attribution models. The conversion only appears against an ad click, so a test order from typing your URL shows in Tag Assistant but not as a campaign conversion."
+    },
+    {
+      "question": "What does Awaiting conversions mean in Google Ads?",
+      "answer": "It means no conversions were recorded in the last 7 days. Google says this is common when the action was created under 48 hours ago, campaigns are paused or traffic is low. If none of those apply, check the app is connected to the right account and run a test order in Tag Assistant."
+    },
+    {
+      "question": "Do I still need code in Additional scripts for Google Ads on Shopify?",
+      "answer": "No. Shopify stopped running script tags on the Order status page for Plus stores on August 28, 2025 and for all other stores on August 26, 2026. Purchase tracking should now come from the Google & YouTube app or a customer events pixel, not code pasted into Additional scripts."
+    },
+    {
+      "question": "Should I turn on enhanced conversions on Shopify?",
+      "answer": "For most stores, yes. Enhanced conversions send a hashed copy of customer data, such as the checkout email, with each conversion so Google can match more sales to ad clicks. Google hashes it with SHA256. In the app, go to Settings, Google Ads settings, and click Turn on."
+    },
+    {
+      "question": "Can I track two Google Ads accounts from one Shopify store?",
+      "answer": "Yes. The Google & YouTube app connects one Google Ads account directly. For a second account, tick Add custom conversion ID/label next to the event and paste the AW-CONVERSION_ID/CONVERSION_LABEL string from that account's event snippet, or add its Google tag in the app's Google tags settings."
+    },
+    {
+      "question": "Why are Google Ads conversions lower than my Shopify orders?",
+      "answer": "Some gap is normal. Google only counts orders that follow an ad click, visitors who decline cookies send less data, and attribution rules differ from Shopify's reports. Compare trends rather than exact totals, and only worry if conversions drop to zero or double, which points to broken or duplicate tracking."
+    }
+  ]
+}

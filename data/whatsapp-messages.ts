@@ -512,6 +512,10 @@ export const BLOG_MESSAGES: Record<string, { ref: string; message: string }> = {
     ref: 'blog-google-shopping-in',
     message: 'I read your guide on Google Shopping ads. I want my online store products to show on Google Shopping. Can you help me set up Merchant Center and the campaign?',
   },
+  'google-ads-conversion-tracking-shopify': {
+    ref: 'blog-gads-shopify-tracking',
+    message: 'I read your guide on Google Ads conversion tracking for Shopify. I want to make sure my store counts each sale once in Google Ads. Can you check my tracking?',
+  },
   'performance-max-for-ecommerce': {
     ref: 'blog-pmax-ecom-setup',
     message: 'I read your guide on Performance Max for e-commerce. I want to run Performance Max for my online store without wasting budget. Can you check my setup?',
