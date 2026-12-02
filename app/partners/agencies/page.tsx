@@ -28,6 +28,13 @@ const steps = [
   { title: '3. Weekly rhythm', desc: 'A short written update every week and a report every month. Add or pause accounts month to month.' },
 ];
 
+const different = [
+  { title: 'Your accounts stay yours', desc: 'We never own a client ad account, pixel or card. You give us limited access and take it back in one click.' },
+  { title: 'Proof before you pay', desc: 'A free sample audit on one real account or website, then one trial client. You judge the work, not a pitch deck.' },
+  { title: 'Plain words, every week', desc: 'A short written update you can read over morning coffee: what we spent, what it brought, what we changed, what we need from you.' },
+  { title: 'No lock-in', desc: 'Month to month, per client account. Add one, pause one, or stop. No long contract.' },
+];
+
 const faqs = [
   { question: 'Will you contact our clients?', answer: 'No. We work behind your agency. We do not contact your clients, pitch them or name them in our marketing.' },
   { question: 'Who owns the ad accounts and data?', answer: 'Your agency or your client. We ask for partner or user access, which you can remove at any time. Ad spend is paid directly to Google and Meta.' },
@@ -53,11 +60,11 @@ export default function AgencyPartnerPage() {
             For marketing agencies in the US, UK, Canada and Australia
           </span>
           <h1 className="text-[34px] sm:text-[48px] font-extrabold tracking-[-0.02em] leading-[1.1] max-w-3xl mb-6">
-            Your behind-the-scenes Google Ads, Meta Ads and tracking partner
+            Your name on the work. Our team behind it.
           </h1>
           <p className="text-[17px] text-white/80 leading-relaxed max-w-2xl mb-8">
-            You keep the client relationship. We do the account work under your brand: campaigns, tracking and reports,
-            without the cost of another full-time hire.
+            We run your clients' Google Ads, Meta Ads and tracking, quietly, under your brand. You keep the client,
+            the accounts and the credit, without the cost of another full-time hire.
           </p>
           <div className="flex flex-col sm:flex-row gap-3">
             <Button id="agency-audit-btn" variant="primary" size="lg" href="/free-audit">
@@ -91,7 +98,16 @@ export default function AgencyPartnerPage() {
               </li>
             ))}
           </ul>
-          <h2 className="text-3xl font-bold text-slate-900 mt-16 mb-8">How a partnership starts</h2>
+          <h2 className="text-3xl font-bold text-slate-900 mt-16 mb-8">What makes us different</h2>
+          <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {different.map((s) => (
+              <li key={s.title} className="border border-emerald-200 rounded-xl p-6 bg-emerald-50/50">
+                <h3 className="font-bold text-slate-900 text-lg mb-2">{s.title}</h3>
+                <p className="text-sm text-slate-600 leading-relaxed">{s.desc}</p>
+              </li>
+            ))}
+          </ul>
+          <h2 className="text-3xl font-bold text-slate-900 mt-16 mb-8">How we start</h2>
           <ol className="grid gap-5 sm:grid-cols-3">
             {steps.map((s) => (
               <li key={s.title} className="border border-slate-200 rounded-xl p-6">
@@ -103,7 +119,7 @@ export default function AgencyPartnerPage() {
         </div>
       </section>
 
-      <FaqAccordion customFaqs={faqs} title="Questions agencies ask" badgeText="FAQ" description="Straight answers about working white-label with us." />
+      <FaqAccordion customFaqs={faqs} title="Questions agencies ask" badgeText="FAQ" description="Straight answers about working behind your agency." />
       <CtaBanner title="Try us on one account" description="Send one website or account. We reply with what we would fix first. No obligation." />
     </>
   );
