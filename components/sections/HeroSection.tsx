@@ -121,7 +121,7 @@ export const HeroSection: React.FC = () => {
                 <Link href="/partners/agencies" data-cta="hero_agency_partner" className="group flex items-start gap-3 rounded-xl border border-white/10 bg-white/5 p-4 hover:bg-white/10 hover:border-white/25 transition-colors">
                   <Handshake className="w-5 h-5 mt-0.5 text-emerald-400 shrink-0" aria-hidden="true" />
                   <span><span className="block font-bold text-white group-hover:text-emerald-400 transition-colors">Run a marketing agency?</span>
-                  <span className="block text-sm text-white/65">Use us as your white-label ads and tracking partner.</span></span>
+                  <span className="block text-sm text-white/65">We run your clients' ads. Your name stays on the work.</span></span>
                 </Link>
               </li>
             </ul>
