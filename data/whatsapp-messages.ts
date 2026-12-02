@@ -512,6 +512,10 @@ export const BLOG_MESSAGES: Record<string, { ref: string; message: string }> = {
     ref: 'blog-google-shopping-in',
     message: 'I read your guide on Google Shopping ads. I want my online store products to show on Google Shopping. Can you help me set up Merchant Center and the campaign?',
   },
+  'google-merchant-center-suspension-fix': {
+    ref: 'blog-gmc-suspension-fix',
+    message: 'I read your guide on fixing a suspended Google Merchant Center account. My store products stopped showing on Google. Can you help me find and fix the issue?',
+  },
   'google-ads-conversion-tracking-shopify': {
     ref: 'blog-gads-shopify-tracking',
     message: 'I read your guide on Google Ads conversion tracking for Shopify. I want to make sure my store counts each sale once in Google Ads. Can you check my tracking?',

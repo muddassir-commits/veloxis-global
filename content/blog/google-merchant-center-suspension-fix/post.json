@@ -1,0 +1,67 @@
+{
+  "title": "Google Merchant Center Suspended: How to Fix It and Get Reinstated",
+  "seoTitle": "Google Merchant Center Suspended? Fix It and Request Review",
+  "excerpt": "Google Merchant Center suspended? Find the exact reason, fix misrepresentation, contact and return policy issues, and request a review without a cool-down.",
+  "date": "2026-12-05",
+  "category": "Paid Ads",
+  "industry": "ecommerce",
+  "service": "paid-ads",
+  "image": "/images/people/blog/google-merchant-center-suspension-fix-cover.jpg",
+  "imageAlt": "Illustration of a laptop showing a shopping cart icon, with a globe and a router linked by blue cables in the background",
+  "inlineImages": [
+    {
+      "src": "/images/people/blog/google-merchant-center-suspension-fix-1.jpg",
+      "alt": "A rusty padlock holding an iron bolt shut on a weathered blue wooden door",
+      "beforeHeading": "fix-misrepresentation",
+      "caption": "Audit the whole store before you ask Google to unlock the account."
+    },
+    {
+      "src": "/images/people/blog/google-merchant-center-suspension-fix-2.jpg",
+      "alt": "A brass magnifying glass with a black handle resting on an old book beside loose papers on a wooden desk",
+      "beforeHeading": "request-review"
+    }
+  ],
+  "about": [
+    { "name": "Google Merchant Center", "sameAs": "https://en.wikipedia.org/wiki/Google_Merchant_Center" },
+    { "name": "Google Shopping", "sameAs": "https://en.wikipedia.org/wiki/Google_Shopping" },
+    { "name": "E-commerce", "sameAs": "https://en.wikipedia.org/wiki/E-commerce" }
+  ],
+  "faqs": [
+    {
+      "question": "Why was my Google Merchant Center account suspended?",
+      "answer": "Google suspends an account when a setup or policy issue affects all of your products. Common reasons are misrepresentation, missing contact information, a missing return policy, a store with placeholder text or broken links, and a suspended linked Google Ads account. The exact policy is shown under Products, Needs attention, View setup and policy issues."
+    },
+    {
+      "question": "How do I request a review of a suspended Merchant Center account?",
+      "answer": "Fix every listed issue on your live site first and complete any verification Google asks for. Then go to Products, Needs attention, View setup and policy issues, choose I fixed the issue or I disagree with the issue, and select Request review. Google emails you when the review starts and when it ends."
+    },
+    {
+      "question": "How long does a Merchant Center account review take?",
+      "answer": "Google's help page says to wait 7 business days for setup and policy reviews, and disagree reviews take up to 7 business days. Once approved, products can show across Google within 24 hours. Avoid editing major pages while the review is running so Google checks the version you fixed."
+    },
+    {
+      "question": "What is the Merchant Center cool-down period?",
+      "answer": "It is a waiting period during which the Request review button is greyed out. Google says that if issues are not resolved by the second review attempt, a one-week cool-down may begin, and it may get longer with each unsuccessful review. Google support cannot shorten it, so fix everything before you ask."
+    },
+    {
+      "question": "How do I fix a misrepresentation suspension in Google Merchant Center?",
+      "answer": "Audit the whole store, not only the pages in the email. Show your real business name, address, phone and email, matching Merchant Center. State full prices including fees, real shipping times and a clear return policy. Remove placeholder text and broken links, complete merchant verification, then request a review."
+    },
+    {
+      "question": "Can I open a new Merchant Center account after a suspension?",
+      "answer": "No. Google's abuse of the network policy lists creating new accounts after a suspension as circumventing systems, an egregious violation that leads to suspension without warning. Fix the original account and request a review instead. Relisting disapproved products in a new form is treated the same way."
+    },
+    {
+      "question": "Does unlinking a suspended Google Ads account fix Merchant Center?",
+      "answer": "No. Google says unlinking the suspended Google Ads account does not lift the Merchant Center suspension. Appeal the Google Ads suspension first; Google says support should contact you within about 5 business days. Once Google Ads is reinstated, request a review in Merchant Center if it is still suspended."
+    },
+    {
+      "question": "Should I choose I fixed the issue or I disagree with the issue?",
+      "answer": "Choose I fixed the issue if you changed anything on your site or settings. Choose I disagree with the issue only if you believe Google made a mistake and you changed nothing. Google says you may only have one chance to disagree, and you may still be asked to fix the issue later."
+    },
+    {
+      "question": "How do Shopify stores fix a Merchant Center suspension?",
+      "answer": "Add missing refund policies and contact details from the Shopify admin, remove any store password, clear demo text from the theme and place a test order. Shopify says fixing issues does not trigger a re-review by itself, so request the review from the Google and YouTube app or Merchant Center."
+    }
+  ]
+}
