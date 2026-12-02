@@ -10,10 +10,10 @@
 export type CaseCategory = 'app-marketing' | 'clinics' | 'local-business' | 'our-work';
 
 export const caseCategories: { id: CaseCategory; label: string; blurb: string }[] = [
-  { id: 'clinics', label: 'Clinics & wellness', blurb: 'Google Ads clean-ups and launches for healthcare and wellness centres.' },
-  { id: 'app-marketing', label: 'App marketing', blurb: 'App-install campaigns, tracking and SEO for a consumer services app.' },
-  { id: 'local-business', label: 'Local business', blurb: 'WhatsApp and automation systems for local businesses.' },
-  { id: 'our-work', label: 'Our own work', blurb: 'Research, website and systems we built and run for Veloxis Global itself.' },
+  { id: 'clinics', label: 'Clinics & wellness', blurb: 'We stopped clinics wasting ad money and got their phones ringing with real patients.' },
+  { id: 'app-marketing', label: 'App marketing', blurb: 'More app downloads for less money, and more pages showing on Google.' },
+  { id: 'local-business', label: 'Local business', blurb: 'WhatsApp reminders that bring customers back again and again.' },
+  { id: 'our-work', label: 'Our own work', blurb: 'Research, website and systems we built for ourselves first.' },
 ];
 
 export interface CaseShot {
@@ -61,7 +61,7 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: 'clinic-google-ads-competitor-names-wasted-spend',
     category: 'clinics',
-    title: 'Why an Ayurveda clinic’s Google Ads kept paying for other clinics’ names',
+    title: 'A clinic’s ad money was going to people searching for other clinics. We stopped the leak.',
     seoTitle: 'Clinic Google Ads: Stop Paying for Competitor Searches',
     metaDescription:
       'An Ayurveda clinic in Delhi was paying for searches of other clinics and doctors. How a 133-word block list and keyword clean-up fixed it, with screenshots.',
@@ -73,12 +73,12 @@ export const caseStudies: CaseStudy[] = [
     service: 'paid-ads',
     status: 'results',
     summary:
-      'In 30 days the account took 1,329 clicks from 23,479 impressions, and the top search terms were other clinics’ and doctors’ names. We built a shared block list (0 words on live campaigns at the start, 133 now) and paused the keywords that pulled those searches in.',
+      'About half the ad money on the top searches was going to people looking for other clinics and doctors. They were never going to become patients. We blocked those searches, switched off 26 keywords that brought almost nothing, and in the first full week after the fix the ads brought 19 phone calls.',
     results: [
-      { big: '~55%', label: 'of the spend on top search terms went to other clinics’ and doctors’ names' },
-      { big: '0 → 133', label: 'blocked words on the live campaigns' },
-      { big: '26', label: 'keywords paused that brought 1 counted call between them' },
-      { big: '19', label: 'ad phone calls in the first full week after the clean-up' },
+      { big: '~55%', label: 'of the money on the top searches went to people looking for other clinics and doctors' },
+      { big: '0 → 133', label: 'searches blocked, so the ads stop showing to the wrong people' },
+      { big: '26', label: 'useless keywords switched off (together they had brought just 1 call)' },
+      { big: '19', label: 'phone calls from the ads in the first full week after the fix' },
     ],
     problem: [
       'The clinic runs Google Search ads to get phone calls from patients. Broad match keywords such as “ayurveda” and “ayurvedic doctor” let Google show the ads for any related search, including people looking for a different clinic or a named doctor.',
@@ -109,7 +109,7 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: 'google-ads-auto-apply-recommendations-clinic',
     category: 'clinics',
-    title: 'Google’s auto-apply added 365 keywords to a clinic’s account without anyone noticing',
+    title: 'Google was changing a clinic’s ads by itself. It had added 365 keywords nobody chose.',
     seoTitle: 'Google Ads Auto-Apply: Should You Turn It Off?',
     metaDescription:
       'All 21 auto-apply recommendation types were on in a clinic’s Google Ads account and Google had added 365 keywords. What we turned off and why.',
@@ -121,11 +121,11 @@ export const caseStudies: CaseStudy[] = [
     service: 'paid-ads',
     status: 'results',
     summary:
-      'Every auto-apply option (7 of 7 “maintain” and 14 of 14 “grow” types) was switched on. The change history showed Google had added 365 keywords by itself. We switched auto-apply off on day one and kept the decisions with people.',
+      'A setting let Google make changes on its own, and it had quietly added 365 keywords. Extra keywords bring in the wrong people and burn money. We switched it off on day one, so now a person decides every change.',
     results: [
-      { big: '21 / 21', label: 'auto-apply recommendation types were switched on' },
-      { big: '365', label: 'keywords added to the account by Google, not by a person' },
-      { big: 'Day 1', label: 'auto-apply switched off, before any other change' },
+      { big: '21 / 21', label: 'auto-change settings were on (every single one)' },
+      { big: '365', label: 'keywords Google added on its own, without anyone asking' },
+      { big: 'Day 1', label: 'we switched it off, before any other change' },
     ],
     problem: [
       'Auto-apply lets Google make changes to an account on its own: add keywords, change bids, broaden match types, add assets. It is designed to grow spend and volume. For a clinic that only wants calls from patients nearby, broader is usually worse.',
@@ -151,7 +151,7 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: 'clinic-google-ads-display-network-night-ads',
     category: 'clinics',
-    title: '343 clicks, 0 patients: the Display Network and midnight ads draining a clinic’s budget',
+    title: '343 clicks, 0 patients: a clinic was paying for ads on random apps and at midnight',
     seoTitle: 'Clinic Google Ads: Display, Ad Schedule and Location Fixes',
     metaDescription:
       'A clinic’s Search campaigns were also running on Display sites, at night and outside the city. 343 Display clicks gave 0 conversions. The settings we changed.',
@@ -163,11 +163,11 @@ export const caseStudies: CaseStudy[] = [
     service: 'paid-ads',
     status: 'results',
     summary:
-      'Three settings were quietly sending a clinic’s money to people who would never visit: the Display Network, ads running 24 hours a day, and “presence or interest” location targeting. In 30 days, Display sites alone took 343 clicks for ₹1,745 and gave 0 conversions.',
+      'The clinic’s ads were showing on news and job apps, all night while the clinic was closed, and to people outside Delhi. In 30 days the app ads alone took 343 clicks and ₹1,745 and brought 0 patients. We fixed all three, so the same budget now shows ads only on Google search, in clinic hours, to people nearby.',
     results: [
-      { big: '343', label: 'clicks from Display sites in 30 days, with 0 conversions' },
-      { big: '₹7,160', label: 'spent at night with 0 calls, before the schedule fix' },
-      { big: '3', label: 'live campaigns moved to Search only, with presence-only location' },
+      { big: '343', label: 'clicks from ads on random apps and websites in 30 days, 0 patients' },
+      { big: '₹7,160', label: 'spent on ads at night with 0 calls, before our fix' },
+      { big: '3', label: 'campaigns fixed: Google search only, people in the area only' },
     ],
     problem: [
       'Search campaigns in Google Ads can include the Display Network and search partners. Google switches them on by default. For this clinic the Display placements were job sites, Hindi blog apps and news apps: people reading, not people looking for treatment.',
@@ -197,7 +197,7 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: 'clinic-call-tracking-fake-conversions',
     category: 'clinics',
-    title: '105 ad calls, 2 bookings: what a clinic’s call list revealed about its Google Ads “conversions”',
+    title: '105 calls, only 2 bookings: we found out who was really calling a clinic',
     seoTitle: 'Google Ads Call Conversions: Count Patients, Not Rings',
     metaDescription:
       'A clinic’s Google Ads showed dozens of call conversions, but the call list told another story. How we matched calls to real enquiries and fixed what counts.',
@@ -209,12 +209,12 @@ export const caseStudies: CaseStudy[] = [
     service: 'paid-ads',
     status: 'results',
     summary:
-      'Google Ads counted any call over 30 seconds as a conversion. The clinic’s own list of 105 ad calls from 6–23 Oct showed 2 bookings and about 8 real enquiries. The rest were people wanting other clinics, massage, medicine, jobs, or dialled by mistake.',
+      'Google counted every call over 30 seconds as a success. The clinic’s own call list told the truth: 105 ad calls brought 2 bookings and about 8 real enquiries. The rest wanted other clinics, massage, medicine or jobs, or dialled by mistake. We blocked those searches, put the money behind treatments people really ask for, and now report answered and missed calls so the clinic knows when someone must be at the phone.',
     results: [
-      { big: '105', label: 'ad calls in the clinic’s list, 6–23 Oct' },
+      { big: '105', label: 'calls from the ads in 18 days (6–23 Oct)' },
       { big: '2', label: 'bookings among them (both later cancelled)' },
-      { big: '~8', label: 'real treatment enquiries' },
-      { big: '47', label: 'calls for other clinics, massage, medicine, jobs or wrong numbers' },
+      { big: '~8', label: 'real enquiries about a treatment' },
+      { big: '47', label: 'calls from people who wanted something else: other clinics, massage, medicine, jobs, wrong number' },
     ],
     problem: [
       'The monthly report looked healthy because every call that lasted 30 seconds counted as a conversion. Smart bidding then learned from those calls and bought more of the same.',
@@ -241,7 +241,7 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: 'google-ads-launch-new-wellness-centre',
     category: 'clinics',
-    title: 'Launching Google Ads for a new wellness centre in Shillong: the full build',
+    title: 'A new wellness centre in Shillong: Google ads set up right from day one',
     seoTitle: 'Google Ads Setup for a Wellness Centre: The Full Build',
     metaDescription:
       'A new Ayurveda wellness centre in Meghalaya: 24 keywords, 28 negatives, 15 headlines, 4 sitelinks and 6 callouts, rated Excellent ad strength on launch day.',
@@ -253,12 +253,12 @@ export const caseStudies: CaseStudy[] = [
     service: 'paid-ads',
     status: 'in-progress',
     summary:
-      'A call-focused Search campaign for a new centre in a small market, built with lessons from the clinic account: Search only, presence-only location, its own call number and its own negatives from day one.',
+      'A new centre with no history and a small market, so every rupee has to reach someone nearby who wants a treatment. We set up Google search ads that show only to people in the area, blocked useless searches (free, jobs, medicine, other cities) before the first click, and sent calls to the centre’s own number. Live since 21 Nov 2026; results will be added after a full week of data.',
     results: [
-      { big: 'Excellent', label: 'ad strength on launch day' },
-      { big: '24', label: 'phrase keywords (Shillong, Meghalaya, treatments, near me)' },
-      { big: '28', label: 'campaign negatives from day one' },
-      { big: '15 + 4', label: 'headlines and descriptions in the responsive search ad' },
+      { big: 'Excellent', label: 'Google’s own rating of the ad on launch day' },
+      { big: '24', label: 'search phrases local people use (Shillong, treatments, near me)' },
+      { big: '28', label: 'useless searches blocked before launch' },
+      { big: '15 + 4', label: 'headlines and descriptions written for the ad' },
     ],
     problem: [
       'A new centre has no search history to learn from, and searches in Meghalaya for Ayurveda treatments are few. Every rupee has to reach someone nearby who wants a treatment.',
@@ -285,7 +285,7 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: 'google-app-campaign-cost-per-install-68-percent-lower',
     category: 'app-marketing',
-    title: 'Google App campaigns: cost per install down 68%, from ₹32.97 to ₹10.50',
+    title: 'An app’s cost per download dropped from ₹33 to ₹10.50 (68% cheaper)',
     seoTitle: 'Google Ads App Install Case Study: Cost per Install Down 68%',
     metaDescription:
       'A home-services app in Noida: 557 installs from 85,344 impressions, and cost per install cut from ₹32.97 to ₹10.50 across four App campaigns. What changed.',
@@ -297,12 +297,12 @@ export const caseStudies: CaseStudy[] = [
     service: 'paid-ads',
     status: 'results',
     summary:
-      'Four App campaigns over four months: the first paid ₹32.97 per install, the latest ₹10.50 and ₹10.61. In total 557 installs, 85,344 impressions, 5,233 clicks, a 6.13% click-through rate and an average of ₹15.54 per install.',
+      'A home-services app in Noida needed downloads in a few neighbourhoods on a small budget. The first ads paid ₹32.97 per download, partly because they were aimed about 22 km away from where the app works. We moved the ads to the right area, showed them only to people living there, and gave customers and service providers separate ads. The latest campaigns got downloads for ₹10.50. In total: 557 downloads.',
     results: [
-      { big: '68%', label: 'lower cost per install: ₹32.97 → ₹10.50' },
-      { big: '557', label: 'app installs from 4 campaigns' },
-      { big: '18.39%', label: 'click-to-install rate on the best campaign' },
-      { big: '6.13%', label: 'click-through rate on 85,344 impressions' },
+      { big: '68%', label: 'cheaper per download: ₹32.97 → ₹10.50' },
+      { big: '557', label: 'app downloads in total' },
+      { big: '18.39%', label: 'of people who clicked the ad downloaded the app (best campaign)' },
+      { big: '6.13%', label: 'of people who saw the ad clicked it (85,344 views)' },
     ],
     problem: [
       'The app needed installs from two audiences in a few Noida neighbourhoods: service providers and customers, on a very small budget. The first campaign paid ₹32.97 per install and converted 6.31% of clicks.',
@@ -329,7 +329,7 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: 'meta-ads-app-installs-zero-results-missing-sdk',
     category: 'app-marketing',
-    title: 'Meta Ads showed 0 app installs from 2.39 lakh impressions. The ads weren’t the problem.',
+    title: '2.39 lakh people saw an app’s Facebook ads, but Facebook counted 0 downloads. Here’s why.',
     seoTitle: 'Meta App Install Ads Showing 0 Results? Check the Meta SDK',
     metaDescription:
       'Two Meta app-install campaigns delivered 239,384 impressions and Meta recorded 0 installs. Why it happened (no Meta SDK) and how to set up app ads correctly.',
@@ -341,11 +341,11 @@ export const caseStudies: CaseStudy[] = [
     service: 'paid-ads',
     status: 'results',
     summary:
-      'Two campaigns, one for service providers in Hindi and one for customers in English, ran 12–19 Oct 2026: 154,397 + 84,987 impressions. Meta showed “—” in the results column for every ad, because the app had no Meta SDK and Meta could not see a single install.',
+      'The ads were running fine, but the app had no Facebook tracking code inside it, so Facebook could not see a single download and could not learn who to show the ads to. We caught it in one week, counted downloads from Google instead, and told the app team exactly what to add before any more money goes into Facebook ads.',
     results: [
-      { big: '2,39,384', label: 'impressions across 2 campaigns and 11 ads in 7 days' },
-      { big: '0', label: 'installs Meta could record (no Meta SDK in the app)' },
-      { big: '2', label: 'audiences, each with its own campaign, language and creatives' },
+      { big: '2,39,384', label: 'times the ads were seen in 7 days' },
+      { big: '0', label: 'downloads Facebook could count (tracking code missing in the app)' },
+      { big: '2', label: 'audiences, each with its own ads: Hindi for service providers, English for customers' },
     ],
     problem: [
       'Both ad sets were set to optimise for app installs. Without the Meta SDK (or an attribution partner sending install events), Meta has no install signal: it cannot report installs and its delivery cannot learn which people install.',
@@ -372,7 +372,7 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: 'sitemap-fix-indexed-pages-search-console',
     category: 'app-marketing',
-    title: 'From a 44-URL sitemap to 189 indexed pages: the fix for “Service Not Found”',
+    title: 'Google could see only a few pages of a website. After our fix: 189 pages on Google.',
     seoTitle: 'Sitemap Fix Case Study: 189 Pages Indexed in Search Console',
     metaDescription:
       'A services website listed 44 URLs in its sitemap and its service pages showed “Service Not Found”. After the fix Search Console reported 189 indexed pages.',
@@ -384,11 +384,11 @@ export const caseStudies: CaseStudy[] = [
     service: 'seo',
     status: 'results',
     summary:
-      'The sitemap had 44 URLs and sampled service pages answered with a soft “Service Not Found”. The fixed sitemap listed every real service page (186 URLs). Search Console then showed 189 pages indexed on 23 Oct 2026, up from a thin sliver before.',
+      'The list of pages the website gives Google had only 44 pages, and many service pages showed “Service Not Found”, so Google had almost nothing to show in search. We fixed the list to include every real service page and fixed the broken pages. Within days Google was showing 189 pages of the site.',
     results: [
-      { big: '189', label: 'pages indexed in Search Console (23 Oct 2026)' },
-      { big: '44 → 186', label: 'URLs in the sitemap after the fix' },
-      { big: '7.3', label: 'average position over 3 months, 4.2% click-through rate' },
+      { big: '189', label: 'pages of the site now on Google (23 Oct 2026)' },
+      { big: '44 → 186', label: 'pages in the list we give Google, before → after' },
+      { big: '7.3', label: 'average spot on Google over 3 months (first page = spots 1–10)' },
     ],
     problem: [
       'Search Console showed very few indexed pages. The sitemap left out most service pages, and 8 of 8 sampled service URLs returned HTTP 200 with “Service Not Found” on the page: a soft 404 that tells Google there is nothing to index.',
@@ -415,7 +415,7 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: 'automated-marketing-reporting-python-apis',
     category: 'app-marketing',
-    title: 'Marketing reports without copy-paste: one command for Google Ads, GA4, Search Console and Meta',
+    title: 'No more copy-paste reports: one click pulls the numbers from Google, Facebook and the website',
     seoTitle: 'Automated Marketing Reporting With Python and Ad APIs',
     metaDescription:
       'One Python command pulls spend, installs, cost per install, sessions and organic clicks from 5 APIs into one tracker. How the reporting system was built.',
@@ -427,11 +427,11 @@ export const caseStudies: CaseStudy[] = [
     service: 'ai-automation',
     status: 'results',
     summary:
-      'Reports used to mean opening five dashboards by hand. A set of Python scripts now reads each platform through its official API and writes one dated row per day into one tracker.',
+      'Making a report meant opening five dashboards and typing numbers by hand, which leads to mistakes. We built a system that pulls the numbers straight from Google Ads, Google Analytics, Search Console and Facebook into one sheet every day. Spend, downloads and cost per download in one place, with nothing typed by hand.',
     results: [
-      { big: '5', label: 'APIs connected: Google Ads, GA4, Search Console, Meta, Sheets' },
-      { big: '1', label: 'command replaces five manual dashboard checks' },
-      { big: '0', label: 'numbers typed in by hand' },
+      { big: '5', label: 'tools connected: Google Ads, Analytics, Search Console, Facebook, Sheets' },
+      { big: '1', label: 'click instead of checking five dashboards' },
+      { big: '0', label: 'numbers typed by hand, so no typing mistakes' },
     ],
     problem: [
       'With one marketer and many channels, reporting was the first thing to slip. Numbers copied by hand also drift: a typo in a weekly report becomes a wrong decision.',
@@ -457,7 +457,7 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: 'gym-whatsapp-renewal-reminders-member-retention',
     category: 'local-business',
-    title: 'Gym members were leaving after month one. A WhatsApp follow-up system to keep them.',
+    title: 'Gym members were quitting after one month. We built WhatsApp reminders to keep them.',
     seoTitle: 'Gym Member Retention With WhatsApp Reminders: Case Study',
     metaDescription:
       'A Faridabad gym with 250–300 members on monthly plans was losing members after the first month. The WhatsApp welcome, check-in and renewal system we designed.',
@@ -469,7 +469,7 @@ export const caseStudies: CaseStudy[] = [
     service: 'ai-automation',
     status: 'in-progress',
     summary:
-      'A gym with 250–300 members, only a monthly plan, and renewals that expired without anyone noticing. Staff messaged members by hand when they had time. We designed an automatic WhatsApp system: welcome series, first-month check-ins, renewal reminders and AI answers.',
+      'A gym with 250–300 members on monthly plans was losing people after the first month, and nobody had time to message each member. We designed an automatic WhatsApp system: welcome messages, check-ins in the first month, reminders before the plan ends and instant answers to common questions. Being set up now; results will be added after 60 days.',
     results: [
       { big: '250–300', label: 'members on monthly plans when we started' },
       { big: '5', label: 'automatic welcome and check-in messages in the first month' },
@@ -502,7 +502,7 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: 'real-estate-website-audit-749-sites',
     category: 'our-work',
-    title: 'We checked 749 real estate websites. 56% had no ad or analytics tracking at all.',
+    title: 'We checked 749 real estate websites. More than half can’t tell which ads bring buyers.',
     seoTitle: 'Real Estate Website Study: 749 Sites, 56% Without Tracking',
     metaDescription:
       'Our automated check of 749 real estate business websites in 26 cities: 56% had no tracking, 60% no WhatsApp link, 47% no form, 35% neither a form nor WhatsApp.',
@@ -514,12 +514,12 @@ export const caseStudies: CaseStudy[] = [
     service: 'high-converting-landing-pages',
     status: 'results',
     summary:
-      'We found real estate agents, consultants, developers and builders on Google Maps in 26 cities and ran an automated check of each homepage for tracking, WhatsApp links, forms, speed and HTTPS.',
+      'We checked the websites of 749 real estate businesses in 26 cities. 56% had no tracking, so they cannot know which ads bring buyers. 60% had no WhatsApp button, 47% had no enquiry form, and 35% had neither, so an interested buyer had no easy way to get in touch.',
     results: [
-      { big: '56%', label: 'had no ad or analytics tracking of any kind (417 of 749)' },
-      { big: '60%', label: 'had no WhatsApp click-to-chat link (449)' },
-      { big: '47%', label: 'had no form on the homepage (354)' },
-      { big: '35%', label: 'had neither a WhatsApp link nor a form (262)' },
+      { big: '56%', label: 'had no tracking: no way to know which ads work (417 of 749)' },
+      { big: '60%', label: 'had no WhatsApp button (449)' },
+      { big: '47%', label: 'had no enquiry form on the homepage (354)' },
+      { big: '35%', label: 'had no WhatsApp and no form: buyers can’t reach them easily (262)' },
     ],
     problem: [
       'Real estate businesses spend on ads and portals, but if the website cannot record a visit or take an enquiry, that spend cannot be measured or improved.',
@@ -543,7 +543,7 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: 'new-agency-website-seo-first-month',
     category: 'our-work',
-    title: 'A brand-new agency website: 9,536 Google impressions in four weeks, with ₹0 on ads',
+    title: 'Our new website showed up 9,536 times on Google in its first 4 weeks, with ₹0 on ads',
     seoTitle: 'New Website SEO Case Study: 9,536 Impressions in 4 Weeks',
     metaDescription:
       'veloxisglobal.com in its early weeks: 77 clicks and 9,536 Google impressions from 11 Oct to 8 Nov 2026 with no ad spend. The SEO and content setup behind it.',
@@ -555,10 +555,10 @@ export const caseStudies: CaseStudy[] = [
     service: 'seo',
     status: 'results',
     summary:
-      'A new domain with no backlinks history, built on Next.js with clean technical SEO, a daily blog with one topic per post, original research and schema, reached 9,536 impressions and 77 clicks in four weeks without paid traffic.',
+      'A brand-new website usually takes months to appear on Google. We set ours up properly from day one and published a useful guide every day. In 4 weeks it appeared 9,536 times in Google searches and got 77 visits, without spending anything on ads.',
     results: [
-      { big: '9,536', label: 'Google impressions in 4 weeks' },
-      { big: '77', label: 'clicks from Google search' },
+      { big: '9,536', label: 'times our site appeared in Google searches, in 4 weeks' },
+      { big: '77', label: 'visits from Google search' },
       { big: '₹0', label: 'spent on ads to get this traffic' },
     ],
     problem: [
@@ -584,7 +584,7 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: 'agency-crm-and-cold-email-system',
     category: 'our-work',
-    title: 'We built our own CRM and cold-email engine instead of paying for five tools',
+    title: 'We built our own lead and follow-up system, so no enquiry gets forgotten',
     seoTitle: 'Building a Custom CRM and Cold Email System for an Agency',
     metaDescription:
       'A phone-friendly CRM, a lead finder, an approval-first cold email system and website lead capture, built and run in the cloud by the Veloxis Global team.',
@@ -596,11 +596,11 @@ export const caseStudies: CaseStudy[] = [
     service: 'ai-automation',
     status: 'results',
     summary:
-      'A CRM the team can run from a phone, connected to a lead finder, a cold-email queue that sends nothing without approval, and the website forms. Everything runs in the cloud, so no office computer has to stay on.',
+      'Spreadsheets lost track of who was called, emailed or due. We built one system that works on a phone: every lead in one place, today’s calls and follow-ups shown first, emails that go out only after a person approves, and website enquiries added automatically. We set up the same kind of system for clients.',
     results: [
-      { big: '9', label: 'CRM pages: today, pipeline, leads, calls, emails, stats, playbook, learn, team' },
-      { big: '3', label: 'emails maximum per business; a reply or “no” stops it at once' },
-      { big: '100', label: 'emails per day cap, sent about 2 minutes apart' },
+      { big: '9', label: 'screens, all on the phone: today’s tasks, leads, calls, emails and more' },
+      { big: '3', label: 'emails max per business; a reply or a “no” stops it at once' },
+      { big: '100', label: 'emails per day at most, so we never spam' },
     ],
     problem: [
       'Spreadsheets lost track of who was called, emailed or due. Paid CRMs and email tools cost money before the first client, and most make it too easy to over-send.',
