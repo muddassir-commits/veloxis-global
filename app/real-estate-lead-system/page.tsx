@@ -330,43 +330,18 @@ export default function LeadSystemPage() {
             })}
           </div>
 
-          {/* Google certifications wall */}
-          <div className="mt-12 bg-slate-900 text-white rounded-3xl p-8 sm:p-10 border border-slate-800 shadow-xl">
-            <div className="max-w-2xl mb-8">
-              <span className="text-xs font-bold text-blue-400 uppercase tracking-widest block mb-2">Professional credentials</span>
-              <h3 className="text-2xl sm:text-3xl font-extrabold text-white">
-                Google certified, hands-on campaign management
-              </h3>
+          {/* Proof = real results only (owner, 2 Dec 2026) */}
+          <div className="mt-12 bg-slate-900 text-white rounded-3xl p-8 sm:p-10 border border-slate-800 shadow-xl flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+            <div className="max-w-2xl">
+              <span className="text-xs font-bold text-blue-400 uppercase tracking-widest block mb-2">Proof</span>
+              <h3 className="text-2xl sm:text-3xl font-extrabold text-white">Judge us on results, not badges</h3>
               <p className="text-slate-300 mt-2 text-sm sm:text-base leading-relaxed">
-                Your campaigns are not handed to interns. They are planned by a Google-certified specialist (Google Ads Search, Google Ads Apps and Google Analytics certifications from Google Skillshop).
+                Our case studies show real numbers from real ad accounts, with screenshots. Client names are covered; the numbers are not.
               </p>
             </div>
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-              <div className="bg-white/5 border border-white/10 rounded-2xl p-5 flex flex-col justify-between hover:bg-white/[0.08] transition-colors">
-                <div>
-                  <div className="w-8 h-8 rounded-lg bg-blue-500/20 text-blue-400 flex items-center justify-center font-bold text-xs mb-3">G</div>
-                  <h4 className="font-bold text-white text-sm">Google Ads Apps Certification</h4>
-                  <p className="text-xs text-slate-400 mt-1">Universal App Campaigns (UAC), deep-linking &amp; in-app telemetry.</p>
-                </div>
-                <span className="inline-block mt-4 text-[11px] font-bold text-emerald-400">Google Skillshop certificate</span>
-              </div>
-              <div className="bg-white/5 border border-white/10 rounded-2xl p-5 flex flex-col justify-between hover:bg-white/[0.08] transition-colors">
-                <div>
-                  <div className="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold text-xs mb-3">G</div>
-                  <h4 className="font-bold text-white text-sm">Google Ads Search Certification</h4>
-                  <p className="text-xs text-slate-400 mt-1">High-intent property search keywords, bidding algorithms &amp; Quality Score.</p>
-                </div>
-                <span className="inline-block mt-4 text-[11px] font-bold text-emerald-400">Google Skillshop certificate</span>
-              </div>
-              <div className="bg-white/5 border border-white/10 rounded-2xl p-5 flex flex-col justify-between hover:bg-white/[0.08] transition-colors">
-                <div>
-                  <div className="w-8 h-8 rounded-lg bg-amber-500/20 text-amber-400 flex items-center justify-center font-bold text-xs mb-3">GA</div>
-                  <h4 className="font-bold text-white text-sm">Google Analytics Certification</h4>
-                  <p className="text-xs text-slate-400 mt-1">Custom dimensions, attribution modeling &amp; non-inflated conversion telemetry.</p>
-                </div>
-                <span className="inline-block mt-4 text-[11px] font-bold text-amber-300">Google Skillshop certificate</span>
-              </div>
-            </div>
+            <Link href="/case-studies" className="inline-flex items-center justify-center gap-1.5 shrink-0 bg-white text-royal-blue font-bold px-6 py-3 rounded-xl hover:bg-slate-50 transition-colors">
+              See the results →
+            </Link>
           </div>
         </div>
       </section>

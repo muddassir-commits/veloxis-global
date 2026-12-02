@@ -34,7 +34,7 @@ export const faqs: FAQItem[] = [
   {
     question: 'Who will work on my account?',
     answer:
-      'A small, hands-on team that plans and reviews every account directly, with Google certifications in Google Ads Search, Google Ads Apps and Google Analytics. No hand-off to junior account managers.',
+      'A small, hands-on team that plans and reviews every account directly. No hand-off to junior account managers.',
   },
   {
     question: 'How much does it cost?',

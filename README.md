@@ -105,7 +105,7 @@ add a WhatsApp page message in `data/whatsapp-messages.ts`.
 ## Rules (short)
 
 - No invented numbers, results, clients, testimonials, ratings, reviews or certifications. Only true claims.
-  Google certifications are personal Skillshop certificates (3): never write "Google Partner" or claim others.
+  No certifications anywhere on the site (owner, 2 Dec 2026): proof = real results only (/case-studies). Never write "Google Partner".
 - Never name the founder or any person on this site; the blog author is "the Veloxis Global team".
 - No prices, no street address, no self-rated review schema. WhatsApp +91 91940 20727 is messages only.
 - No client or lead data, employer material or secrets in this repo: it is public.
