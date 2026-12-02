@@ -58,6 +58,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/digital-marketing-agency-kanpur',
     '/digital-marketing-agency-noida',
     '/playbooks',
+    '/offer',
     '/case-studies',
     '/free-audit',
     '/partners/agencies',

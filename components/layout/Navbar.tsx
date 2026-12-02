@@ -46,8 +46,8 @@ const icons: Record<NavIcon, React.ComponentType<{ className?: string }>> = {
 
 /**
  * Navbar — 'use client' for scroll, pathname and menu state.
- * Desktop: Services and Industries dropdowns (hover on mouse devices, tap on touch), Blog, About, Free Audit.
- * Mobile: a drawer with the same two menus as accordions, then Blog, About, Contact.
+ * Desktop: Offer, Results, Blog, About, Book a Call (dropdowns from navMenus, if any, come first).
+ * Mobile: a drawer with the same links, then Contact.
  */
 export const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -389,7 +389,7 @@ export const Navbar: React.FC = () => {
             cta="menu_free_audit"
             className="w-full text-center py-3 !rounded-full"
           >
-            Get a {freeAuditLink.title.toLowerCase()} →
+            Get my free audit →
           </Button>
           <WhatsAppLink
             placement="menu"

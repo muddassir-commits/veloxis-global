@@ -151,6 +151,12 @@ export const pageMeta = {
       'Real case studies with screenshots: clinic Google Ads clean-ups, app-install campaigns, SEO indexing fixes and WhatsApp automation. Client names hidden.',
     path: '/case-studies',
   },
+  offer: {
+    title: '30-Day Ads & Tracking Fix for E-commerce Brands | Veloxis Global',
+    description:
+      'We fix your Meta and Google ads, tracking, landing pages and lead follow-up in 30 days. Month-to-month; miss the agreed work and next month is free. Free audit first.',
+    path: '/offer',
+  },
   freeAudit: {
     title: 'Free Marketing Audit for Your Business | Veloxis Global',
     description:

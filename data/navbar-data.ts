@@ -1,6 +1,7 @@
-// Header menus (components/layout/Navbar.tsx). Kept deliberately small (owner, 8 Nov 2026):
-// Logo · Services ▾ · Industries ▾ · Case Studies · Blog · About · [Free Audit] (Case Studies added 22 Nov 2026). Real estate sub-pages (Lead System,
-// Channel Partners, NRI, Playbooks, city pages) are linked from /industries/real-estate and the footer.
+// Header menu (components/layout/Navbar.tsx). Owner plan of record, 2 Dec 2026:
+// Logo · Offer · Results · Blog · About · [Book a Call]. One offer page (/offer) replaces the Services and
+// Industries dropdowns in the header; service, industry and real estate pages stay live for SEO and are linked
+// from /offer, the footer and inside pages. servicesMenu / industriesMenu below are kept for other uses.
 
 export type NavIcon = 'ads' | 'web' | 'seo' | 'automation' | 'ecommerce' | 'local' | 'realestate' | 'shopify' | 'cro' | 'retention' | 'amazon' | 'social';
 
@@ -50,14 +51,16 @@ export const industriesMenu: NavbarMenu = {
   all: { title: 'All industries', href: '/industries' },
 };
 
-export const navMenus: NavbarMenu[] = [servicesMenu, industriesMenu];
+/** Dropdowns shown in the header. Empty since 2 Dec 2026 (one offer page instead). */
+export const navMenus: NavbarMenu[] = [];
 
 /** Plain links after the two menus, in order. */
 export const primaryLinks: { title: string; href: string; activeAlso?: string[] }[] = [
-  { title: 'Case Studies', href: '/case-studies' },
+  { title: 'Offer', href: '/offer', activeAlso: ['/services', '/industries'] },
+  { title: 'Results', href: '/case-studies' },
   { title: 'Blog', href: '/blog', activeAlso: ['/guides'] },
   { title: 'About', href: '/about' },
 ];
 
-/** The header's main button. /free-audit is the personal review page; the self-serve tool is /tools/website-audit. */
-export const freeAuditLink = { title: 'Free Audit', href: '/free-audit' };
+/** The header's main button: the short audit form on /offer (Cal.com booking comes in the funnel step). */
+export const freeAuditLink = { title: 'Book a Call', href: '/offer#book' };
