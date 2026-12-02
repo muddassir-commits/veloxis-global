@@ -38,7 +38,6 @@ const facts = `## Key facts
 
 - Industries (${SITE_URL}/industries): e-commerce & D2C brands (${SITE_URL}/industries/ecommerce), local businesses & clinics (${SITE_URL}/industries/local-business) and real estate (${SITE_URL}/industries/real-estate)
 - Services: Meta (Facebook & Instagram) & Google ads; websites, landing pages & Shopify stores; SEO, local SEO & Google Business Profile; WhatsApp, AI chatbot & CRM automation
-- Team: Google certified (Google Ads Search, Google Ads Apps, Google Analytics)
 - Terms: month-to-month with 30 days' notice; ad spend is paid directly to Google and Meta by the client
 - Case studies (/case-studies) show real accounts with screenshots and numbers; client names are not shared
 - Playbooks on this site are example plans for hypothetical projects, not client case studies

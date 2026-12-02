@@ -1,6 +1,7 @@
 import React from 'react';
 import { Metadata } from 'next';
 import Link from 'next/link';
+import { caseStudies } from '../../data/case-studies';
 
 import { Breadcrumb } from '../../components/ui/Breadcrumb';
 import { ImageFrame } from '../../components/ui/ImageFrame';
@@ -126,8 +127,8 @@ export default function AboutPage() {
             </div>
             <div className="grid grid-cols-2 gap-4 stagger-reveal">
               <div className="spotlight spotlight-dark bg-slate-900 text-white p-5 rounded-2xl text-left">
-                <span className="text-2xl sm:text-3xl font-black text-royal-blue block">3</span>
-                <span className="text-xs font-bold text-slate-300 uppercase tracking-wider block mt-1">Google certifications</span>
+                <span className="text-2xl sm:text-3xl font-black text-royal-blue block">{caseStudies.filter((c) => c.status === 'results').length}</span>
+                <span className="text-xs font-bold text-slate-300 uppercase tracking-wider block mt-1">Case studies with real results</span>
               </div>
               <div className="spotlight spotlight-dark bg-slate-900 text-white p-5 rounded-2xl text-left">
                 <span className="text-2xl sm:text-3xl font-black text-teal-accent block">3</span>

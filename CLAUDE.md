@@ -21,6 +21,7 @@ page. Then `docs/SEO.md` (keyword map and SEO rules) and `docs/BLOG.md` (post fo
 
 ## Hard rules
 - No invented numbers, results, clients, logos, testimonials, ratings, reviews, offices or certifications.
+  No certifications shown at all (owner, 2 Dec 2026): proof = real results only.
   Never "Google Partner". Example figures must be labelled as examples; every statistic needs a cited source.
 - Never name the founder or any person; no founder photo, Person schema or portfolio link. Author = "the
   Veloxis Global team".

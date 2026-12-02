@@ -1,6 +1,6 @@
 /**
  * WhyVeloxis — Server Component (homepage).
- * Honest proof only: Google certifications, our own published research, the free audit tool,
+ * Honest proof only: real results from our case studies, our own published research, the free audit tool,
  * month-to-month terms and ownership of accounts. No client names, results or ratings.
  */
 import React from 'react';
@@ -11,8 +11,9 @@ import { SectionLabel } from '../ui/SectionLabel';
 const reasons = [
   {
     icon: BadgeCheck,
-    title: 'Google certified team',
-    desc: 'Certified in Google Ads Search, Google Ads Apps and Google Analytics. Campaigns are planned and checked by the people who hold them.',
+    title: 'Real results, on screen',
+    desc: 'Our case studies show real numbers from real ad accounts, with screenshots. Client names are covered; the numbers are not.',
+    link: { href: '/case-studies', label: 'See the results' },
   },
   {
     icon: FileSearch,

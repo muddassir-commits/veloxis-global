@@ -90,7 +90,7 @@ export const HeroSection: React.FC = () => {
             </div>
 
             <div className="hero-fade-in flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-white/70" style={{ animationDelay: '0.35s' }}>
-              {['Google certified team', 'Your ad accounts, your data', 'Month-to-month, no lock-in'].map((t) => (
+              {['Real results, with screenshots', 'Your ad accounts, your data', 'Month-to-month, no lock-in'].map((t) => (
                 <div key={t} className="flex items-center gap-1.5">
                   <CheckCircle className="w-4 h-4 text-emerald-400 shrink-0" aria-hidden="true" />
                   <span>{t}</span>

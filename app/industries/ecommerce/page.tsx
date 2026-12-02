@@ -41,7 +41,7 @@ const faqs = [
   {
     question: 'Who will work on my account?',
     answer:
-      'A small team that plans and reviews every account directly. Campaigns are planned by a Google certified team (Google Ads Search, Google Ads Apps and Google Analytics). No junior account managers.',
+      'A small team that plans and reviews every account directly. No junior account managers. Our results page shows real numbers from real accounts.',
   },
 ];
 
