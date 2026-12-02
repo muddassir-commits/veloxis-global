@@ -1,0 +1,76 @@
+{
+  "title": "White Label Meta Ads in Plain Words: Who Owns What, Access and Exit",
+  "seoTitle": "White Label Meta Ads Management: Setup and Checklist",
+  "excerpt": "White label Meta ads in plain words: who owns the ad account and pixel, how much access to give an outside team, what to sign, and how to end it cleanly.",
+  "date": "2026-12-06",
+  "category": "Paid Ads",
+  "industry": "general",
+  "service": "paid-ads",
+  "image": "/images/people/blog/white-label-meta-ads-management-cover.jpg",
+  "imageAlt": "Close-up of two people in dark suit jackets shaking hands in front of a blurred blue office building",
+  "inlineImages": [
+    {
+      "src": "/images/people/blog/white-label-meta-ads-management-1.jpg",
+      "alt": "Two people at a desk going over a printed document with pens, a laptop open in the background",
+      "beforeHeading": "what-the-contract-should-include",
+      "caption": "Put ownership, access, NDA and exit steps in writing before the partner touches an account."
+    },
+    {
+      "src": "/images/people/blog/white-label-meta-ads-management-2.jpg",
+      "alt": "A laptop on a wooden desk showing a video call with four smiling people, next to a mug and notebooks",
+      "beforeHeading": "reporting-rhythm"
+    }
+  ],
+  "about": [
+    {
+      "name": "Meta Platforms",
+      "sameAs": "https://en.wikipedia.org/wiki/Meta_Platforms"
+    },
+    {
+      "name": "White-label product",
+      "sameAs": "https://en.wikipedia.org/wiki/White-label_product"
+    },
+    {
+      "name": "Outsourcing",
+      "sameAs": "https://en.wikipedia.org/wiki/Outsourcing"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What does white label Meta ads management mean?",
+      "answer": "It means an outside team runs Facebook and Instagram ads for your agency's clients, while the client only sees your agency, your logo and your invoice. The team builds campaigns, tests ads and drafts reports, and you send those reports in your name. Your name is on the work; their team is behind it."
+    },
+    {
+      "question": "Who should own the ad account in a white label Meta ads setup?",
+      "answer": "The client's business portfolio should own the ad account, Page, dataset and payment method, or your agency on the client's behalf. The outside team should own none of them. If the team owns the ad account or pixel, the ad history and conversion data leave with them when the work ends."
+    },
+    {
+      "question": "How do I give a partner access to a client's Meta ad account?",
+      "answer": "In the owner's Business settings, open Users, then Partners, click Add and choose to give a partner access to your assets. Enter the partner's business portfolio ID, pick the ad account and turn on only the tasks they need. The partner's admin then assigns its own people to the account."
+    },
+    {
+      "question": "Should the outside team get full control of the ad account?",
+      "answer": "No. Give partial, task-based access that lets the partner manage campaigns and view performance. Keep full control, billing and the ability to add or remove people with the client or your agency. Full control lets someone change payment details and remove other users, including you."
+    },
+    {
+      "question": "Is it better to add a freelancer's personal profile or their business portfolio?",
+      "answer": "Add their business portfolio as a partner. Partner access lets their admin manage which team members work on the account, and you can remove the whole partner in one step. Personal profiles added on the side are easy to forget and often keep access long after the work ends."
+    },
+    {
+      "question": "Do Meta's ad rules apply to a white label partner?",
+      "answer": "Yes. Every ad runs under the client's ad account, so Meta's Advertising Standards, special ad category rules and Custom Audiences terms apply whoever publishes it. If the partner breaks a rule, the client's account takes the restriction. Put these rules in your brief and approve claims before ads go live."
+    },
+    {
+      "question": "What data protection terms do UK agencies need with an offshore partner?",
+      "answer": "UK agencies need a data processing agreement and, if the partner works from a country without UK adequacy regulations, a transfer safeguard such as the ICO's International Data Transfer Agreement plus a transfer risk assessment. This is general information, so ask a UK data protection lawyer to confirm your setup."
+    },
+    {
+      "question": "How often should a white label Meta ads partner report?",
+      "answer": "A short written update every week, a client-ready report every month and same-day alerts for rejected ads, account restrictions, payment failures or broken pixel events suit most agencies. Write the update times in both time zones so nobody waits a day for an answer."
+    },
+    {
+      "question": "How do I remove a white label partner from Meta Business settings?",
+      "answer": "First collect the final report, change log, creative files and audience definitions. Then open Business settings, go to Partners, remove the partner's access to each asset and remove the partner. Check the ad account for leftover personal profiles and confirm billing and dataset ownership have not changed."
+    }
+  ]
+}
