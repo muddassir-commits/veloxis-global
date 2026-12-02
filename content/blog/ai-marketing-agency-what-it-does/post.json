@@ -1,8 +1,9 @@
 {
   "title": "AI Marketing Agency: What It Does and How to Choose One",
   "seoTitle": "AI Marketing: What an AI Marketing Agency Really Does",
-  "excerpt": "AI marketing explained: what an AI marketing agency automates, what a human must still decide, questions to ask, red flags and India's data rules.",
+  "excerpt": "AI marketing explained: what an AI marketing agency automates, what humans still decide, questions to ask, red flags and the rules in the US, UK, Australia and India.",
   "date": "2026-11-13",
+  "updated": "2026-12-02",
   "category": "AI Automation",
   "industry": "general",
   "service": "ai-automation",
@@ -24,7 +25,7 @@
     { "question": "What questions should I ask an AI marketing agency before hiring?", "answer": "Ask which tasks AI does and which a person does, who reviews AI output before it goes live, which tools get your customer data, whether the ad accounts and CRM will be in your name, what will be measured, what happens when AI gets something wrong, and how you can leave." },
     { "question": "What are the red flags when hiring an AI marketing agency?", "answer": "Guaranteed results, big percentages from unnamed clients, AI used as a buzzword with no clear change, plans to publish hundreds of AI pages a month, ad accounts created in the agency's name, fake AI testimonials or chatbots posing as people, and long lock-ins with unclear exit terms." },
     { "question": "Does Google penalise AI-written content?", "answer": "Not for being AI-written. Google's Search Central guidance says it rewards helpful, high-quality content however it is produced. But mass-producing pages mainly to manipulate rankings is scaled content abuse under Google's spam policies, whether made by AI, by people or both, and that can hurt rankings." },
-    { "question": "Do AI-generated ads need a label in India?", "answer": "Meta labels ads made or significantly edited with its own generative AI tools and says it detects third-party AI too. ASCI released draft guidelines in 2026 that would require labels for things like virtual influencers and AI product demos, and ban deepfakes and fake testimonials. Check ASCI for the final version." },
+    { "question": "Do AI-generated ads need a label?", "answer": "It depends on the market. In the UK the ASA has no AI-specific rule and asks whether people would be misled without a disclosure. In the US the FTC bans AI-generated fake reviews and testimonials. In India, ASCI draft guidelines from 2026 would require labels for virtual influencers and AI product demos. Meta also labels ads made with its own generative AI tools." },
     { "question": "How do I test an AI marketing agency before signing a long contract?", "answer": "Run a short, clearly scoped trial in accounts you own. Pick one job, agree the measure first, such as orders, booked appointments or qualified leads, confirm tracking works, get the review process in writing, read the actual ads and replies, and judge the agency on its reasoning as well as numbers." }
   ]
 }
