@@ -41,8 +41,8 @@ export default function CaseStudiesPage() {
             Case studies: real accounts, real screenshots, real numbers
           </h1>
           <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
-            What we found inside ad accounts, websites and systems, what we changed, and what happened next. Every number
-            comes from the platform’s own screen, shown in the screenshot beside it.
+            Simple stories: what was going wrong, what we fixed, and what changed for the business. Every number comes
+            from the real screen, shown in the screenshot beside it.
           </p>
           <p className="mt-6 flex items-start gap-2 text-sm text-slate-600 bg-slate-50 border border-slate-200 rounded-xl p-4">
             <ShieldCheck className="w-4 h-4 text-royal-blue shrink-0 mt-0.5" aria-hidden="true" />
