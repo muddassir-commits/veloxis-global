@@ -15,7 +15,7 @@ const services: { title: string; href: string; desc: string }[] = [
   { title: 'Google Ads management', href: '/services/paid-ads', desc: 'Search, Performance Max and app campaigns: setup, search term reviews, negative keywords, budget pacing and weekly changes.' },
   { title: 'Meta Ads management', href: '/services/paid-ads', desc: 'Campaign setup on Facebook and Instagram, creative testing plans, audiences and weekly optimization.' },
   { title: 'Tracking and analytics', href: '/services/conversion-rate-optimization', desc: 'Google Tag Manager, GA4, conversion tracking, Meta Pixel and Conversions API, tested before spend goes up.' },
-  { title: 'Reports under your brand', href: '', desc: 'Plain-English reports with your logo: what was spent, what it produced, what changed and what is next.' },
+  { title: 'Reports under your brand', href: '/blog/meta-ads-client-reporting', desc: 'Plain-English reports with your logo: what was spent, what it produced, what changed and what is next.' },
   { title: 'Landing pages', href: '/services/high-converting-landing-pages', desc: 'Fast, focused pages for the campaigns, so clicks have somewhere useful to go.' },
   { title: 'Account audits', href: '/tools/website-audit', desc: 'A second pair of eyes on an account before a client call or a pitch.' },
   { title: 'WhatsApp and AI automation', href: '/services/ai-automation', desc: 'Instant replies to new leads, follow-up reminders and simple AI assistants that hand hot leads to your team.' },

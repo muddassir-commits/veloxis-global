@@ -1,8 +1,9 @@
 {
   "title": "Facebook Ads Report for Clients: What to Include (+ Template)",
   "seoTitle": "Facebook Ads Report for Clients: What to Include + Template",
-  "excerpt": "How to build a Facebook ads report for clients: what to include, a one-page template, attribution caveats, tools and a change log that builds trust.",
+  "excerpt": "How to build a Facebook ads report for clients: what to include, a one-page template, attribution caveats, white-label reports for agencies and a change log.",
   "date": "2026-11-19",
+  "updated": "2026-12-02",
   "category": "Paid Ads",
   "industry": "general",
   "service": "paid-ads",
@@ -57,12 +58,12 @@
       "answer": "Yes. Meta's Ads Reporting lets you set a recurring report that is emailed to you or others on a schedule. Meta notes this works for single-account reports, not cross-account reports, and people opening shared report links need access to the ad account, so exporting a file is the option for others."
     },
     {
-      "question": "Can I build a Meta ads reporting dashboard in Looker Studio?",
-      "answer": "Yes, but Meta data needs a connector. Google's documentation lists Facebook Ads among the non-Google sources reached through connectors built by third-party developers, so check each connector's pricing, data limits and support before relying on it for client reports."
-    },
-    {
       "question": "What problems should a Meta ads client report flag?",
       "answer": "Flag ads Meta rejected or limited, learning-limited ad sets, signs of creative fatigue such as rising frequency with falling click-through rate, campaigns that are active but barely spending, and ad sets spending over pace or above the target cost per result. Say what you did about each."
+    },
+    {
+      "question": "How do you send a white-label Facebook ads report to an agency?",
+      "answer": "Write it in the agency's name, logo and report format, send it to the agency rather than the end client, and add a short internal note listing changes, approvals needed and likely client questions. Deliver it before the agency's working day starts, and never contact or name the end client."
     },
     {
       "question": "How do change logs build trust with ad clients?",
