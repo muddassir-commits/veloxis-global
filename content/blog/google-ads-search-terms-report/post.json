@@ -1,0 +1,76 @@
+{
+  "title": "Google Ads Search Terms Report: A Weekly Review and Negative Keyword Routine",
+  "seoTitle": "Google Ads Search Terms Report: Weekly Review Steps",
+  "excerpt": "Use the Google Ads search terms report weekly: where to find it, which columns to add, when to add or exclude a term, negative match types and shared lists.",
+  "date": "2026-12-07",
+  "category": "Paid Ads",
+  "industry": "general",
+  "service": "paid-ads",
+  "image": "/images/people/blog/google-ads-search-terms-report-cover.jpg",
+  "imageAlt": "Hot water poured from a gooseneck kettle into a white pour-over coffee filter on a wooden table",
+  "inlineImages": [
+    {
+      "src": "/images/people/blog/google-ads-search-terms-report-1.jpg",
+      "alt": "A magnifying glass resting on an open blank notebook on a cork board, beside a red pen and a brass padlock",
+      "beforeHeading": "weekly-review-routine",
+      "caption": "Start every review with the terms that cost the most, and decide on each one: add, exclude or wait."
+    },
+    {
+      "src": "/images/people/blog/google-ads-search-terms-report-2.jpg",
+      "alt": "Black and white photo of an open spiral notebook with a blank page and a black pen beside a ruler",
+      "beforeHeading": "shared-negative-lists"
+    }
+  ],
+  "about": [
+    {
+      "name": "Google Ads",
+      "sameAs": "https://en.wikipedia.org/wiki/Google_Ads"
+    },
+    {
+      "name": "Pay-per-click",
+      "sameAs": "https://en.wikipedia.org/wiki/Pay-per-click"
+    },
+    {
+      "name": "Keyword research",
+      "sameAs": "https://en.wikipedia.org/wiki/Keyword_research"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Where is the search terms report in Google Ads?",
+      "answer": "Click the Campaigns icon, open the Insights and reports drop-down and click Search terms. To see the searches behind specific keywords only, go to Keywords, tick those keywords and click Search terms above the table. The same data is also available as a predefined report in Report editor."
+    },
+    {
+      "question": "What is the difference between a keyword and a search term?",
+      "answer": "A keyword is what you bid on in Google Ads. A search term is the exact words a person typed before your ad showed. With broad and phrase match, one keyword can bring in many different search terms, and the search terms report is where you see them and remove the ones that don't fit."
+    },
+    {
+      "question": "How often should I review the search terms report?",
+      "answer": "Weekly suits most accounts: look at the last 7 days, sorted by cost, and decide on each new term. Once a month, repeat the review over 30 or 90 days to catch terms that spend a little each week but add up. Very small accounts can review less often with a longer date range."
+    },
+    {
+      "question": "Why does the search terms report not show all my searches?",
+      "answer": "Google leaves out search terms that don't have enough query activity, to protect user privacy. That is why totals in the report are often lower than campaign totals. It is normal and not a sign that your tracking is broken."
+    },
+    {
+      "question": "What match type do negatives get when added from the search terms report?",
+      "answer": "Negatives added from a Search campaign's search terms report are added as negative exact match by default, so they block only that one search. To block a whole pattern, shorten the term to the unwanted word and change it to phrase match with quotes or broad match without symbols."
+    },
+    {
+      "question": "Do negative keywords block plurals and misspellings?",
+      "answer": "No. Google says negative keywords don't match close variants, so excluding job does not block jobs. Add each plural, spelling and variation you see in the report as its own negative keyword, or you will keep paying for those searches."
+    },
+    {
+      "question": "How many negative keywords and lists can I have?",
+      "answer": "Google allows up to 20 negative keyword lists per account, each holding up to 5,000 negative keywords. Account-level negative keywords, which apply to all Search and Shopping inventory including Performance Max, are capped at 1,000 per account."
+    },
+    {
+      "question": "Can I see search terms for Performance Max campaigns?",
+      "answer": "Yes. On the Search terms page, choose Search terms and landing pages for Performance Max from the drop-down. Google says data is available from March 2023. Exclude unwanted searches with campaign or account-level negative keywords, which apply to Search and Shopping inventory."
+    },
+    {
+      "question": "Should I exclude a search term that has clicks but no sales?",
+      "answer": "Only if the search shows the wrong intent. If it is relevant and has spent little, wait for more data. If it is relevant and has spent a lot with no sales, check the landing page, price and bid first, then exclude it only if the search is too broad to convert."
+    }
+  ]
+}

@@ -472,6 +472,10 @@ export const BLOG_MESSAGES: Record<string, { ref: string; message: string }> = {
     ref: 'blog-white-label-meta',
     message: 'I read your guide on white label Meta ads management. My agency sells Facebook and Instagram ads and I am looking for a partner to run them behind our brand. Can we talk?',
   },
+  'google-ads-search-terms-report': {
+    ref: 'blog-search-terms-review',
+    message: 'I read your guide on the Google Ads search terms report. I think my ads are showing for the wrong searches. Can you check my search terms and negatives?',
+  },
   'white-label-google-ads-management': {
     ref: 'blog-white-label-gads',
     message: 'I read your guide on white label Google Ads management. My agency has clients who want Google Ads and I am looking for a partner to run them. Can we talk?',
