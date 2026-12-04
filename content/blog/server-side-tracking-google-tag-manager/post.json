@@ -1,0 +1,67 @@
+{
+  "title": "Server-Side Tracking with Google Tag Manager: Step-by-Step Setup",
+  "seoTitle": "Server-Side Tracking in Google Tag Manager: Setup Guide",
+  "excerpt": "Set up server-side tracking in Google Tag Manager: tagging server, custom domain, GA4, Google Ads and Meta Conversions API tags, consent and testing.",
+  "date": "2026-12-08",
+  "category": "Guides",
+  "industry": "ecommerce",
+  "service": "paid-ads",
+  "image": "/images/people/blog/server-side-tracking-google-tag-manager-cover.jpg",
+  "imageAlt": "A dim server room with rows of dark glass server cabinets on both sides under ceiling lights",
+  "inlineImages": [
+    {
+      "src": "/images/people/blog/server-side-tracking-google-tag-manager-1.jpg",
+      "alt": "A red data cable with a black connector lying on a wooden desk in front of blurred server hardware",
+      "beforeHeading": "custom-domain",
+      "caption": "Serve the tagging server from your own domain so it works in a first-party context."
+    },
+    {
+      "src": "/images/people/blog/server-side-tracking-google-tag-manager-2.jpg",
+      "alt": "Close-up of the numbered ethernet ports on a silver network switch",
+      "beforeHeading": "test-and-debug"
+    }
+  ],
+  "about": [
+    { "name": "Google Tag Manager", "sameAs": "https://en.wikipedia.org/wiki/Google_Tag_Manager" },
+    { "name": "Google Analytics", "sameAs": "https://en.wikipedia.org/wiki/Google_Analytics" },
+    { "name": "Web tracking", "sameAs": "https://en.wikipedia.org/wiki/Web_tracking" }
+  ],
+  "faqs": [
+    {
+      "question": "What is server-side tracking in Google Tag Manager?",
+      "answer": "It is a setup where your tags run in a server container you host instead of in the visitor's browser. The browser sends one stream of events to your tagging server, and the server forwards them to GA4, Google Ads, Meta and other tools, so you control exactly what each vendor receives."
+    },
+    {
+      "question": "Do I still need a web container with server-side GTM?",
+      "answer": "Yes. The web container stays on your site and collects events, usually through the Google tag. You add the server_container_url setting so those events go to your tagging server. The server container then runs the vendor tags that used to run in the browser, which keeps the browser side lighter."
+    },
+    {
+      "question": "How much does server-side Google Tag Manager cost?",
+      "answer": "Google's Cloud Run guide estimates each tagging server at about $45 a month in US dollars with default settings and recommends running at least two. Your bill depends on traffic, the number of instances and logging. Use the Google Cloud Pricing Calculator linked from Google's setup guide for your own estimate."
+    },
+    {
+      "question": "Why should the tagging server use my own domain?",
+      "answer": "Google says the default cloud address runs in a third-party context and only allows JavaScript cookies. Serving the tagging server from a subdomain such as metrics.yourstore.com, or a path on your main site, puts it in a first-party context and gives it access to server-set cookies, which Google describes as more durable."
+    },
+    {
+      "question": "Does server-side tracking get around cookie consent?",
+      "answer": "No. The Google tag adds the visitor's consent choices to each request it sends your server, and Google's server tags respect them, for example by not reading Google Ads cookies when ad_storage is denied. Your cookie banner and privacy laws still decide what you may collect. Gate non-Google server tags on consent yourself."
+    },
+    {
+      "question": "How do I avoid counting conversions twice with server-side GTM?",
+      "answer": "Send each conversion to each platform from one place. After the server-side Google Ads tag works, remove the browser Google Ads conversion tag, as Google advises. For Meta, keep the Pixel but pass the same event ID to the Pixel and the server event so Meta deduplicates them. Also switch off duplicate app events."
+    },
+    {
+      "question": "Can I send Meta Conversions API events through server-side GTM?",
+      "answer": "Yes. Meta publishes a Conversions API Tag template for server containers. You add it from the template gallery, enter your Pixel ID and access token, trigger it on GA4 client events, set first_party_collection to true in the web Google tag, and test with a test event code in Events Manager."
+    },
+    {
+      "question": "How do I test server-side tracking?",
+      "answer": "Check that your tagging server URL followed by /healthy shows ok. Then open Preview in the web and server containers together, load your site and place a test order. Confirm the requests arrive, each tag shows as succeeded, and GA4, Google Ads and Meta Events Manager each receive the event once."
+    },
+    {
+      "question": "Does server-side GTM work with Shopify?",
+      "answer": "Yes, with some limits. Shopify runs Tag Manager inside a custom pixel under Settings, Customer events, and you push Shopify's standard events such as checkout_completed to the data layer. Custom pixels run in a sandbox, so Tag Assistant can't detect the tags there; use the server container's Preview to confirm requests arrive."
+    }
+  ]
+}

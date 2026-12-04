@@ -1,0 +1,199 @@
+<p><strong>To set up server-side tracking with Google Tag Manager, create a server container, provision a tagging server (Google Cloud Run or another host), map it to a subdomain of your site, then point your web container's Google tag at that URL with the server_container_url setting. Add GA4, Google Ads and Meta tags in the server container, test in Preview, then remove the duplicate browser tags.</strong></p>
+<p>This guide is for e-commerce and D2C store owners, marketers and developers in the US, UK, Canada and Australia who already use Google Tag Manager in the browser and want to move their measurement to a server they control. It covers when server-side tagging is worth it, the setup step by step with the exact menu names, the custom domain, sending GA4, Google Ads and Meta Conversions API data, consent mode, testing, Shopify specifics and what it costs to run.</p>
+<p>Most of the guides that rank for this keyword are written by hosting vendors and lead you to their own product, often without saying what the setup costs to run, how consent works on the server or how to avoid counting every sale twice. Every step below links to Google's, Meta's or Shopify's own documentation, which we checked on 4 December 2026. Menu labels in Tag Manager change from time to time; if one differs in your account, look for the closest match.</p>
+
+<h2 id="what-is-server-side-tracking">What is server-side tracking in Google Tag Manager?</h2>
+<p><strong>Server-side tracking moves your tags out of the visitor's browser and into a container that runs on a server you control.</strong> Google describes it as moving measurement from your website or app "to a server-side processing container" on Google Cloud or another platform of your choosing (<a href="https://developers.google.com/tag-platform/tag-manager/server-side/intro" target="_blank" rel="noopener">Google: An introduction to server-side tagging</a>).</p>
+<p>You still keep a normal web container on your site, but it does less. In the classic setup, the browser loads a GA4 tag, a Google Ads tag, a Meta Pixel and whatever else you run, and each one sends its own request to its own vendor. With server-side tagging, the browser sends one stream of events to your tagging server, and the server decides what to forward to each vendor.</p>
+<p>The server container uses three building blocks, and they work a little differently from the web container you know:</p>
+<ul>
+  <li><strong>Clients</strong> receive the incoming requests and turn them into events. A GA4 client comes installed by default. Google notes that the first client to claim a request stops any other client from handling it, so client order matters.</li>
+  <li><strong>Triggers</strong> look at each event and decide which tags fire, just like in a web container.</li>
+  <li><strong>Tags</strong> take the event data and send it on, for example to Google Analytics, Google Ads or Meta's Conversions API.</li>
+</ul>
+<p>Google lists the main benefits as one container serving several sources, control over what data leaves your server, and permissions that limit what each tag can do. The data still comes from the visitor's browser, so server-side tagging is not a way around a cookie banner or ad blocker settings. It changes who sends the data, not whether you are allowed to collect it.</p>
+
+<h2 id="do-you-need-it">Do you need server-side tracking, or is browser tracking enough?</h2>
+<p><strong>You need it when you run paid ads on more than one platform, care about first-party cookies and want one place to control what each vendor receives.</strong> A small store running only Google Ads through a platform app can often stay on browser tracking and spend the effort elsewhere.</p>
+<table>
+  <thead>
+    <tr><th>Situation</th><th>Browser (client-side) tags</th><th>Server-side GTM</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>One ad platform, set up through a native app</td><td>Usually enough</td><td>Optional; adds cost and upkeep</td></tr>
+    <tr><td>GA4, Google Ads and Meta ads together</td><td>Three or more vendor scripts in the browser</td><td>One event stream, forwarded to each vendor</td></tr>
+    <tr><td>Meta Conversions API needed</td><td>Needs an app or partner integration</td><td>Meta's own server tag template is available</td></tr>
+    <tr><td>Cookie durability</td><td>JavaScript cookies only</td><td>Server-set cookies when served from your own domain</td></tr>
+    <tr><td>Control over data sent to vendors</td><td>Each vendor script decides</td><td>You can remove or change fields before forwarding</td></tr>
+    <tr><td>Running cost</td><td>None beyond your site</td><td>A hosting bill and someone to maintain it</td></tr>
+  </tbody>
+</table>
+<p>A useful rule of thumb: if you can't name who will look after the tagging server, check its health and update it, wait. A tagging server that quietly fails loses data from every vendor at once, which is worse than the browser setup you started with.</p>
+
+<h2 id="what-you-need">What do you need before you start?</h2>
+<p><strong>You need publish access to your web GTM container, permission to create a new container, a Google Cloud account with billing, and access to your domain's DNS.</strong> Google's Cloud Run guide lists the Project Creator and Billing Account User roles in Google Cloud as prerequisites (<a href="https://developers.google.com/tag-platform/tag-manager/server-side/cloud-run-setup-guide" target="_blank" rel="noopener">Google: Set up server-side tagging with Cloud Run</a>).</p>
+<ul>
+  <li><strong>Google Tag Manager:</strong> an existing web container that already fires your GA4 Google tag, plus admin rights on the account to create a server container.</li>
+  <li><strong>Google Cloud:</strong> a billing account. Creating one needs the Billing Account Creator role.</li>
+  <li><strong>DNS access:</strong> wherever your domain is managed (your registrar, Cloudflare or your store platform), so you can add a record for a subdomain such as <code>metrics.yourstore.com</code>.</li>
+  <li><strong>Platform IDs:</strong> your GA4 measurement ID, your Google Ads conversion ID and label, and if you run Meta ads, your Pixel ID and a Conversions API access token from Events Manager.</li>
+  <li><strong>A test plan:</strong> one product you can buy and refund, or a test order method your store supports.</li>
+</ul>
+
+<h2 id="set-up-server-container">How do you set up the server container and tagging server?</h2>
+<p><strong>Create a server container in Tag Manager, let Tag Manager provision Cloud Run for you, then check the server answers.</strong> Google offers automatic provisioning through Tag Manager or manual provisioning in Google Cloud. If you host elsewhere, Google's <a href="https://developers.google.com/tag-platform/tag-manager/server-side/manual-setup-guide" target="_blank" rel="noopener">manual setup guide</a> covers running the tagging image with Docker.</p>
+<ol>
+  <li>In Tag Manager, open your account, click <strong>Create container</strong>, give it a name such as "yourstore.com server" and choose <strong>Server</strong> as the target platform.</li>
+  <li>Choose <strong>Automatically provision tagging server</strong>, select or create a billing account and click through. Tag Manager creates two services in Google Cloud: a tagging server and a preview server.</li>
+  <li>If you prefer to provision by hand, choose <strong>Manually provision tagging server</strong>, copy the container config string, and deploy it in Google Cloud following Google's Cloud Run guide.</li>
+  <li>In Google Cloud, open <strong>Cloud Run</strong>, select the tagging service and check its scaling. Google recommends a minimum of 2 instances to reduce the risk of losing data during an outage, and an autoscaling range of 2 to 10 servers, which it expects to handle about 35 to 350 requests per second depending on your tags (<a href="https://developers.google.com/tag-platform/tag-manager/server-side/cloud-run-setup-guide" target="_blank" rel="noopener">Google: Cloud Run setup guide</a>). To change these, click <strong>Edit &amp; Deploy New Revision</strong>.</li>
+  <li>Set a billing alert in Google Cloud, as Google's guide advises, so a traffic spike can't surprise you.</li>
+  <li>Open the default Cloud Run URL with <code>/healthy</code> on the end. The page should show <code>ok</code>.</li>
+  <li>Back in Tag Manager, click <strong>Preview</strong> in the server container. If the preview page loads, the tagging server and preview server are connected.</li>
+</ol>
+<p>At this point the server works but sits on a <code>run.app</code> address, which is a third-party domain from your site's point of view. The next step fixes that.</p>
+
+<h2 id="custom-domain">How do you connect a custom domain to the tagging server?</h2>
+<p><strong>Serve the tagging server from your own domain, either a subdomain like <code>metrics.yourstore.com</code> or a path like <code>yourstore.com/metrics</code>.</strong> Google says the default cloud domain "runs in a third-party context" and only allows JavaScript cookies; the same-origin and subdomain options give full access to server-set cookies (<a href="https://developers.google.com/tag-platform/tag-manager/server-side/custom-domain" target="_blank" rel="noopener">Google: Map a custom domain</a>).</p>
+<table>
+  <thead>
+    <tr><th>Option</th><th>Example</th><th>What it takes</th><th>Server-set cookies</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Same origin (Google's best practice)</td><td><code>www.yourstore.com/metrics</code></td><td>A CDN or load balancer that forwards that path to the tagging server</td><td>Yes</td></tr>
+    <tr><td>Subdomain (most common)</td><td><code>metrics.yourstore.com</code></td><td>A DNS record for the subdomain</td><td>Yes</td></tr>
+    <tr><td>Default domain</td><td><code>...run.app</code></td><td>Nothing; works out of the box</td><td>No, JavaScript cookies only</td></tr>
+  </tbody>
+</table>
+<p>For most stores the subdomain is the practical choice:</p>
+<ol>
+  <li>In Google Cloud, follow Cloud Run's custom domain steps (or put a load balancer in front, which Google's guide also covers) and add <code>metrics.yourstore.com</code>.</li>
+  <li>Copy the DNS records Google Cloud shows you and add them at your DNS provider exactly as given.</li>
+  <li>Wait for the certificate to be issued, then open <code>https://metrics.yourstore.com/healthy</code> and check it shows <code>ok</code>.</li>
+  <li>In Tag Manager, open the server container, go to <strong>Admin</strong> &gt; <strong>Container Settings</strong>, click <strong>Add URL</strong>, paste <code>https://metrics.yourstore.com</code> and click <strong>Save</strong>.</li>
+</ol>
+<p>Pick a neutral subdomain name. Use the same subdomain on every site that shares the container; Google's guide notes that when you add several URLs, their paths must match.</p>
+
+<h2 id="send-ga4-data">How do you send GA4 data from the web container to the server?</h2>
+<p><strong>Add <code>server_container_url</code> to your Google tag's configuration settings in the web container, and add a GA4 tag in the server container that fires on events from the GA4 client.</strong> These steps follow Google's own <a href="https://developers.google.com/tag-platform/learn/sst-fundamentals/5-sst-setup-analytics" target="_blank" rel="noopener">server-side tagging fundamentals course</a>.</p>
+<h3 id="ga4-server-side">In the server container</h3>
+<ol>
+  <li>Go to <strong>Clients</strong> and open the <strong>GA4</strong> client. Leave <strong>Priority</strong> at 0 and keep <strong>Default GA4 paths</strong> ticked so it claims GA4 requests. Save.</li>
+  <li>Go to <strong>Tags</strong> &gt; <strong>New</strong> &gt; <strong>Tag Configuration</strong> and choose <strong>Google Analytics: GA4</strong>. The default fields can stay as they are.</li>
+  <li>Under <strong>Triggering</strong>, create a <strong>Custom</strong> trigger set to <strong>Some Events</strong>, with the built-in variable <strong>Client Name</strong> equals <code>GA4</code>. Note that the value is the client's name, not its type.</li>
+  <li>Save the trigger as "All GA4 events" and the tag as "GA4".</li>
+</ol>
+<h3 id="ga4-web-side">In the web container</h3>
+<ol>
+  <li>Open your existing <strong>Google tag</strong> (the one with your GA4 measurement ID).</li>
+  <li>Under <strong>Configuration settings</strong>, add a parameter named <code>server_container_url</code> with the value <code>https://metrics.yourstore.com</code>. If several Google tags need it, create a user-defined variable of the type <strong>Google tag: Configuration settings</strong> and attach it to each tag instead.</li>
+  <li>Keep your GA4 Event tags as they are. Because they use the same Google tag, their events now go to your server.</li>
+  <li>If your site sends a Content-Security-Policy header, allow your tagging server domain in <code>img-src</code> and <code>connect-src</code>, as Google's <a href="https://developers.google.com/tag-platform/tag-manager/server-side/send-data" target="_blank" rel="noopener">send data guide</a> explains.</li>
+</ol>
+<p>Open Preview in both containers at once, load a page on your site, and you should see a <code>collect?v=2</code> request arrive in the server container's summary panel.</p>
+
+<h2 id="google-ads-server-side">How do you track Google Ads conversions server-side?</h2>
+<p><strong>Add a Conversion Linker tag and a Google Ads Conversion Tracking tag in the server container, triggered by the same GA4 event your web container sends for the conversion.</strong> Google's <a href="https://developers.google.com/tag-platform/tag-manager/server-side/ads-setup" target="_blank" rel="noopener">server-side Google Ads setup guide</a> walks through it in this order:</p>
+<ol>
+  <li>In the server container, go to <strong>Tags</strong> &gt; <strong>New</strong>, choose <strong>Conversion Linker</strong> and trigger it on all events. Skip this if one already exists.</li>
+  <li>Make sure the web container sends the conversion as a GA4 event, for example <code>purchase</code> with <code>value</code>, <code>currency</code> and <code>transaction_id</code>.</li>
+  <li>In the server container, create a <strong>Google Ads Conversion Tracking</strong> tag. Paste the <strong>Conversion ID</strong> and <strong>Conversion Label</strong> from the conversion action in Google Ads.</li>
+  <li>Trigger it with a <strong>Custom</strong> trigger where <strong>Event Name</strong> equals <code>purchase</code>. Google says the tag reads the transaction ID, value and currency from the e-commerce fields by itself.</li>
+  <li>For enhanced conversions, create a <strong>User-Provided Data</strong> variable in the web container, assign it to the Google tag's <code>user_data</code> parameter, and save the server tag again.</li>
+  <li>Test, then <strong>remove the Google Ads conversion tag from the web container</strong>. Google's guide says to do this to avoid duplicate data.</li>
+</ol>
+<p>That last step is the one most setups miss. If a store app, the web container and the server container all report the same purchase to Google Ads, Smart Bidding learns from inflated numbers. Our guide to <a href="/blog/google-ads-conversion-tracking-shopify">Google Ads conversion tracking on Shopify</a> explains how to spot and remove duplicate purchase tags.</p>
+
+<h2 id="meta-conversions-api">How do you send Meta Conversions API events through server-side GTM?</h2>
+<p><strong>Install Meta's "Conversions API Tag" template in the server container, trigger it on GA4 client events, and deduplicate against the browser Pixel with a shared event ID.</strong> Meta documents this setup on its <a href="https://developers.facebook.com/documentation/ads-commerce/conversions-api/guides/gtm-server-side" target="_blank" rel="noopener">Conversions API for GTM server-side page</a>.</p>
+<ol>
+  <li>In the web container's Google tag, add the configuration parameter <code>first_party_collection</code> set to <code>true</code>. Meta says this is required to pass <code>user_data</code>.</li>
+  <li>In the server container, open <strong>Templates</strong> &gt; <strong>Search Gallery</strong> and add <strong>Conversions API Tag</strong> by facebookincubator.</li>
+  <li>Create a tag from it with your <strong>Pixel ID</strong> and Conversions API <strong>access token</strong>, set the action source to website, and trigger it on events from the GA4 client.</li>
+  <li>Generate one unique ID per event in the browser and push it to the data layer. Send it to the Meta Pixel as <code>eventID</code> and to the GA4 event as <code>event_id</code>, so Meta can match the browser and server copies and count them once.</li>
+  <li>In Meta Events Manager, open your dataset, go to <strong>Test events</strong>, copy the test code into the tag's <code>test_event_code</code> field and fire a test. Remove the test code before you publish.</li>
+</ol>
+<p>Keep the Meta Pixel running in the browser. Meta's own guide fires the Pixel and the server event from the same trigger and relies on deduplication, rather than replacing one with the other. If Meta's reported purchases still differ from your store's orders after this, our guide to <a href="/blog/meta-ads-shopify-sales-mismatch">why Meta ads and Shopify sales don't match</a> covers the other common causes.</p>
+
+<h2 id="consent-mode">How does consent mode work with server-side tagging?</h2>
+<p><strong>Consent travels with each request: the Google tag in the browser adds the visitor's consent choices to the requests it sends your server, and Google's server tags respect them.</strong> Google says you configure consent mode in the web container; only region-specific advanced consent mode also needs settings in the server container (<a href="https://developers.google.com/tag-platform/tag-manager/server-side/consent-mode" target="_blank" rel="noopener">Google: Consent mode and server-side tagging</a>).</p>
+<ul>
+  <li><strong>GA4:</strong> with <code>analytics_storage</code> denied under basic consent mode, Google tags are blocked and no Analytics cookies are set or read.</li>
+  <li><strong>Google Ads conversions:</strong> with <code>ad_storage</code> denied, Google Ads cookies are not written or read. Google notes the Conversion Linker tag must be installed in the server container for this to work.</li>
+  <li><strong>Non-Google tags:</strong> Meta and other third-party tags in the server container do not read Google's consent signals automatically. Add a trigger condition or a consent variable so they only fire when the visitor has agreed.</li>
+</ul>
+<p>Moving tags to a server does not change what you are allowed to collect. Your cookie banner, privacy policy and the laws that apply to your shoppers (such as GDPR in the UK and EU, or US state privacy laws) still decide what can be sent.</p>
+<p><em>This is general information, not legal advice. Consent rules checked against Google's documentation on 4 December 2026.</em></p>
+
+<h2 id="test-and-debug">How do you test that server-side tracking works?</h2>
+<p><strong>Run Preview in the web and server containers side by side, place a real test order, and confirm each tag shows as succeeded and each platform receives one event.</strong> Work through this list in order:</p>
+<table>
+  <thead>
+    <tr><th>Check</th><th>Where</th><th>What good looks like</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Server health</td><td><code>https://metrics.yourstore.com/healthy</code></td><td>The page shows <code>ok</code></td></tr>
+    <tr><td>Requests arrive</td><td>Server container Preview, summary panel</td><td>A <code>collect?v=2</code> request per page view and event</td></tr>
+    <tr><td>Tags fire</td><td>Server Preview, <strong>Tags</strong> tab</td><td>GA4, Google Ads and Meta tags listed as succeeded</td></tr>
+    <tr><td>No errors</td><td>Server Preview, <strong>Console</strong> tab</td><td>No red error lines</td></tr>
+    <tr><td>GA4 receives data</td><td>GA4 <strong>Realtime</strong> or <strong>DebugView</strong></td><td>Your test events appear once</td></tr>
+    <tr><td>Meta receives data</td><td>Events Manager <strong>Test events</strong></td><td>Browser and server copies of each event, sharing one event ID</td></tr>
+    <tr><td>Google Ads receives data</td><td>Goals &gt; Conversions summary</td><td>The status moves to recording; only ad-click orders count</td></tr>
+    <tr><td>One sale, one conversion</td><td>Compare platform totals with orders over a week</td><td>No doubling compared with before</td></tr>
+  </tbody>
+</table>
+<p>Google's guide notes that if a product's data is missing, check that an event actually fires: a <code>config</code> command alone usually sends nothing, apart from GA4's automatic page view.</p>
+
+<h2 id="shopify-notes">What changes if your store runs on Shopify?</h2>
+<p><strong>On Shopify, checkout and order events come from Shopify's customer events, so Tag Manager usually runs inside a custom pixel that pushes those events to the data layer.</strong> Shopify's <a href="https://help.shopify.com/en/manual/promoting-marketing/pixels/custom-pixels/gtm-tutorial" target="_blank" rel="noopener">Google Tag Manager tutorial</a> explains the pattern and its limits:</p>
+<ul>
+  <li>Paste the GTM <code>&lt;head&gt;</code> snippet, without the <code>&lt;script&gt;</code> tags, into a new custom pixel under <strong>Settings</strong> &gt; <strong>Customer events</strong>.</li>
+  <li>Subscribe to Shopify's standard events with <code>analytics.subscribe</code> and push them to <code>window.dataLayer</code>. Shopify maps <code>checkout_completed</code> to GA4's <code>purchase</code> and <code>product_added_to_cart</code> to <code>add_to_cart</code>.</li>
+  <li>Custom pixels run in a sandbox, so outbound clicks can't be tracked automatically, and Google Tag Assistant's troubleshooting does not detect Google tags inside custom pixels. Shopify recommends its Pixel Helper to check events instead.</li>
+  <li>Use your server container's Preview to confirm the requests arrive, since browser-side debugging is limited in the sandbox.</li>
+</ul>
+<p>Before you build this, check which Shopify apps already send purchases to Google and Meta. If the Google &amp; YouTube app or the Facebook &amp; Instagram app already reports purchases, switch those events off in one place, or you will count each order twice. If you'd rather have this built and tested for you, our <a href="/services/shopify-development">Shopify development</a> team sets up tracking as part of store builds.</p>
+
+<h2 id="costs">How much does server-side tracking cost to run?</h2>
+<p><strong>On Google Cloud Run, Google estimates each server at about $45 a month (USD) with its default settings, and it recommends running at least two.</strong> Each server in that estimate is a Cloud Run instance with 1 vCPU and 0.5 GB of memory, billed with CPU always allocated (<a href="https://developers.google.com/tag-platform/tag-manager/server-side/cloud-run-setup-guide" target="_blank" rel="noopener">Google: Cloud Run setup guide</a>, checked 4 December 2026). Use the Google Cloud Pricing Calculator linked from that page for your own estimate.</p>
+<ul>
+  <li><strong>Scaling:</strong> the maximum instances setting is your worst-case cost ceiling. Cloud Run only starts extra instances when traffic needs them.</li>
+  <li><strong>Logging:</strong> Google warns that request logs can be costly above 1 million requests a month, and shows how to exclude them in <strong>Logs Router</strong> with the filter <code>NOT LOG_ID("run.googleapis.com/requests")</code>.</li>
+  <li><strong>Managed hosts:</strong> third-party hosting services also run server containers for a monthly fee. Compare their current pricing pages against your traffic before you pick one.</li>
+  <li><strong>People:</strong> the biggest cost is often the time to maintain it. Google's guide includes steps for updating the tagging server image; someone needs to own that.</li>
+</ul>
+<p>If you only want Google's scripts to load from your own domain, Google also offers <a href="https://developers.google.com/tag-platform/tag-manager/server-side/dependency-serving" target="_blank" rel="noopener">Google tag gateway for advertisers</a>, which serves scripts such as gtm.js first-party through a CDN or your tagging server. It builds on the same server container and custom domain covered above.</p>
+
+<h2 id="checklist">Server-side tracking setup checklist</h2>
+<p><strong>Use this checklist to confirm nothing is missing before you rely on the data.</strong></p>
+<ol>
+  <li>Server container created and tagging server provisioned, with at least 2 instances.</li>
+  <li>Billing alert set in Google Cloud.</li>
+  <li><code>/healthy</code> returns <code>ok</code> on your custom subdomain.</li>
+  <li>Custom domain added under <strong>Admin</strong> &gt; <strong>Container Settings</strong>.</li>
+  <li><code>server_container_url</code> added to the web Google tag.</li>
+  <li>GA4 tag in the server container, triggered on Client Name equals GA4.</li>
+  <li>Conversion Linker and Google Ads Conversion Tracking tags in the server container.</li>
+  <li>Meta Conversions API tag with a shared event ID for deduplication.</li>
+  <li>Consent mode set in the web container; third-party server tags gated on consent.</li>
+  <li>Duplicate browser conversion tags and app events switched off.</li>
+  <li>Test order checked in GA4, Google Ads and Meta Events Manager.</li>
+  <li>Request log exclusion added if you expect high traffic.</li>
+</ol>
+<p>Once tracking is clean, the next job is using it well. Our <a href="/blog/performance-max-for-ecommerce">Performance Max for e-commerce guide</a> and <a href="/blog/meta-ads-audit-checklist">Meta ads audit checklist</a> both assume the conversion data feeding your bids is accurate. You can see how we work with online stores on our <a href="/industries/ecommerce">e-commerce marketing page</a>, and how we run campaigns on our <a href="/services/paid-ads">paid ads service page</a> and <a href="/services/ecommerce-marketing">e-commerce marketing service page</a>.</p>
+<p>Not sure whether your store's tracking is counting sales correctly today? Ask for a <a href="/free-audit">free audit</a> and we'll check your tags, conversions and duplicates before you spend time on a server setup.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+  <li><a href="https://developers.google.com/tag-platform/tag-manager/server-side/intro" target="_blank" rel="noopener">Google for Developers: An introduction to server-side tagging</a></li>
+  <li><a href="https://developers.google.com/tag-platform/tag-manager/server-side/cloud-run-setup-guide" target="_blank" rel="noopener">Google for Developers: Set up server-side tagging with Cloud Run</a></li>
+  <li><a href="https://developers.google.com/tag-platform/tag-manager/server-side/manual-setup-guide" target="_blank" rel="noopener">Google for Developers: Manual setup guide</a></li>
+  <li><a href="https://developers.google.com/tag-platform/tag-manager/server-side/custom-domain" target="_blank" rel="noopener">Google for Developers: Map a custom domain to a tagging server</a></li>
+  <li><a href="https://developers.google.com/tag-platform/learn/sst-fundamentals/5-sst-setup-analytics" target="_blank" rel="noopener">Google for Developers: Server-side tagging fundamentals, configuring the GA4 data stream</a></li>
+  <li><a href="https://developers.google.com/tag-platform/tag-manager/server-side/send-data" target="_blank" rel="noopener">Google for Developers: Send data to server-side Tag Manager</a></li>
+  <li><a href="https://developers.google.com/tag-platform/tag-manager/server-side/ads-setup" target="_blank" rel="noopener">Google for Developers: Set up Google Ads conversion tracking with server-side tagging</a></li>
+  <li><a href="https://developers.google.com/tag-platform/tag-manager/server-side/consent-mode" target="_blank" rel="noopener">Google for Developers: Consent mode and server-side tagging</a></li>
+  <li><a href="https://developers.google.com/tag-platform/tag-manager/server-side/dependency-serving" target="_blank" rel="noopener">Google for Developers: Google tag gateway for advertisers</a></li>
+  <li><a href="https://developers.facebook.com/documentation/ads-commerce/conversions-api/guides/gtm-server-side" target="_blank" rel="noopener">Meta for Developers: Conversions API for Google Tag Manager server-side</a></li>
+  <li><a href="https://help.shopify.com/en/manual/promoting-marketing/pixels/custom-pixels/gtm-tutorial" target="_blank" rel="noopener">Shopify Help Center: Google Tag Manager custom pixel tutorial</a></li>
+</ul>
