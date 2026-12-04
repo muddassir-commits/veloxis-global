@@ -528,6 +528,10 @@ export const BLOG_MESSAGES: Record<string, { ref: string; message: string }> = {
     ref: 'blog-gads-shopify-tracking',
     message: 'I read your guide on Google Ads conversion tracking for Shopify. I want to make sure my store counts each sale once in Google Ads. Can you check my tracking?',
   },
+  'server-side-tracking-google-tag-manager': {
+    ref: 'blog-sgtm-setup',
+    message: 'I read your guide on server-side tracking with Google Tag Manager. I want my online store tracking to send clean data to Google and Meta. Can you check my setup?',
+  },
   'performance-max-for-ecommerce': {
     ref: 'blog-pmax-ecom-setup',
     message: 'I read your guide on Performance Max for e-commerce. I want to run Performance Max for my online store without wasting budget. Can you check my setup?',
