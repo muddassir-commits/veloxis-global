@@ -472,6 +472,10 @@ export const BLOG_MESSAGES: Record<string, { ref: string; message: string }> = {
     ref: 'blog-white-label-meta',
     message: 'I read your guide on white label Meta ads management. My agency sells Facebook and Instagram ads and I am looking for a partner to run them behind our brand. Can we talk?',
   },
+  'ppc-client-report-template': {
+    ref: 'blog-ppc-monthly-report',
+    message: 'I read your guide on PPC client report templates. I want clearer monthly reports for my Google and Meta ads. Can you help me set this up?',
+  },
   'google-ads-search-terms-report': {
     ref: 'blog-search-terms-review',
     message: 'I read your guide on the Google Ads search terms report. I think my ads are showing for the wrong searches. Can you check my search terms and negatives?',

@@ -1,0 +1,67 @@
+{
+  "title": "PPC Client Report Template: What a Monthly Report Should Contain",
+  "seoTitle": "PPC Client Report Template: Monthly Report Outline",
+  "excerpt": "A copy-ready PPC client report template: the five pages to send, which metrics to show, when to pull the data, commentary wording and what to leave out.",
+  "date": "2026-12-09",
+  "category": "Paid Ads",
+  "industry": "general",
+  "service": "paid-ads",
+  "image": "/images/people/blog/ppc-client-report-template-cover.jpg",
+  "imageAlt": "A blank sheet of paper on a wooden clipboard on a grey desk, next to a cup of coffee and a small potted plant",
+  "inlineImages": [
+    {
+      "src": "/images/people/blog/ppc-client-report-template-1.jpg",
+      "alt": "Top view of an open laptop with a dark screen on a grey wooden table, between a cup of black coffee and a potted basil plant",
+      "beforeHeading": "build-and-automate",
+      "caption": "Save the report once in each platform and schedule it; write only the summary and plan by hand."
+    },
+    {
+      "src": "/images/people/blog/ppc-client-report-template-2.jpg",
+      "alt": "A silver and black pen lying on an open diary page with hourly time slots and a small monthly calendar",
+      "beforeHeading": "weekly-or-monthly"
+    }
+  ],
+  "about": [
+    { "name": "Pay-per-click", "sameAs": "https://en.wikipedia.org/wiki/Pay-per-click" },
+    { "name": "Google Ads", "sameAs": "https://en.wikipedia.org/wiki/Google_Ads" },
+    { "name": "Key performance indicator", "sameAs": "https://en.wikipedia.org/wiki/Performance_indicator" }
+  ],
+  "faqs": [
+    {
+      "question": "What should a monthly PPC report for a client include?",
+      "answer": "It should include the goal and reporting period, a short summary, results against target, a breakdown by channel and campaign, a log of what you changed and why, and next month's plan with any decisions the client must make. Detailed keyword, audience and ad tables go in an appendix at the back."
+    },
+    {
+      "question": "Which metrics matter most in a PPC client report?",
+      "answer": "Lead with the metric that matches the client's goal: conversions and cost per lead for lead generation, or revenue and return on ad spend for online stores. Add spend and budget pacing, then only the metrics that explain a change, such as conversion rate, cost per click and click-through rate."
+    },
+    {
+      "question": "Why do last month's Google Ads conversions keep changing?",
+      "answer": "Google Ads credits most conversions to the date of the click, not the date of the sale, and Google says reporting can lag 24 to 48 hours. A click on the last days of the month that converts later adds to that month afterwards. Pull data at least two days after month end."
+    },
+    {
+      "question": "Can I add Google Ads and Meta conversions together in a report?",
+      "answer": "No. Both platforms can claim credit for the same sale or lead, so adding them double counts. Show each platform's conversions on its own row. If the client needs one total, use the orders or leads recorded in their own store or CRM for the same period."
+    },
+    {
+      "question": "Should PPC reports be weekly or monthly?",
+      "answer": "Send a full report monthly, because a month usually holds enough conversions to show a trend. If the client wants more contact, add a short weekly note covering spend pacing, anything broken, changes made and one thing to watch. Hold a longer review once a quarter to set budget and goals."
+    },
+    {
+      "question": "What should I leave out of a PPC client report?",
+      "answer": "Leave out numbers that don't change a decision: impressions as a headline, full keyword lists, combined totals across platforms, optimization scores, and charts without a comment. Translate platform jargon into what it means for the client. Send invoices and fees separately so the report stays about performance."
+    },
+    {
+      "question": "How do I schedule a Google Ads report to email automatically?",
+      "answer": "Go to Report editor in the Campaigns menu, open your saved report, select the email and schedule icon, choose the account users who should receive it, the frequency and the file format, then click Save. Google says scheduled reports start running at 3 AM in the account's time zone."
+    },
+    {
+      "question": "Can I build a free PPC dashboard for clients?",
+      "answer": "Yes. Looker Studio has a free Google Ads connector: create a data source, choose the Google Ads connector, pick the account and create a report with scorecards and a campaign table. Meta and Microsoft Advertising data need a separate connector or a monthly file upload."
+    },
+    {
+      "question": "How should I report a bad month to a client?",
+      "answer": "Put it on page one. State the result against target, the main cause, what you have already done about it, and what you will do if it doesn't recover by a set date. Separate facts from your judgment, and never bury a problem the client might find on their own."
+    }
+  ]
+}
