@@ -36,8 +36,8 @@
       "answer": "EOI stands for Expression of Interest. In real estate it is a form and payment that gives a buyer priority at a project launch. In tenders, jobs and business deals it means a first, usually non-binding, statement of interest made before any final contract is signed."
     },
     {
-      "question": "What is an EOI cheque or EOI payment?",
-      "answer": "It is the EOI amount paid to the developer, by cheque or bank transfer, with the EOI form. It secures your priority in the launch and is usually adjusted against the booking amount if you go ahead. Make it out to the developer's company, never in cash, and get a receipt naming the project."
+      "question": "What does EOI amount mean?",
+      "answer": "The EOI amount is the money a buyer pays with the EOI form to secure priority at a project launch. It is paid by cheque or bank transfer to the developer's company, is usually adjusted against the booking amount if you go ahead, and is refunded only on the conditions written in the EOI terms."
     },
     {
       "question": "Is EOI the same as booking a flat?",
@@ -60,9 +60,9 @@
       "answer": "It is risky and widely seen as a breach. Section 3 of the RERA Act bars promoters from advertising, booking, selling or inviting people to purchase units in a project that must be registered until it is registered. Penalties under Section 59 reach 10% of the project cost. Buyers should check the RERA number first."
     },
     {
-      "question": "What should I check before paying an EOI?",
-      "answer": "Check the project's RERA number on the state RERA website, written refund terms and timelines, that payment goes by cheque or bank transfer to the developer's company account, a receipt naming the project and amount, and how allotment will work: first-come, draw or floor-wise release."
+      "question": "What does EOI mean in Dubai or Australia?",
+      "answer": "The full form is the same, Expression of Interest. In Dubai off-plan launches it is close to the Indian meaning: registered interest that gives priority but no guaranteed unit. In Australia it is a sale method where buyers submit private written offers by a deadline, usually with no advertised price."
     }
   ],
-  "updated": "2026-11-05"
+  "updated": "2026-12-06"
 }
