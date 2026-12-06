@@ -540,6 +540,10 @@ export const BLOG_MESSAGES: Record<string, { ref: string; message: string }> = {
     ref: 'blog-pmax-ecom-setup',
     message: 'I read your guide on Performance Max for e-commerce. I want to run Performance Max for my online store without wasting budget. Can you check my setup?',
   },
+  'influencer-marketing-for-d2c-india': {
+    ref: 'blog-influencer-d2c',
+    message: 'I read your influencer marketing guide. I run an online store and want to work with creators and track which ones bring orders. Can you help?',
+  },
   'claude-for-marketing': {
     ref: 'blog-claude-mktg',
     message: 'I read your guide on using Claude for marketing. I want to set up AI for our ad copy, content and reports without losing our brand voice. Can you help?',

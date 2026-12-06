@@ -1,0 +1,67 @@
+{
+  "title": "Influencer Marketing for D2C Brands in India: A Step-by-Step Guide",
+  "seoTitle": "Influencer Marketing for D2C Brands in India: Step by Step",
+  "excerpt": "Influencer marketing for D2C brands in India, step by step: vet creators, brief them, pick barter or paid deals, follow ASCI rules and track sales by code.",
+  "date": "2026-12-10",
+  "category": "Growth Tips",
+  "service": "paid-ads",
+  "industry": "ecommerce",
+  "image": "/images/people/blog/influencer-marketing-for-d2c-india-cover.jpg",
+  "imageAlt": "A black smartphone held sideways in a tripod phone clamp against a blurred brown background",
+  "inlineImages": [
+    {
+      "src": "/images/people/blog/influencer-marketing-for-d2c-india-2.jpg",
+      "alt": "Several boxes wrapped in brown kraft paper and tied with red satin ribbon bows on a white surface",
+      "beforeHeading": "deal-types-and-tax",
+      "caption": "Free product is still a material connection: gifted posts need a disclosure label too."
+    },
+    {
+      "src": "/images/people/blog/influencer-marketing-for-d2c-india-1.jpg",
+      "alt": "A silver fountain pen resting on an open spiral notebook with blank lined pages on a wooden table",
+      "beforeHeading": "agreement-checklist"
+    }
+  ],
+  "about": [
+    { "name": "Influencer marketing", "sameAs": "https://en.wikipedia.org/wiki/Influencer_marketing" },
+    { "name": "Direct-to-consumer", "sameAs": "https://en.wikipedia.org/wiki/Direct-to-consumer" },
+    { "name": "Advertising Standards Council of India", "sameAs": "https://en.wikipedia.org/wiki/Advertising_Standards_Council_of_India" }
+  ],
+  "faqs": [
+    {
+      "question": "How should a D2C brand start influencer marketing in India?",
+      "answer": "Start with one goal and one proven product. Shortlist creators whose audience matches your buyers, send a short brief and written agreement, and give each creator a unique discount code and tracked link. Run a small test round first, then rebook only the creators whose posts bring orders after returns."
+    },
+    {
+      "question": "Do gifted or barter influencer posts need a disclosure label in India?",
+      "answer": "Yes. ASCI's guidelines define a material connection to include free products, even ones received unsolicited, so a gifted post must carry a label such as #Ad, #Collaboration or Free gift. The Department of Consumer Affairs also says paid or barter endorsements must use a clear disclosure word."
+    },
+    {
+      "question": "Which disclosure labels does ASCI allow for influencer posts?",
+      "answer": "ASCI permits Advertisement, Ad, Sponsored, Collaboration, Partnership, Employee, Free gift, Affiliate, Instagram's Paid Partnership tag and YouTube's Includes Paid Promotion tag. The label must be in English or the language of the post, upfront and not buried among hashtags. ASCI says the platform tool is in addition to the creator's own label."
+    },
+    {
+      "question": "How long must the disclosure stay on an influencer video?",
+      "answer": "ASCI says the label must stay at least 3 seconds on videos of 15 seconds or less, for one third of the length on videos over 15 seconds and under 2 minutes, and for the whole brand section on longer videos. Live streams need it announced at the start and end."
+    },
+    {
+      "question": "Is TDS applicable on free products given to influencers?",
+      "answer": "It can be. India's tax law requires TDS on benefits given in the course of business, now under Section 393(1) of the Income-tax Act, 2025, which replaced Section 194R. CBDT guidance said products returned after the shoot are not covered, but products the influencer keeps are. Ask your CA about your case."
+    },
+    {
+      "question": "Should a D2C brand pay influencers or offer barter?",
+      "answer": "Use barter for small creators and first tests, a fixed fee when you need guaranteed posts, deadlines and usage rights, and commission for creators who keep selling. Many brands combine a small fee with commission. Whatever the deal, put it in writing and include the disclosure duty."
+    },
+    {
+      "question": "How do you track sales from each influencer?",
+      "answer": "Give each creator a unique discount code and a tracked link with UTM parameters such as utm_medium=influencer and utm_content set to their handle. Each week, count orders per code from your store export and purchases per campaign in Google Analytics, after removing cancelled, returned and RTO orders."
+    },
+    {
+      "question": "What should an influencer agreement include?",
+      "answer": "It should list the deliverables and posting dates, one review round, the disclosure duty, approved claims, content usage rights and their duration, partnership ad permission, any exclusivity, payment terms with TDS handling, commission rules for returns, delivery of raw clips, and what happens if a post is late or removed."
+    },
+    {
+      "question": "What are partnership ads and why use them with influencers?",
+      "answer": "Partnership ads are Meta ads that run from a creator's handle and your brand's together, with the creator's permission. They let you put ad spend behind a creator post that already sells, so it reaches people who follow neither account. Creators can grant permission per post, through an ad code, or account-wide."
+    }
+  ]
+}
