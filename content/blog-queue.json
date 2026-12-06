@@ -386,7 +386,8 @@
         "/services/paid-ads"
       ],
       "audience": "international",
-      "status": "todo"
+      "status": "done",
+      "date": "2026-12-03"
     },
     {
       "slug": "google-ads-conversion-tracking-shopify",
@@ -404,7 +405,8 @@
         "/services/paid-ads"
       ],
       "audience": "international",
-      "status": "todo"
+      "status": "done",
+      "date": "2026-12-04"
     },
     {
       "slug": "google-merchant-center-suspension-fix",
@@ -422,7 +424,8 @@
         "/services/paid-ads"
       ],
       "audience": "international",
-      "status": "todo"
+      "status": "done",
+      "date": "2026-12-05"
     },
     {
       "slug": "google-ads-search-terms-report",
@@ -440,7 +443,8 @@
         "/services/paid-ads"
       ],
       "audience": "international",
-      "status": "todo"
+      "status": "done",
+      "date": "2026-12-07"
     },
     {
       "slug": "server-side-tracking-google-tag-manager",
@@ -458,7 +462,8 @@
         "/services/paid-ads"
       ],
       "audience": "international",
-      "status": "todo"
+      "status": "done",
+      "date": "2026-12-08"
     },
     {
       "slug": "ppc-client-report-template",
@@ -476,7 +481,8 @@
         "/services/paid-ads"
       ],
       "audience": "international",
-      "status": "todo"
+      "status": "done",
+      "date": "2026-12-09"
     },
     {
       "slug": "meta-ads-for-ecommerce-india",
@@ -493,7 +499,8 @@
         "/industries/ecommerce",
         "/tools/website-audit"
       ],
-      "status": "todo"
+      "status": "done",
+      "date": "2026-11-26"
     },
     {
       "slug": "ai-automation-small-business",
@@ -510,7 +517,8 @@
         "/services/ai-automation",
         "/services/ecommerce-marketing"
       ],
-      "status": "todo"
+      "status": "done",
+      "date": "2026-11-25"
     },
     {
       "slug": "product-page-conversion-rate-optimization",
@@ -527,7 +535,8 @@
         "/industries/ecommerce",
         "/tools/website-audit"
       ],
-      "status": "todo"
+      "status": "done",
+      "date": "2026-11-27"
     },
     {
       "slug": "meta-ads-creative-fatigue",
@@ -561,8 +570,9 @@
         "/free-audit",
         "https://brightroas.veloxisglobal.com/check"
       ],
-      "status": "todo",
-      "note": "Meta ads series (16 Nov 2026): end with the BrightROAS free Meta ads health check CTA, true facts only (copy the wording used in content/blog/meta-ads-not-spending)."
+      "status": "done",
+      "note": "Meta ads series (16 Nov 2026): end with the BrightROAS free Meta ads health check CTA, true facts only (copy the wording used in content/blog/meta-ads-not-spending).",
+      "date": "2026-11-28"
     },
     {
       "slug": "google-shopping-ads-india",
@@ -579,7 +589,8 @@
         "/industries/ecommerce",
         "/tools/website-audit"
       ],
-      "status": "todo"
+      "status": "done",
+      "date": "2026-11-29"
     },
     {
       "slug": "claude-for-marketing",
@@ -596,7 +607,8 @@
         "/services/ai-automation",
         "/services/ecommerce-marketing"
       ],
-      "status": "todo"
+      "status": "done",
+      "date": "2026-11-30"
     },
     {
       "slug": "performance-max-for-ecommerce",
@@ -613,7 +625,8 @@
         "/industries/ecommerce",
         "/tools/website-audit"
       ],
-      "status": "todo"
+      "status": "done",
+      "date": "2026-12-01"
     },
     {
       "slug": "diwali-sale-campaign-ecommerce",
@@ -666,8 +679,9 @@
         "/free-audit",
         "https://brightroas.veloxisglobal.com/check"
       ],
-      "status": "todo",
-      "note": "Meta ads series (16 Nov 2026): end with the BrightROAS free Meta ads health check CTA, true facts only (copy the wording used in content/blog/meta-ads-not-spending)."
+      "status": "done",
+      "note": "Meta ads series (16 Nov 2026): end with the BrightROAS free Meta ads health check CTA, true facts only (copy the wording used in content/blog/meta-ads-not-spending).",
+      "date": "2026-12-02"
     },
     {
       "slug": "ai-generated-ads-rules",
