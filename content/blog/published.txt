@@ -14,6 +14,7 @@ good-roas-for-ecommerce
 google-ads-conversion-tracking-shopify
 google-ads-for-d2c-brands
 google-ads-for-real-estate-india
+google-ads-search-terms-report
 google-ads-vs-meta-ads-real-estate-india
 google-business-profile-checklist
 google-merchant-center-suspension-fix
