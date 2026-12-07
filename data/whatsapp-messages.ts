@@ -544,6 +544,10 @@ export const BLOG_MESSAGES: Record<string, { ref: string; message: string }> = {
     ref: 'blog-influencer-d2c',
     message: 'I read your influencer marketing guide. I run an online store and want to work with creators and track which ones bring orders. Can you help?',
   },
+  'ai-generated-ads-rules': {
+    ref: 'blog-ai-ads-label',
+    message: 'I read your guide on AI-generated ads. I want to use AI images and video in my ads but keep them honest and labelled correctly. Can you help?',
+  },
   'claude-for-marketing': {
     ref: 'blog-claude-mktg',
     message: 'I read your guide on using Claude for marketing. I want to set up AI for our ad copy, content and reports without losing our brand voice. Can you help?',

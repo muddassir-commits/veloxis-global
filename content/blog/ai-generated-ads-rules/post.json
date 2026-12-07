@@ -1,0 +1,67 @@
+{
+  "title": "AI-Generated Ads in India: Rules, Labels and How to Use Them",
+  "seoTitle": "AI Generated Ads in India: Label Rules and Setup Steps",
+  "excerpt": "AI generated ads in India: which need a label under ASCI's 2026 rules, how to label them in Google Ads and Meta, a test plan and a pre-launch checklist.",
+  "date": "2026-12-11",
+  "category": "AI Automation",
+  "service": "ai-automation",
+  "industry": "general",
+  "image": "/images/people/blog/ai-generated-ads-rules-cover.jpg",
+  "imageAlt": "A half-open laptop glowing with rainbow colours on its keyboard and screen against a black background",
+  "inlineImages": [
+    {
+      "src": "/images/people/blog/ai-generated-ads-rules-1.jpg",
+      "alt": "A white robotic hand reaching down towards an open human hand on a white background",
+      "beforeHeading": "label-on-meta",
+      "caption": "Platforms label some AI ads themselves, but the brand still decides what is honest to show."
+    },
+    {
+      "src": "/images/people/blog/ai-generated-ads-rules-2.jpg",
+      "alt": "Well-used paintbrushes with paint-stained wooden handles standing in two pots",
+      "beforeHeading": "test-ai-vs-real"
+    }
+  ],
+  "about": [
+    { "name": "Synthetic media", "sameAs": "https://en.wikipedia.org/wiki/Synthetic_media" },
+    { "name": "Advertising Standards Council of India", "sameAs": "https://en.wikipedia.org/wiki/Advertising_Standards_Council_of_India" },
+    { "name": "Generative artificial intelligence", "sameAs": "https://en.wikipedia.org/wiki/Generative_artificial_intelligence" }
+  ],
+  "faqs": [
+    {
+      "question": "Are AI-generated ads legal in India?",
+      "answer": "Yes. No Indian law bans ads made with AI, but they must follow the same honesty rules as any ad. The IT Rules amended in February 2026 make platforms label AI content, and ASCI's 2026 guidelines say which AI ads brands must label and which they must never run, such as fake testimonials."
+    },
+    {
+      "question": "Which AI ads need a label under ASCI's guidelines?",
+      "answer": "A label is required when the AI content could change a buyer's decision and would mislead without one. ASCI's examples are AI influencers, a real person's cloned face or voice even with consent, realistic made-up scenes, products not built yet, AI sound showing a core feature, and sponsored AI product recommendations."
+    },
+    {
+      "question": "Which AI ads are banned even with a label?",
+      "answer": "ASCI says these break its Code even if labelled: AI-made endorsements or testimonials that falsely suggest a real person used or recommended the product, exaggerated AI results such as fake before-and-after images, non-existent places shown as real, and deepfakes or anyone's likeness used without consent."
+    },
+    {
+      "question": "Do AI backgrounds or AI-written ad copy need a label?",
+      "answer": "No. ASCI lists routine edits, colour correction, purely decorative backgrounds, ambient music, obvious fantasy effects, AI-written or refined ad copy and accessibility uses like subtitles as needing no label, as long as they do not change the substance or core claims of the ad."
+    },
+    {
+      "question": "What label wording should I use on an AI ad?",
+      "answer": "ASCI accepts platform labels or your own, such as \"Audio/Video created using AI\" or \"Audio/Video enhanced using AI\", or other wording that accurately informs the buyer. Sponsored AI recommendations must say \"Sponsored by [Brand]\". Put the label where people can read it on a phone."
+    },
+    {
+      "question": "How do I add an AI label in Google Ads?",
+      "answer": "Go to Tools, then Asset studio, then Asset library. Select the asset, choose \"Label this asset as created or edited with AI\" and click Save. While building a campaign, use the Review assets prompt and Manage AI label. Google shows visible labels on ads targeting India, among other regions."
+    },
+    {
+      "question": "Does Meta label AI-generated ads automatically?",
+      "answer": "Partly. Meta adds an \"AI info\" label to ad images made or heavily edited with its own generative AI tools and has said it will detect third-party AI tools through industry signals. The label usually sits in the three-dot menu, or next to Sponsored when the ad shows an AI-made photorealistic person."
+    },
+    {
+      "question": "When did India's AI labelling rules start?",
+      "answer": "The IT Rules amendment on synthetically generated information was notified on 10 February 2026 and took effect on 20 February 2026. ASCI's advertising guidelines were released in September 2026 and take effect three months after publication, which puts them at about the end of December 2026."
+    },
+    {
+      "question": "Do AI ads perform better than real creative?",
+      "answer": "There is no rule either way, so test it. Run the AI and real versions as an A/B test with one difference, the same budget and audience, and judge on cost per purchase or qualified lead. Also watch comments and return rates, because an AI ad can win clicks and lose trust."
+    }
+  ]
+}
