@@ -33,6 +33,16 @@ const nextConfig = {
         ],
       },
       {
+        // Free tools: shared result links (?url=...) and tool APIs are never indexed (canonical = clean URL).
+        source: '/tools/:path*',
+        has: [{ type: 'query', key: 'url' }],
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }],
+      },
+      {
+        source: '/api/tools/:path*',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }],
+      },
+      {
         source: '/fonts/:path*',
         headers: [
           {

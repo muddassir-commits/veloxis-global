@@ -27,11 +27,15 @@ export async function sendEmail({
   subject,
   text,
   html,
+  attachments,
+  replyTo,
 }: {
   to: string | string[];
   subject: string;
   text?: string;
   html?: string;
+  attachments?: { filename: string; content: Buffer; contentType?: string }[];
+  replyTo?: string;
 }) {
   if (!process.env.SMTP_USER) {
     console.warn('SMTP credentials not configured. Skipping email send.');
@@ -47,6 +51,8 @@ export async function sendEmail({
       subject,
       text,
       html,
+      attachments,
+      replyTo,
     });
     console.log('Message sent: %s', info.messageId);
     return { success: true, messageId: info.messageId };

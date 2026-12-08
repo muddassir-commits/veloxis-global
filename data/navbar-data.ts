@@ -60,6 +60,7 @@ export const primaryLinks: { title: string; href: string; activeAlso?: string[] 
   { title: 'Results', href: '/case-studies' },
   { title: 'Blog', href: '/blog', activeAlso: ['/guides'] },
   { title: 'About', href: '/about' },
+  { title: 'Free Tools', href: '/tools' },
 ];
 
 /** The header's main button: the short audit form on /offer (Cal.com booking comes in the funnel step). */

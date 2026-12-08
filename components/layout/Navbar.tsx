@@ -46,7 +46,7 @@ const icons: Record<NavIcon, React.ComponentType<{ className?: string }>> = {
 
 /**
  * Navbar — 'use client' for scroll, pathname and menu state.
- * Desktop: Offer, Results, Blog, About, Book a Call (dropdowns from navMenus, if any, come first).
+ * Desktop: Offer, Results, Blog, About, Free Tools, Book a Call (dropdowns from navMenus, if any, come first).
  * Mobile: a drawer with the same links, then Contact.
  */
 export const Navbar: React.FC = () => {
