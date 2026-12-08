@@ -66,6 +66,7 @@ real-estate-whatsapp-message-templates
 rera-advertisement-rules
 rera-number-check
 rera-registration-for-agents
+server-side-tracking-google-tag-manager
 shopify-store-conversion-checklist
 ugc-ads-for-d2c
 what-is-eoi-in-real-estate
