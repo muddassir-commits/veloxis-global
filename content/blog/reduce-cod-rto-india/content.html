@@ -1,0 +1,172 @@
+<p><strong>To reduce RTO in e-commerce, stop bad orders before they ship: make the phone number and full address required at checkout, confirm every cash on delivery (COD) order on WhatsApp, limit COD for risky orders instead of removing it, dispatch fast, and act on every failed delivery within 24 hours.</strong></p>
+<p>This guide is for founders and operations teams at Indian online stores and D2C brands, on Shopify or any other platform, who ship COD orders through a courier aggregator or direct courier accounts. It walks through the fixes in the order a parcel travels: measuring your RTO, cleaning up checkout, confirming COD orders, setting COD rules, dispatch and courier choice, handling non-delivery reports (NDRs), and a weekly review. Every step has the exact setting, message or rule to use.</p>
+<p>Most pages that rank for this keyword are written by courier, payment or checkout companies and end with a pitch for their own tool. Few show the native Shopify settings, the WhatsApp message rules from Meta, or the consumer law point about COD fees. We cover those, and we link every figure to where it came from.</p>
+<p><em>Shopify, Meta and courier panel menus change often. The settings and rules below were checked on 8 December 2026.</em></p>
+
+<h2 id="what-is-rto">What is RTO in e-commerce and why is it worst on COD?</h2>
+<p><strong>RTO (return to origin) is a parcel that could not be delivered and travels back to your warehouse.</strong> You pay to ship it out, often pay again to bring it back, and the stock sits in transit for days while it could have been sold to someone else. It is different from a customer return, where the buyer received the product and sent it back.</p>
+<p>Cash on delivery makes RTO more likely because the buyer has paid nothing when the courier arrives. Changing their mind, being away from home, or having ordered on impulse costs them nothing. <a href="https://shipping.amazon.in/blog/what-is-rto-how-to-reduce-return-to-origin">Amazon Shipping's guide to RTO</a>, citing Shipway's FY25 shipping data, puts RTO at about 26% for COD and non-prepaid orders against under 2% for prepaid orders. Treat any single figure as a rough industry reading, not a target: your own rate depends on your category, cities, couriers and customers.</p>
+<p>The common causes fall into four groups:</p>
+<ul>
+  <li><strong>Address and contact problems:</strong> missing house number or landmark, wrong pincode, a phone number that does not connect.</li>
+  <li><strong>Buyer not available:</strong> nobody at home when the courier comes, and no one answers the call.</li>
+  <li><strong>COD refusal:</strong> the buyer no longer wants the order, ordered on several sites, or does not have cash ready.</li>
+  <li><strong>Slow or poor delivery:</strong> long dispatch times, a courier that is weak in that area, and failed attempts nobody follows up.</li>
+</ul>
+<p>Each fix below targets one of these causes. None of them needs you to switch COD off for everyone.</p>
+
+<h2 id="measure-rto">How do you calculate your RTO rate and what it costs?</h2>
+<p><strong>Your RTO rate is the number of orders returned to origin divided by the number of orders shipped in the same period, shown as a percentage.</strong> Calculate it separately for COD and prepaid orders, because a blended number hides where the losses are.</p>
+<ol>
+  <li>Export last month's shipments from your courier panel or aggregator, with order ID, payment method, pincode, courier, status and NDR reason.</li>
+  <li>Count orders with the final status RTO (or RTO delivered) and divide by all shipped orders. Do this for COD and prepaid on their own.</li>
+  <li>Group RTOs by pincode, product, courier and NDR reason. This tells you which fix matters first.</li>
+  <li>Work out the cost of one RTO with this formula: forward shipping charge + RTO (return) charge + packing material + any COD handling fee charged on the failed order + the cost of damaged or unsellable stock.</li>
+  <li>Multiply the cost of one RTO by your monthly RTO count. Add the ad cost of those orders if you want the full picture: you paid to win an order that never became revenue.</li>
+</ol>
+<p>Fill in the formula with the rates on your own courier contract; they vary widely between couriers, weight slabs and zones. Then tag every RTO with one reason code so you can see patterns:</p>
+<table>
+  <thead>
+    <tr><th>Reason code</th><th>What it means</th><th>Main fix</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>ADDRESS</td><td>Incomplete, wrong or unreachable address</td><td>Checkout fields and address check before dispatch</td></tr>
+    <tr><td>NOT-REACHABLE</td><td>Phone off, wrong number or no answer</td><td>Required phone field, WhatsApp confirmation</td></tr>
+    <tr><td>REFUSED</td><td>Buyer refused the parcel at the door</td><td>COD confirmation, COD rules, prepaid nudge</td></tr>
+    <tr><td>NOT-AVAILABLE</td><td>Nobody at home on all attempts</td><td>Delivery window message, fast NDR action</td></tr>
+    <tr><td>COURIER</td><td>Courier did not attempt or marked a false attempt</td><td>Escalation with proof, courier allocation by area</td></tr>
+    <tr><td>OTHER</td><td>Damaged, cancelled late, or anything else</td><td>Packaging, cancellation flow</td></tr>
+  </tbody>
+</table>
+<p>Also fix how you read ad results. Ads Manager counts a purchase when the order is placed, so a refused COD parcel still shows as a sale. Our guide on <a href="/blog/meta-ads-shopify-sales-mismatch">why Meta and Shopify numbers don't match</a> explains the gap, and <a href="/blog/good-roas-for-ecommerce">what a good ROAS is for e-commerce</a> shows how to set a target on delivered orders.</p>
+
+<h2 id="fix-checkout">How do you stop bad addresses and phone numbers at checkout?</h2>
+<p><strong>Make the phone number required, ask for the address in separate clear fields, and check the pincode before the buyer can choose COD.</strong> An order that cannot be delivered is cheapest to stop before it is placed.</p>
+<p>On Shopify, use these steps:</p>
+<ol>
+  <li>Go to <strong>Settings &gt; Checkout</strong> in the Shopify admin.</li>
+  <li>In the checkout form options, set the shipping address phone number to <strong>Required</strong> and save. <a href="https://help.shopify.com/manual/checkout-settings/checkout-form-options">Shopify's help page on checkout form options</a> says Optional is the default on new stores, so check this on yours.</li>
+  <li>Show the second address line (Apartment, suite, etc.) so buyers have a place for the flat number and building.</li>
+  <li>Edit the checkout text, or add a short line on the cart page, asking for "House or flat number, building and a nearby landmark".</li>
+  <li>Place a test order on your phone and confirm the fields work as you expect.</li>
+</ol>
+<p>Then add an address check that runs before dispatch. Most address and COD-verification apps, and most courier aggregators, can flag addresses that are too short, have no house number, repeat the city name only, or have a pincode the courier does not serve. Send flagged orders to a short manual check instead of shipping them as they are.</p>
+<p>For hard-to-find homes, you can ask the buyer for their DIGIPIN. India's Department of Posts describes <a href="https://www.indiapost.gov.in/digipin">DIGIPIN</a> as an open-source national addressing grid built with IIT Hyderabad, NRSC and ISRO, and it has a public web tool to find the code for any location. It does not replace the address and PIN code, so treat it as an extra field and check that your courier can use it before you ask buyers for it.</p>
+<p>A clear product page also prevents refusals: buyers who knew exactly what they were getting refuse less often. Our <a href="/blog/product-page-conversion-rate-optimization">product page conversion guide</a> covers size charts, delivery dates and photos that set the right expectation.</p>
+
+<h2 id="confirm-cod-whatsapp">How do you confirm COD orders on WhatsApp before dispatch?</h2>
+<p><strong>Send a WhatsApp message with Confirm and Cancel buttons as soon as a COD order is placed, ship only confirmed orders, and follow up once by call or message if there is no reply.</strong> A buyer who confirms has checked their address and intent; a buyer who cancels saves you two shipping charges.</p>
+<p>The message must go through the WhatsApp Business Platform (directly, or through a provider or a Shopify app). Meta's page on <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/utility-templates/utility-templates">utility templates</a> lists an order confirmation as a typical utility message, and warns that a utility template which includes marketing content is re-categorised as marketing. So keep the confirmation free of offers and product promotion. Quick-reply button labels can be up to 25 characters.</p>
+<p>Set it up like this:</p>
+<ol>
+  <li>Pick a WhatsApp provider or a COD confirmation app that works with your store. Check that it tags orders in Shopify (for example COD-CONFIRMED, COD-CANCELLED and COD-PENDING) and can cancel orders automatically if you choose.</li>
+  <li>Create a utility template like the one below and submit it for approval.</li>
+  <li>Trigger it on every new order where the payment method is Cash on Delivery.</li>
+  <li>Hold all orders tagged COD-PENDING from your packing list.</li>
+  <li>Send one reminder after a few hours. If there is still no reply, call once. Decide your rule for silent orders (cancel, or ship only to repeat buyers) and write it down.</li>
+  <li>Edit the address on the order before dispatch when the buyer corrects it in the chat.</li>
+</ol>
+<p>A copy-ready confirmation template (replace the parts in brackets):</p>
+<blockquote>
+  <p>Hi {{1}}, thanks for your order {{2}} from [store name].<br>
+  Amount to pay on delivery: {{3}}<br>
+  Delivery address: {{4}}<br>
+  Please confirm so we can pack your order. If the address needs a change, reply with the correct one.</p>
+  <p>[Button: Confirm order] [Button: Change address] [Button: Cancel order]</p>
+</blockquote>
+<p>For orders that stay unconfirmed, a second message can offer to switch to prepaid with a payment link, as long as it is an option and not pressure. If you want to go further, our post on <a href="/blog/whatsapp-ai-chatbot-for-business">WhatsApp AI chatbots for business</a> shows how a bot can handle address changes and questions in the same chat.</p>
+
+<h2 id="cod-rules">Should you limit cash on delivery instead of removing it?</h2>
+<p><strong>Yes, for most stores: keep COD for the buyers and areas where it is delivered reliably, and hide it or ask for part payment where RTO is high.</strong> Amazon Shipping's guide lists "removing COD will fix my RTO rate" as a misconception, because many Indian buyers will not order without it and the address and availability problems remain.</p>
+<p>Start with simple rules, then tighten them using your own RTO reports:</p>
+<table>
+  <thead>
+    <tr><th>Situation</th><th>Rule to try</th><th>Why</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Pincodes with a high RTO rate in your own data</td><td>Hide COD or require part payment</td><td>Targets the problem areas without hurting the rest</td></tr>
+    <tr><td>High-value orders</td><td>Hide COD above a cart total you choose</td><td>The loss from one refusal is larger</td></tr>
+    <tr><td>Buyers who refused a parcel before</td><td>Tag the customer and hide COD for that tag</td><td>Past behaviour is your best signal</td></tr>
+    <tr><td>Repeat buyers with delivered orders</td><td>Keep COD open</td><td>They have shown they accept deliveries</td></tr>
+    <tr><td>Products with many size or fit refusals</td><td>Keep COD, improve the size chart, confirm size on WhatsApp</td><td>The problem is expectation, not payment</td></tr>
+  </tbody>
+</table>
+<p>How to set the rules on Shopify:</p>
+<ol>
+  <li><strong>Shopify Plus:</strong> go to <strong>Apps &gt; Checkout Blocks &gt; Functions &gt; Create function</strong>, choose <strong>Hide</strong> under Payment methods, add Cash on Delivery as the hidden method, add a rule (for example cart total, customer tag or product collection), save, and set the status to <strong>Active</strong>. <a href="https://help.shopify.com/en/manual/checkout-settings/checkout-blocks/customizations/payment-methods">Shopify's Checkout Blocks guide</a> notes that rules based on shipping country or state only work once checkout has a delivery address.</li>
+  <li><strong>Other Shopify plans:</strong> use a payment customisation app from the Shopify App Store. These are built on <a href="https://shopify.dev/docs/apps/build/checkout/payments/create-payments-function">Shopify's payments function</a>, which hides a payment method by matching its name, so check the app matches "Cash on Delivery" exactly as it appears at your checkout.</li>
+  <li>Test every rule with a real checkout on a phone before you go live.</li>
+</ol>
+<p><strong>A note on COD fees.</strong> Some stores add a COD charge to push buyers to prepaid. If you do, show it clearly before the buyer reaches the final step. India's Guidelines for Prevention and Regulation of Dark Patterns, 2023, notified by the Central Consumer Protection Authority, list "drip pricing", <a href="https://theprint.in/economy/no-engaging-in-dark-patterns-govt-body-notifies-guidelines-to-curb-deception-by-e-commerce-platforms/1868311">described by ThePrint</a> as a practice where elements of prices are not revealed upfront, among the banned dark patterns. A prepaid discount shown on the product and cart pages is a cleaner way to nudge.</p>
+<p><em>This is general information, not legal advice. Rules checked on 8 December 2026; ask a lawyer about your own checkout.</em></p>
+
+<h2 id="dispatch-courier">How do faster dispatch and courier choice cut RTO?</h2>
+<p><strong>Ship confirmed orders the same or next day, send tracking at once, and give each area to the courier that delivers best there.</strong> The longer a COD buyer waits, the more likely they are to change their mind or buy elsewhere. Amazon Shipping's guide, citing Shipway's FY25 data, reports RTO of about 22% when delivery was attempted within 1 to 2 days, against about 35% when it took 5 days or more.</p>
+<ol>
+  <li>Set a dispatch cut-off time (for example, orders confirmed before a set hour ship the same day) and show the expected delivery date on the product page.</li>
+  <li>Send a WhatsApp or SMS with the tracking link when the parcel is picked up, and another on the day it is out for delivery, asking the buyer to keep the cash or a UPI app ready.</li>
+  <li>In your aggregator, set courier priority by pincode or zone using your own delivery and RTO data, not only by the cheapest rate.</li>
+  <li>Review courier performance monthly and move areas away from couriers that keep failing there.</li>
+</ol>
+<p>Your Shopify setup matters here too: slow order sync, missing tags or a theme that hides delivery dates all add friction. Our <a href="/blog/shopify-store-conversion-checklist">Shopify store conversion checklist</a> covers the store side.</p>
+
+<h2 id="handle-ndr">How do you handle a failed delivery (NDR) before it turns into RTO?</h2>
+<p><strong>Treat every non-delivery report as urgent: contact the buyer the same day, fix the address or set a new date, and request a reattempt within 24 hours.</strong> An NDR is the courier telling you a delivery attempt failed and why. If nobody acts, the parcel usually heads back to you.</p>
+<p>Shiprocket's support page on <a href="https://support.shiprocket.in/support/solutions/articles/43000664212-what-is-the-process-time-for-ndr-">NDR process time</a> asks sellers to act "at the earliest or within 24 hours", and its guide to <a href="https://www.shiprocket.in/blog/how-you-can-reattempt-delivery-with-shiprocket/">reattempting delivery</a> says you can reattempt up to three times and update the house number, phone and alternate number (not the pincode, city or state). Other aggregators and couriers have similar panels; check your own panel's limits.</p>
+<p>A daily NDR routine:</p>
+<ol>
+  <li>Open the NDR panel (in Shiprocket, the <strong>Action Required</strong> tab under NDR) at a fixed time each morning.</li>
+  <li>Send each buyer a WhatsApp message and, if there is no reply in a few hours, call.</li>
+  <li>Update the house number, landmark or alternate phone if the buyer gives them, pick a reattempt date the buyer agrees to, and request the reattempt.</li>
+  <li>If the buyer says the courier never came or never called, escalate with proof (call logs, the buyer's message).</li>
+  <li>After a second failed attempt, call before allowing a third, to confirm the buyer still wants the order.</li>
+  <li>If the buyer cancels, mark it RTO at once so the parcel comes back sooner and the stock is free.</li>
+</ol>
+<p>A copy-ready NDR message:</p>
+<blockquote>
+  <p>Hi {{1}}, our courier tried to deliver your order {{2}} today but could not reach you. Reply with a good day and time for delivery, and your house number and landmark if anything was missing. We will send the courier again.</p>
+</blockquote>
+<p>Note that this message follows a delivery problem, so keep it to the order; adding a discount or other promotion would make it a marketing message under Meta's rules.</p>
+
+<h2 id="weekly-checklist">What should you review every week to keep RTO down?</h2>
+<p><strong>Review RTO by payment method, pincode, product and courier each week, and change one rule at a time.</strong> RTO moves with seasons, sale days and new ad campaigns, so a one-time fix fades.</p>
+<table>
+  <thead>
+    <tr><th>Check</th><th>Where</th><th>Action if it looks wrong</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>COD and prepaid RTO rate</td><td>Courier panel export</td><td>Look for a jump and find the pincode, product or courier behind it</td></tr>
+    <tr><td>Share of COD orders confirmed</td><td>WhatsApp app or provider report</td><td>Check the template is delivering and the reminder runs</td></tr>
+    <tr><td>Orders still COD-PENDING</td><td>Shopify orders filtered by tag</td><td>Call, then apply your rule for silent orders</td></tr>
+    <tr><td>Open NDRs older than 24 hours</td><td>NDR panel</td><td>Act on them today</td></tr>
+    <tr><td>Top 10 RTO pincodes</td><td>Courier export grouped by pincode</td><td>Add or tighten a COD rule, or change courier for that area</td></tr>
+    <tr><td>Top RTO products</td><td>Courier export joined with order lines</td><td>Fix the product page, size chart or photos</td></tr>
+    <tr><td>Ad campaigns with high refusal rates</td><td>Orders tagged by UTM or campaign</td><td>Judge the campaign on delivered orders and adjust</td></tr>
+  </tbody>
+</table>
+<p>That last row matters more than it looks: a campaign that brings many impulse COD orders can look like a winner in Ads Manager while costing you money. Our <a href="/blog/meta-ads-for-ecommerce-india">Meta ads setup guide for Indian stores</a> explains how to judge campaigns on delivered, paid orders.</p>
+
+<h2 id="rto-quick-plan">What is a simple 30-day plan to reduce RTO?</h2>
+<p><strong>Week one is measurement, week two is checkout and confirmation, week three is COD rules, and week four is NDR and courier routines.</strong> Doing them in this order means each change can be measured against a clear starting point.</p>
+<ol>
+  <li><strong>Week 1:</strong> export last month's shipments, calculate COD and prepaid RTO, tag reasons, and list the top pincodes and products.</li>
+  <li><strong>Week 2:</strong> make the phone number required, show the second address line, and switch on WhatsApp COD confirmation with order tags.</li>
+  <li><strong>Week 3:</strong> add one or two COD rules from your data (high-RTO pincodes, high cart totals, past refusers) and a visible prepaid benefit.</li>
+  <li><strong>Week 4:</strong> start the daily NDR routine, set courier priority by area, and run the weekly review table for the first time.</li>
+</ol>
+<p>After a month, compare your COD RTO rate and your delivered revenue with the starting point. Keep what worked and test the next rule.</p>
+<p>If you'd like help setting this up, we build Shopify checkouts and order flows through our <a href="/services/shopify-development">Shopify development</a> work, set up WhatsApp confirmation and NDR messages with <a href="/services/email-whatsapp-marketing">email and WhatsApp marketing</a> and <a href="/services/ai-automation">AI automation</a>, and see how we work with <a href="/industries/ecommerce">e-commerce and D2C brands</a>. You can also run the free <a href="/tools/website-audit">website audit tool</a> or ask for a <a href="/free-audit">free audit</a> of your store.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+  <li><a href="https://shipping.amazon.in/blog/what-is-rto-how-to-reduce-return-to-origin" target="_blank" rel="noopener">Amazon Shipping: What is RTO and how can Indian SMBs reduce return-to-origin rates (citing Shipway ShipNotes FY25)</a></li>
+  <li><a href="https://help.shopify.com/manual/checkout-settings/checkout-form-options" target="_blank" rel="noopener">Shopify Help Center: Editing the checkout form options</a></li>
+  <li><a href="https://help.shopify.com/en/manual/payments/manual-payments" target="_blank" rel="noopener">Shopify Help Center: Manual payment methods (Cash on Delivery)</a></li>
+  <li><a href="https://help.shopify.com/en/manual/checkout-settings/checkout-blocks/customizations/payment-methods" target="_blank" rel="noopener">Shopify Help Center: Customizing payment methods in Checkout Blocks</a></li>
+  <li><a href="https://shopify.dev/docs/apps/build/checkout/payments/create-payments-function" target="_blank" rel="noopener">Shopify Developers: Create the payments function</a></li>
+  <li><a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/utility-templates/utility-templates" target="_blank" rel="noopener">Meta for Developers: WhatsApp utility templates</a></li>
+  <li><a href="https://www.indiapost.gov.in/digipin" target="_blank" rel="noopener">India Post: DIGIPIN</a></li>
+  <li><a href="https://theprint.in/economy/no-engaging-in-dark-patterns-govt-body-notifies-guidelines-to-curb-deception-by-e-commerce-platforms/1868311" target="_blank" rel="noopener">ThePrint: Govt body notifies guidelines to curb dark patterns on e-commerce platforms (December 2023)</a></li>
+  <li><a href="https://support.shiprocket.in/support/solutions/articles/43000664212-what-is-the-process-time-for-ndr-" target="_blank" rel="noopener">Shiprocket Support: What is the process time for NDR</a></li>
+  <li><a href="https://www.shiprocket.in/blog/how-you-can-reattempt-delivery-with-shiprocket/" target="_blank" rel="noopener">Shiprocket: How you can reattempt delivery</a></li>
+</ul>

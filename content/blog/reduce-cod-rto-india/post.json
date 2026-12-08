@@ -1,0 +1,76 @@
+{
+  "title": "How to Reduce RTO in E-commerce: A COD Playbook for Indian Stores",
+  "seoTitle": "Reduce RTO in Ecommerce: COD Fixes Step by Step",
+  "excerpt": "Reduce RTO in ecommerce step by step: required checkout fields, WhatsApp COD confirmation, Shopify COD rules, NDR follow-up and a weekly RTO review.",
+  "date": "2026-12-12",
+  "category": "Guides",
+  "industry": "ecommerce",
+  "service": "ai-automation",
+  "image": "/images/people/blog/reduce-cod-rto-india-cover.jpg",
+  "imageAlt": "Five plain cardboard storage boxes with blue lids and trims stacked against a black background",
+  "inlineImages": [
+    {
+      "src": "/images/people/blog/reduce-cod-rto-india-1.jpg",
+      "alt": "A hand holding a black smartphone with a blank screen against a black background",
+      "beforeHeading": "confirm-cod-whatsapp",
+      "caption": "Confirm every cash on delivery order on WhatsApp before it is packed."
+    },
+    {
+      "src": "/images/people/blog/reduce-cod-rto-india-2.jpg",
+      "alt": "A gloved warehouse worker scanning a frosted cardboard box with a handheld barcode scanner beside storage racks",
+      "beforeHeading": "dispatch-courier"
+    }
+  ],
+  "about": [
+    {
+      "name": "Cash on delivery",
+      "sameAs": "https://en.wikipedia.org/wiki/Cash_on_delivery"
+    },
+    {
+      "name": "E-commerce",
+      "sameAs": "https://en.wikipedia.org/wiki/E-commerce"
+    },
+    {
+      "name": "Reverse logistics",
+      "sameAs": "https://en.wikipedia.org/wiki/Reverse_logistics"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What does RTO mean in e-commerce?",
+      "answer": "RTO means return to origin: a parcel that could not be delivered and is sent back to the seller's warehouse. The seller usually pays shipping both ways and the stock is stuck in transit. It is different from a customer return, where the buyer received the product and then chose to send it back."
+    },
+    {
+      "question": "Why is RTO higher on cash on delivery orders?",
+      "answer": "A COD buyer has paid nothing when the courier arrives, so changing their mind, being away or having ordered on impulse costs them nothing. Amazon Shipping's guide, citing Shipway's FY25 data, puts RTO at about 26% for COD orders against under 2% for prepaid orders. Your own rate depends on category, cities and couriers."
+    },
+    {
+      "question": "How do I calculate my RTO rate?",
+      "answer": "Divide the number of orders returned to origin by the number of orders shipped in the same period and show it as a percentage. Calculate it separately for COD and prepaid orders, then group returns by pincode, product, courier and NDR reason. The groups show which fix to make first, so you do not change everything at once."
+    },
+    {
+      "question": "Should I stop offering cash on delivery to reduce RTO?",
+      "answer": "Usually not. Many Indian buyers will not order without COD, and address and availability problems remain even on prepaid orders. Keep COD where it is delivered reliably, and hide it or ask for part payment for high-RTO pincodes, high cart totals and buyers who refused parcels before. Set the rules from your own data."
+    },
+    {
+      "question": "How do I confirm COD orders on WhatsApp?",
+      "answer": "Use a WhatsApp Business Platform provider or a COD confirmation app that sends a utility template with Confirm, Change address and Cancel buttons when a COD order is placed. Tag orders as confirmed, cancelled or pending in Shopify, pack only confirmed ones, and send one reminder and one call to buyers who do not reply."
+    },
+    {
+      "question": "Can I hide cash on delivery for some orders on Shopify?",
+      "answer": "Yes. On Shopify Plus, go to Apps, Checkout Blocks, Functions, create a function, choose Hide under Payment methods, select Cash on Delivery and add a rule such as cart total or customer tag, then set it to Active. On other plans, use a payment customisation app built on Shopify's payments function."
+    },
+    {
+      "question": "What is an NDR and how fast should I act on it?",
+      "answer": "An NDR, or non-delivery report, is the courier telling you a delivery attempt failed and why. Act within 24 hours: contact the buyer, correct the house number or phone, agree a new date and request a reattempt. Shiprocket asks sellers to act within 24 hours and allows up to three reattempts."
+    },
+    {
+      "question": "Is it legal to charge a fee for cash on delivery in India?",
+      "answer": "Many stores add a COD fee, but it should be shown clearly before the final checkout step. India's 2023 dark patterns guidelines from the Central Consumer Protection Authority list drip pricing, where parts of the price are not revealed upfront, as a banned practice. This is general information, not legal advice."
+    },
+    {
+      "question": "Does faster dispatch really reduce RTO?",
+      "answer": "Yes, the longer a COD buyer waits, the more likely they are to refuse. Amazon Shipping's guide, citing Shipway's FY25 data, reports RTO of about 22% when delivery was attempted within one to two days, against about 35% when it took five days or more. Ship confirmed orders the same or next day."
+    }
+  ]
+}

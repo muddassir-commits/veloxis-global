@@ -552,4 +552,8 @@ export const BLOG_MESSAGES: Record<string, { ref: string; message: string }> = {
     ref: 'blog-claude-mktg',
     message: 'I read your guide on using Claude for marketing. I want to set up AI for our ad copy, content and reports without losing our brand voice. Can you help?',
   },
+  'reduce-cod-rto-india': {
+    ref: 'blog-cod-rto-fix',
+    message: 'I read your guide on reducing RTO. Too many cash on delivery orders from my online store come back undelivered. Can you help me set up COD confirmation and rules?',
+  },
 };
