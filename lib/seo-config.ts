@@ -188,9 +188,9 @@ export const pageMeta = {
     path: '/guides',
   },
   tools: {
-    title: 'Free Marketing Tools for Indian Businesses | Veloxis Global',
+    title: 'Free SEO, Google Ads & Meta Ads Tools | Veloxis Global',
     description:
-      'Free tools to find why leads are not coming or not genuine: tracking checker, website audit and more. Plain fixes, official sources, AI prompts. No sign-up.',
+      'Free marketing tools in one place: lead and tracking checks, on-page, technical and local SEO, Google Ads, Meta Ads, social media and ad calculators. No sign-up.',
     path: '/tools',
   },
   leadLeakChecker: {
