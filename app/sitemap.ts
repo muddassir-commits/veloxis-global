@@ -67,6 +67,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/contact',
     '/blog',
     '/guides',
+    '/tools',
+    '/tools/lead-leak-checker',
     '/tools/website-audit',
     '/privacy-policy',
     '/terms',

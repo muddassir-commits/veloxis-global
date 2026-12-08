@@ -187,6 +187,18 @@ export const pageMeta = {
       'Free guides on AI search (GEO, AEO), Meta and Google ads, SEO, WhatsApp automation, Reels and landing pages, with real examples from Indian real estate.',
     path: '/guides',
   },
+  tools: {
+    title: 'Free Marketing Tools for Indian Businesses | Veloxis Global',
+    description:
+      'Free tools to find why leads are not coming or not genuine: tracking checker, website audit and more. Plain fixes, official sources, AI prompts. No sign-up.',
+    path: '/tools',
+  },
+  leadLeakChecker: {
+    title: 'Lead Leak Checker: Free Meta Pixel, GA4 & Lead Form Check',
+    description:
+      'Free website tracking checker: check Meta Pixel, GA4, GTM, Conversions API, lead events and form spam in 20 seconds. Fix steps and AI prompts for each issue.',
+    path: '/tools/lead-leak-checker',
+  },
   websiteAudit: {
     title: 'Free AI Website Audit Tool: SEO, Speed & AI Search Check',
     description:

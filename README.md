@@ -112,3 +112,11 @@ add a WhatsApp page message in `data/whatsapp-messages.ts`.
 - Work on a branch and open a PR; the owner merges (Blog PRs auto-merge as described above).
 
 More: `docs/SEO.md` (keyword map, SEO rules), `docs/BLOG.md` (post format), `docs/CONTENT-PLAN.md` (history).
+
+## Free tools (/tools, since 9 Dec 2026)
+- Hub: `app/tools/page.tsx`, list of all 18 tools in `data/tools.ts` (set `status: 'live'` + `href` when a tool ships; add its path to `app/sitemap.ts`).
+- Every tool, in order: (1) safe fetch `lib/tools/safeFetch.ts` (SSRF-safe: public hosts only, checked at connect time and on every redirect, 10 s, 3 MB); (2) **business profile** `lib/tools/businessProfile.ts` (reads what the business is from the site; the visitor can correct it; when the site can't be read, ask the visitor); (3) checks with Pass/Warning/Fail; (4) **Fix Kit** for every Warning/Fail.
+- Fix Kit: types `lib/fix-kit/types.ts`, prompt builder `lib/fix-kit/render.ts`, one template file per tool in `lib/fix-kit/templates/` (register in `templates/index.ts`), UI `components/tools/FixKit.tsx`. Each template: problem, why, official sources (Google/Meta/MDN/Cloudflare/WhatsApp/GoI only), platform-aware steps, AI prompt (role, task, constraints, verify). No invented stats.
+- Abuse guards `lib/tools/guard.ts`: burst limit, daily quota (Supabase `consume_tool_quota`: 30 scans / 3 reports per visitor per day), Cloudflare Turnstile when `NEXT_PUBLIC_TURNSTILE_SITE_KEY` + `TURNSTILE_SECRET_KEY` are set in Vercel.
+- "Email me the report": `app/api/tools/report` re-runs the check server-side, emails a PDF (`lib/tools/pdf.ts`) and inserts into Supabase `tool_reports`; trigger `crm_from_tool_report` creates the CRM lead (source `tools`).
+- Tool 1: Lead Leak Checker (`app/tools/lead-leak-checker`, engine `lib/tools/lead-leak.ts`, API `app/api/tools/lead-leak-checker`).
