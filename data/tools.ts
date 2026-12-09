@@ -14,22 +14,29 @@ export type ToolCategoryId =
   | 'content-ai'
   | 'calculators';
 
+/** Icon names used on /tools (mapped to lucide icons in app/tools/icons.ts). */
+export type ToolIconName =
+  | 'radar' | 'file-text' | 'gauge' | 'map-pin' | 'mouse-pointer' | 'megaphone' | 'clapperboard' | 'sparkles'
+  | 'calculator' | 'message-circle' | 'heart-pulse' | 'pen-line';
+
 export interface ToolCategory {
   id: ToolCategoryId;
   name: string;
   desc: string;
+  /** Optional icon shown on tool cards whose home category this is. */
+  icon?: ToolIconName;
 }
 
 export const toolCategories: ToolCategory[] = [
-  { id: 'leads', name: 'Leads & Tracking', desc: 'Find why leads are not coming or not genuine, and track where every enquiry came from.' },
-  { id: 'seo-onpage', name: 'SEO: On-page', desc: 'Titles, content, headings, images and structured data on each page.' },
-  { id: 'seo-technical', name: 'SEO: Technical', desc: 'Speed, mobile, indexing, redirects, robots.txt and sitemaps.' },
-  { id: 'seo-offpage', name: 'SEO: Off-page & Local', desc: 'Google Business Profile, reviews, citations and links from other sites.' },
-  { id: 'google-ads', name: 'Google Ads', desc: 'Conversion tags, keywords, negatives, ad copy and landing page checks.' },
-  { id: 'meta-ads', name: 'Meta Ads', desc: 'Pixel and Conversions API, audiences, ad copy, creatives and lead forms for Facebook and Instagram.' },
-  { id: 'social', name: 'Social Media', desc: 'Instagram, YouTube and WhatsApp Business: bios, captions, hooks and content plans.' },
-  { id: 'content-ai', name: 'Content & AI Writing', desc: 'Keyword ideas, briefs, FAQs and follow-up messages written for your business and city.' },
-  { id: 'calculators', name: 'Calculators', desc: 'ROAS, cost per lead, budgets and margins, worked out in ₹.' },
+  { id: 'leads', name: 'Leads & Tracking', desc: 'Find why leads are not coming or not genuine, and track where every enquiry came from.', icon: 'radar' },
+  { id: 'seo-onpage', name: 'SEO: On-page', desc: 'Titles, content, headings, images and structured data on each page.', icon: 'file-text' },
+  { id: 'seo-technical', name: 'SEO: Technical', desc: 'Speed, mobile, indexing, redirects, robots.txt and sitemaps.', icon: 'gauge' },
+  { id: 'seo-offpage', name: 'SEO: Off-page & Local', desc: 'Google Business Profile, reviews, citations and links from other sites.', icon: 'map-pin' },
+  { id: 'google-ads', name: 'Google Ads', desc: 'Conversion tags, keywords, negatives, ad copy and landing page checks.', icon: 'mouse-pointer' },
+  { id: 'meta-ads', name: 'Meta Ads', desc: 'Pixel and Conversions API, audiences, ad copy, creatives and lead forms for Facebook and Instagram.', icon: 'megaphone' },
+  { id: 'social', name: 'Social Media', desc: 'Instagram, YouTube and WhatsApp Business: bios, captions, hooks and content plans.', icon: 'clapperboard' },
+  { id: 'content-ai', name: 'Content & AI Writing', desc: 'Keyword ideas, briefs, FAQs and follow-up messages written for your business and city.', icon: 'sparkles' },
+  { id: 'calculators', name: 'Calculators', desc: 'ROAS, cost per lead, budgets and margins, worked out in ₹.', icon: 'calculator' },
 ];
 
 export interface FreeTool {
@@ -42,21 +49,23 @@ export interface FreeTool {
   href?: string;
   /** Extra words people search with (not shown). */
   tags?: string;
+  /** Shown in the "Start here" list at the top of /tools (live tools only). */
+  featured?: boolean;
 }
 
 export const freeTools: FreeTool[] = [
   // Leads & Tracking
-  { slug: 'lead-leak-checker', name: 'Lead Leak Checker', cats: ['leads', 'meta-ads', 'google-ads'], status: 'live', href: '/tools/lead-leak-checker', desc: 'Find why leads are not coming or not genuine: GA4, Meta Pixel, Conversions API, lead events, form spam, phone checks, WhatsApp and call tracking.', tags: 'tracking checker pixel ga4 gtm capi form spam fake leads conversion' },
+  { slug: 'lead-leak-checker', name: 'Lead Leak Checker', cats: ['leads', 'meta-ads', 'google-ads'], status: 'live', href: '/tools/lead-leak-checker', desc: 'Find why leads are not coming or not genuine: GA4, Meta Pixel, Conversions API, lead events, form spam, phone checks, WhatsApp and call tracking.', tags: 'tracking checker pixel ga4 gtm capi form spam fake leads conversion', featured: true },
   { slug: 'lead-finder', name: 'Lead Finder', cats: ['leads'], status: 'live', href: '/tools/lead-finder', desc: 'Pick a business type and city, get a list of businesses with phone and website from open map data, ready as CSV.', tags: 'b2b leads list prospects scraper google maps' },
   { slug: 'lead-generation-plan', name: 'Lead Generation Plan Builder', cats: ['leads'], status: 'live', href: '/tools/lead-generation-plan', desc: 'Business type, city and budget in, a channel plan out: Google Business Profile, Meta lead ads, WhatsApp, landing page, referrals.', tags: 'marketing plan strategy' },
-  { slug: 'fake-lead-checker', name: 'Fake Lead Checker', cats: ['leads', 'meta-ads'], status: 'live', href: '/tools/fake-lead-checker', desc: 'Paste a list of leads and spot fake numbers, junk names, repeats and bot patterns before your team calls them.', tags: 'junk leads spam lead quality validation phone' },
+  { slug: 'fake-lead-checker', name: 'Fake Lead Checker', cats: ['leads', 'meta-ads'], status: 'live', href: '/tools/fake-lead-checker', desc: 'Paste a list of leads and spot fake numbers, junk names, repeats and bot patterns before your team calls them.', tags: 'junk leads spam lead quality validation phone', featured: true },
   { slug: 'utm-builder', name: 'UTM Builder', cats: ['leads', 'social'], status: 'live', href: '/tools/utm-builder', desc: 'Build clean tracking links for ads, WhatsApp, Instagram bio and email, so GA4 shows where each lead came from.', tags: 'campaign url builder tracking link ga4 source medium' },
   { slug: 'whatsapp-link-qr', name: 'WhatsApp Link and QR Generator', cats: ['leads', 'social'], status: 'live', href: '/tools/whatsapp-link-qr', desc: 'Make a wa.me chat link with a pre-filled message and a QR code for your shop, visiting card or ads.', tags: 'wa.me click to chat qr code' },
   { slug: 'consent-checker', name: 'Cookie Consent and Consent Mode Checker', cats: ['leads', 'google-ads'], status: 'soon', desc: 'Check that your cookie banner and Google Consent Mode are set up, so ads and GA4 keep measuring within the rules.', tags: 'cookie banner gdpr consent mode v2 dpdp' },
   { slug: 'landing-page-checker', name: 'Landing Page Lead Checker', cats: ['leads', 'google-ads', 'meta-ads'], status: 'soon', desc: 'Score a landing page on the things that turn visitors into enquiries: offer, proof, form, speed and WhatsApp.', tags: 'conversion rate optimisation cro landing page audit' },
 
   // SEO: On-page
-  { slug: 'website-audit', name: 'Website Audit', cats: ['seo-onpage', 'seo-technical'], status: 'live', href: '/tools/website-audit', desc: 'SEO, speed, mobile, tracking and AI search check for any page, with a pre-launch mode.', tags: 'seo checker site audit on page analysis' },
+  { slug: 'website-audit', name: 'Website Audit', cats: ['seo-onpage', 'seo-technical'], status: 'live', href: '/tools/website-audit', desc: 'SEO, speed, mobile, tracking and AI search check for any page, with a pre-launch mode.', tags: 'seo checker site audit on page analysis', featured: true },
   { slug: 'serp-preview', name: 'Google and Social Share Preview', cats: ['seo-onpage', 'social'], status: 'soon', desc: 'See how your page looks in Google results and when shared on WhatsApp or Facebook, and fix the title and image.', tags: 'serp snippet preview open graph og image title length' },
   { slug: 'ai-meta-writer', name: 'Title and Meta Description Writer', cats: ['seo-onpage', 'content-ai'], status: 'soon', desc: 'Titles and meta descriptions written for your page, keyword and city, at the right length.', tags: 'meta title generator description ai' },
   { slug: 'heading-checker', name: 'Heading and Content Structure Checker', cats: ['seo-onpage'], status: 'soon', desc: 'Check the H1 to H3 outline, thin sections and missing topics on any page.', tags: 'h1 h2 headings outline content' },
@@ -78,7 +87,7 @@ export const freeTools: FreeTool[] = [
   { slug: 'robots-generator', name: 'Robots.txt and llms.txt Generator', cats: ['seo-technical'], status: 'soon', desc: 'Make a robots.txt and an llms.txt for your platform with the right rules for search and AI bots.', tags: 'robots txt generator llms txt ai crawlers' },
 
   // SEO: Off-page & Local
-  { slug: 'gbp-checklist', name: 'Google Business Profile Score', cats: ['seo-offpage'], status: 'live', href: '/tools/gbp-checklist', desc: 'Score your Google Business Profile against Google’s own guidelines and get the missing items.', tags: 'gmb google my business local seo maps ranking' },
+  { slug: 'gbp-checklist', name: 'Google Business Profile Score', cats: ['seo-offpage'], status: 'live', href: '/tools/gbp-checklist', desc: 'Score your Google Business Profile against Google’s own guidelines and get the missing items.', tags: 'gmb google my business local seo maps ranking', featured: true },
   { slug: 'google-review-link', name: 'Google Review Link and QR', cats: ['seo-offpage', 'social'], status: 'live', href: '/tools/google-review-link', desc: 'Get the direct link and QR code that opens your Google review box in one tap.', tags: 'review link qr code get more reviews' },
   { slug: 'review-reply-writer', name: 'Review Reply Writer', cats: ['seo-offpage', 'content-ai'], status: 'live', href: '/tools/review-reply-writer', desc: 'Polite, on-brand replies to good and bad Google reviews, in English or Hinglish.', tags: 'respond to reviews negative review reply' },
   { slug: 'gbp-post-writer', name: 'Google Business Profile Post Writer', cats: ['seo-offpage', 'content-ai'], status: 'live', href: '/tools/gbp-post-writer', desc: '30 days of Google Business Profile posts for your business and city: updates, offers and events, within Google\u2019s limits and rules.', tags: 'gbp posts google posts google my business updates offers' },
@@ -147,51 +156,53 @@ export interface ToolPack {
   /** Done-for-you line shown under the pack. */
   dfy: string;
   slugs: string[];
+  /** Optional icon for the pack card and section header. */
+  icon?: ToolIconName;
 }
 
 export const toolPacks: ToolPack[] = [
   {
-    id: 'google-profile', name: 'Google Profile pack', desc: 'Get found and get calls from Google Search and Maps: profile score, reviews, replies and weekly posts.',
+    id: 'google-profile', icon: 'map-pin', name: 'Google Profile pack', desc: 'Get found and get calls from Google Search and Maps: profile score, reviews, replies and weekly posts.',
     dfy: 'Want your Google profile, reviews and posts handled every month?',
     slugs: ['gbp-checklist', 'google-review-link', 'review-reply-writer', 'gbp-post-writer', 'gbp-description-writer', 'local-keyword-generator', 'nap-checker', 'citation-list', 'schema-generator'],
   },
   {
-    id: 'whatsapp-email', name: 'WhatsApp and Email pack', desc: 'Turn chats into customers: chat links and QR codes, follow-ups, offers and a setup check.',
+    id: 'whatsapp-email', icon: 'message-circle', name: 'WhatsApp and Email pack', desc: 'Turn chats into customers: chat links and QR codes, follow-ups, offers and a setup check.',
     dfy: 'Want a WhatsApp assistant that replies, follows up and books calls for you?',
     slugs: ['whatsapp-link-qr', 'whatsapp-business-checker', 'whatsapp-followup-writer', 'whatsapp-campaign-writer', 'ctwa-planner', 'google-review-link', 'email-subject-checker'],
   },
   {
-    id: 'leads-tracking', name: 'Leads and Tracking pack', desc: 'Find why leads are not coming or not genuine, plan where they come from and track every enquiry.',
+    id: 'leads-tracking', icon: 'radar', name: 'Leads and Tracking pack', desc: 'Find why leads are not coming or not genuine, plan where they come from and track every enquiry.',
     dfy: 'Want us to fix your tracking and lead flow?',
     slugs: ['lead-leak-checker', 'fake-lead-checker', 'lead-generation-plan', 'utm-builder', 'lead-finder', 'landing-page-checker', 'consent-checker', 'pixel-capi-checker', 'google-ads-tag-checker'],
   },
   {
-    id: 'website-health', name: 'Website Health pack', desc: 'Speed, mobile, indexing, redirects, security and sitemaps: the technical checks behind every ranking.',
+    id: 'website-health', icon: 'heart-pulse', name: 'Website Health pack', desc: 'Speed, mobile, indexing, redirects, security and sitemaps: the technical checks behind every ranking.',
     dfy: 'Want our team to fix what these checks find?',
     slugs: ['website-audit', 'page-speed-checker', 'mobile-checker', 'robots-sitemap-checker', 'index-checker', 'redirect-checker', 'status-code-checker', 'security-checker', 'robots-generator', 'consent-checker'],
   },
   {
-    id: 'seo-content', name: 'SEO and Content pack', desc: 'Pages and posts that rank on Google and show up in AI answers: titles, headings, keywords, briefs and links.',
+    id: 'seo-content', icon: 'pen-line', name: 'SEO and Content pack', desc: 'Pages and posts that rank on Google and show up in AI answers: titles, headings, keywords, briefs and links.',
     dfy: 'Want SEO pages and blog posts written and published for you?',
     slugs: ['serp-preview', 'ai-meta-writer', 'heading-checker', 'keyword-placement-checker', 'image-seo-checker', 'internal-link-finder', 'schema-generator', 'ai-search-checker', 'readability-checker', 'blog-keyword-ideas', 'content-brief', 'faq-writer', 'competitor-compare', 'link-opportunity-finder', 'local-keyword-generator'],
   },
   {
-    id: 'google-ads', name: 'Google Ads pack', desc: 'Tags, keywords, negatives, ad copy and landing page checks so ad spend turns into enquiries.',
+    id: 'google-ads', icon: 'mouse-pointer', name: 'Google Ads pack', desc: 'Tags, keywords, negatives, ad copy and landing page checks so ad spend turns into enquiries.',
     dfy: 'Want your Google Ads checked and fixed?',
     slugs: ['google-ads-tag-checker', 'negative-keyword-builder', 'match-type-tool', 'rsa-writer', 'ad-length-checker', 'google-ads-landing-check', 'pmax-asset-checklist', 'google-ads-budget-planner', 'utm-builder', 'roas-calculator', 'cpl-calculator'],
   },
   {
-    id: 'meta-ads', name: 'Meta Ads pack', desc: 'Facebook and Instagram ads: Pixel and Conversions API, audiences, copy, creatives, lead forms and WhatsApp ads.',
+    id: 'meta-ads', icon: 'megaphone', name: 'Meta Ads pack', desc: 'Facebook and Instagram ads: Pixel and Conversions API, audiences, copy, creatives, lead forms and WhatsApp ads.',
     dfy: 'Want your Meta ads checked and fixed?',
     slugs: ['pixel-capi-checker', 'meta-ad-copy-writer', 'audience-builder', 'ad-library-helper', 'creative-size-checker', 'lead-form-builder', 'ctwa-planner', 'ad-policy-precheck', 'learning-phase-calculator', 'fake-lead-checker', 'utm-builder'],
   },
   {
-    id: 'social', name: 'Social Media pack', desc: 'Instagram, YouTube and posts: bios, captions, hooks, hashtags, sizes and a 30-day plan.',
+    id: 'social', icon: 'clapperboard', name: 'Social Media pack', desc: 'Instagram, YouTube and posts: bios, captions, hooks, hashtags, sizes and a 30-day plan.',
     dfy: 'Want a month of posts planned and made for you?',
     slugs: ['instagram-bio-generator', 'caption-writer', 'reel-hook-generator', 'hashtag-generator', 'content-calendar', 'social-image-sizes', 'instagram-profile-score', 'youtube-title-checker', 'serp-preview'],
   },
   {
-    id: 'numbers', name: 'Numbers pack', desc: 'ROAS, cost per lead, budgets, margins and lifetime value, worked out in \u20b9.',
+    id: 'numbers', icon: 'calculator', name: 'Numbers pack', desc: 'ROAS, cost per lead, budgets, margins and lifetime value, worked out in \u20b9.',
     dfy: 'Want a monthly report with these numbers for your business?',
     slugs: ['roas-calculator', 'cpl-calculator', 'conversion-rate-calculator', 'ltv-calculator', 'discount-calculator', 'metrics-finder', 'learning-phase-calculator', 'google-ads-budget-planner'],
   },

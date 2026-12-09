@@ -438,6 +438,28 @@ iframe {
   }
 }
 
+/* Horizontal chip rows that scroll on phones without a visible scrollbar */
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Free tools hub (/tools): faint blueprint grid behind dark panels */
+.tools-grid-bg {
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.07) 1px, transparent 1px);
+  background-size: 44px 44px;
+  -webkit-mask-image: radial-gradient(ellipse 80% 70% at 30% 20%, #000 30%, transparent 80%);
+  mask-image: radial-gradient(ellipse 80% 70% at 30% 20%, #000 30%, transparent 80%);
+}
+
+/* Free tools hub (/tools): the build meter fills tick by tick on load */
+@keyframes meter-in { from { transform: scaleY(0.2); opacity: 0.2; } to { transform: none; opacity: 1; } }
+.meter-animate .meter-tick {
+  transform-origin: bottom center;
+  animation: meter-in 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: calc(var(--tick-i, 0) * 12ms + 200ms);
+}
+
 /* ─────────────────────────────────────────────────────────────────────────────
    REDUCED MOTION — disable all animations for users who prefer it
 ───────────────────────────────────────────────────────────────────────────── */
@@ -453,7 +475,8 @@ iframe {
   .hero-kenburns,
   .aurora-blob,
   .halo-pulse,
-  .hero-underline::after {
+  .hero-underline::after,
+  .meter-animate .meter-tick {
     animation: none !important;
     opacity: 1 !important;
     transform: none !important;
