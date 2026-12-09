@@ -35,6 +35,7 @@ meta-ads-not-spending
 meta-ads-shopify-sales-mismatch
 nri-real-estate-marketing
 performance-max-for-ecommerce
+ppc-client-report-template
 pre-launch-real-estate-marketing
 product-page-conversion-rate-optimization
 property-dealer-marketing-ideas
