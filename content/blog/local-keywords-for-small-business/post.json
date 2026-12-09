@@ -1,0 +1,55 @@
+{
+  "title": "Local Keywords for a Small Business: How to Find and Use Them",
+  "seoTitle": "Local Keywords for Small Business: Find and Use Them",
+  "excerpt": "What local keywords are, five kinds to look for, where to use each one in plain words and how to check real interest for free in Google tools.",
+  "date": "2027-01-01",
+  "category": "Guides",
+  "industry": "local-business",
+  "service": "seo",
+  "image": "/images/people/blog/gbp-phone-map-search.jpg",
+  "imageAlt": "A hand holding a smartphone that shows a map search with a red location pin on it",
+  "about": [
+    {
+      "name": "Local search engine optimization",
+      "sameAs": "https://en.wikipedia.org/wiki/Local_search_engine_optimization"
+    },
+    {
+      "name": "Keyword research",
+      "sameAs": "https://en.wikipedia.org/wiki/Keyword_research"
+    },
+    {
+      "name": "Google Business Profile",
+      "sameAs": "https://en.wikipedia.org/wiki/Google_Business_Profile"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What are local keywords?",
+      "answer": "Local keywords are search phrases that include a place, such as \"dentist in Noida\" or \"interior designer in Sector 62\". Customers type or say them when they want a business near them."
+    },
+    {
+      "question": "How do I find local keywords for my business?",
+      "answer": "Start with your main services and your city, add the localities you really serve, then add modifiers (best, near me, open now) and the questions customers ask you. Check the list in Google Keyword Planner and Google Trends, and later in Google Search Console, and keep the ones that are true for your business."
+    },
+    {
+      "question": "Should I put keywords in my Google Business Profile name?",
+      "answer": "No. Google's guidelines say the name should reflect your real-world name, and adding keywords or extra descriptors can lead to suspension. Use keywords in the description, posts and your website instead."
+    },
+    {
+      "question": "How many times should I repeat a keyword on a page?",
+      "answer": "There is no number from Google. Its guidance is to write helpful content for people, so use the keyword where it fits in plain sentences and in the title and main heading, and stop there. If a sentence reads oddly aloud, rewrite it."
+    },
+    {
+      "question": "Do I need a page for every locality?",
+      "answer": "Only for areas that matter a lot to you and where you can add real, useful details for that area. A page that only swaps the place name is thin content. For other areas, one sentence on your service page is enough."
+    },
+    {
+      "question": "Are there free tools to check how many people search for a keyword?",
+      "answer": "Yes. Google Keyword Planner (inside a free Google Ads account) shows keyword ideas, Google Trends compares interest over time, and Google Search Console shows the real queries that bring people to your own site once it is live."
+    },
+    {
+      "question": "Does Google Business Profile rank by the keywords in my posts?",
+      "answer": "Google does not say that keywords in posts or the description change your ranking, so we do not promise it. Posts and a clear description help a customer who opens your profile understand what you do and where, which is reason enough to write them well."
+    }
+  ]
+}

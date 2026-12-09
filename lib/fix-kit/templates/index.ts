@@ -10,6 +10,8 @@ import { reviewReplyTemplates } from './review-reply-writer';
 import { gbpPostTemplates } from './gbp-post-writer';
 import { gbpDescriptionTemplates } from './gbp-description-writer';
 import { whatsappLinkTemplates } from './whatsapp-link-qr';
+import { whatsappFollowupTemplates } from './whatsapp-followup-writer';
+import { localKeywordTemplates } from './local-keyword-generator';
 
 const registry: Record<string, FixTemplate[]> = {
   'lead-leak-checker': leadLeakTemplates,
@@ -22,6 +24,8 @@ const registry: Record<string, FixTemplate[]> = {
   'gbp-post-writer': gbpPostTemplates,
   'gbp-description-writer': gbpDescriptionTemplates,
   'whatsapp-link-qr': whatsappLinkTemplates,
+  'whatsapp-followup-writer': whatsappFollowupTemplates,
+  'local-keyword-generator': localKeywordTemplates,
 };
 
 export function getTemplate(toolSlug: string, checkId: string): FixTemplate | undefined {

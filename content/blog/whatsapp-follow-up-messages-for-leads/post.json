@@ -1,0 +1,25 @@
+{
+  "title": "WhatsApp Follow-Up Messages for Leads: Day 0, 1, 3 and 7",
+  "seoTitle": "WhatsApp Follow-Up Messages for Leads",
+  "excerpt": "A simple WhatsApp follow-up routine for new enquiries: what to send on day 0, 1, 3 and 7, replies for price and bookings, and the rules to follow.",
+  "date": "2027-01-03",
+  "category": "Guides",
+  "industry": "local-business",
+  "service": "ai-automation",
+  "image": "/images/people/blog/wat-messaging-app-screen.jpg",
+  "imageAlt": "A phone screen with a Messaging folder that holds two chat app icons, one of them the WhatsApp icon",
+  "about": [
+    { "name": "WhatsApp", "sameAs": "https://en.wikipedia.org/wiki/WhatsApp" },
+    { "name": "Lead generation", "sameAs": "https://en.wikipedia.org/wiki/Lead_generation" },
+    { "name": "Small business", "sameAs": "https://en.wikipedia.org/wiki/Small_business" }
+  ],
+  "faqs": [
+    { "question": "How many times should I follow up a lead on WhatsApp?", "answer": "A short routine works well: a first reply within minutes (day 0), a check-in on day 1, a helpful message on day 3 and a polite last message on day 7. Then stop unless the person replies. We do not claim a reply rate for this routine; it is a courtesy plan that keeps you helpful and not pushy." },
+    { "question": "Can I send follow-ups to people who never contacted me?", "answer": "No. The WhatsApp Business Messaging Policy only allows messages to people who gave you their number and agreed to hear from you. Use follow-ups for people who sent an enquiry, wrote to you, called or visited. Do not use bought or copied lists." },
+    { "question": "What is the 24-hour customer service window?", "answer": "On the WhatsApp Business Platform (the API that tools and agencies use), a 24-hour window opens when a customer messages you. Inside it you can send free-form replies. After it closes you need an approved message template. Meta explains this in its Service messages documentation." },
+    { "question": "How do I save follow-up messages as quick replies?", "answer": "In the WhatsApp Business app, open Business tools, then Quick replies, tap Add, paste your message and give it a shortcut that starts with a slash, such as /hello. In any chat, type the slash and tap the reply you want. Remember to change the name and any placeholders before you send." },
+    { "question": "What should I do when someone says no or stop?", "answer": "Stop messaging them at once. Reply once to say you understand, label the chat so no follow-up goes out again, and do not add them to another round of messages." },
+    { "question": "Should my follow-up message mention the price?", "answer": "Only if you decide to. When someone asks for the price, it often helps to ask two quick questions first so your quote fits what they need. Never promise a price you have not confirmed." },
+    { "question": "Is there a free tool to write these messages?", "answer": "Yes. Our free WhatsApp Follow-up Message Writer builds the day 0, 1, 3 and 7 messages, price and booking replies, a review request and a quick replies pack from your business details. It uses plain templates, not AI, and you can edit every message." }
+  ]
+}
