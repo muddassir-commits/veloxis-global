@@ -1,0 +1,31 @@
+{
+  "title": "How to Get More Google Reviews: Links, Templates and Google's Rules",
+  "seoTitle": "How to Get More Google Reviews: Steps and Templates",
+  "excerpt": "How to get more Google reviews: find your review link and QR code, copy WhatsApp, SMS and email requests, avoid review gating and reply to every review.",
+  "date": "2026-12-13",
+  "category": "Growth Tips",
+  "industry": "local-business",
+  "service": "seo",
+  "image": "/images/people/blog/how-to-get-more-google-reviews-cover.jpg",
+  "imageAlt": "An empty traditional barber shop with three vintage barber chairs in front of a long wooden mirror counter",
+  "inlineImages": [
+    { "src": "/images/people/blog/how-to-get-more-google-reviews-1.jpg", "alt": "Two hands holding a smartphone in landscape view outdoors, its screen showing a tree on a green hill", "beforeHeading": "templates", "caption": "Send the direct review link to the phone your customer already uses to talk to you." },
+    { "src": "/images/people/blog/how-to-get-more-google-reviews-2.jpg", "alt": "A woman in a blue hat smelling a bouquet of pink and purple flowers inside a flower shop", "beforeHeading": "replying" }
+  ],
+  "about": [
+    { "name": "Google Business Profile", "sameAs": "https://en.wikipedia.org/wiki/Google_Business_Profile" },
+    { "name": "Online review", "sameAs": "https://en.wikipedia.org/wiki/Online_review" },
+    { "name": "Local search engine optimisation", "sameAs": "https://en.wikipedia.org/wiki/Local_search_engine_optimisation" }
+  ],
+  "faqs": [
+    { "question": "How do I get my Google review link?", "answer": "Open your Business Profile on a computer, select Read reviews, then Get more reviews, and click the copy icon. The link opens your review box directly. On the same screen you can right-click the QR code and save it; Google says QR codes can only be generated in a computer browser." },
+    { "question": "Can I offer a discount or freebie for a Google review?", "answer": "No. Google's fake engagement policy prohibits offering payment, discounts, free goods or services in exchange for a review, or for changing or removing a negative one. Ask every customer for an honest review and offer nothing in return. In the US and UK, incentive and fake review rules also carry legal risk." },
+    { "question": "What is review gating and is it allowed?", "answer": "Review gating means sending the Google review link only to customers who said they were happy, and steering unhappy ones to a private form. Google does not allow it: its policy says merchants may not selectively solicit positive reviews. Send the same request and link to every customer instead." },
+    { "question": "Can my staff or family leave Google reviews for my business?", "answer": "No. Google treats reviews based on a conflict of interest, including current or former employment, as fake engagement. Owners, staff and close relatives should not review the business. Google's policy also lists asking staff to collect a set number of reviews as a problem, so avoid review quotas." },
+    { "question": "What should a Google review request message say?", "answer": "Keep it short and personal: greet the customer by name, mention the service they had, say an honest review would help others, add the direct review link and offer a private way to raise problems. Never mention star ratings, rewards or what to write, and send at most one reminder." },
+    { "question": "Should I reply to every Google review?", "answer": "Yes. Google advises owners to reply to reviews promptly, keep replies short and professional, avoid generic thank-yous and never use replies to offer deals. For negative reviews, apologise where it is fair, keep the customer's private details out of the reply and offer a way to talk offline." },
+    { "question": "How do I remove a fake Google review?", "answer": "You cannot delete a review yourself. Report it from your Business Profile or the Reviews Management Tool and pick the reason that fits. Google says evaluation typically takes several days. If it finds no violation, you can submit one appeal per review and receive the final decision by email." },
+    { "question": "Do Google reviews help local SEO?", "answer": "Yes. Google says prominence is one of its three local ranking factors and is partly based on how many reviews a business has, and that more reviews and positive ratings can help local ranking. Relevance and distance matter too, so keep your Business Profile complete and accurate as well." },
+    { "question": "Can I ask customers to leave a review while they are in my shop?", "answer": "You can tell them about it and hand over a QR code card, but Google's policy says businesses should not require or pressure customers to write reviews on the premises. Let them leave the review later, in their own time, and never watch or help them write it." }
+  ]
+}
