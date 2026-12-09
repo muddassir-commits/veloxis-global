@@ -1,0 +1,50 @@
+{
+  "title": "How to Make a Lead Generation Plan for a Small Business (30-Day Template)",
+  "seoTitle": "Lead Generation Plan for Small Business: 30-Day Template",
+  "excerpt": "Make a lead generation plan for your small business: which channels to use in what order, how to split a small budget, and a 30-day week-by-week template.",
+  "date": "2026-12-13",
+  "category": "Guides",
+  "service": "paid-ads",
+  "industry": "local-business",
+  "image": "/images/people/blog/lead-generation-plan-small-business-cover.jpg",
+  "imageAlt": "Three people around a wooden table with notebooks, a laptop and cold drinks, planning together",
+  "about": [
+    { "name": "Lead generation", "sameAs": "https://en.wikipedia.org/wiki/Lead_generation" },
+    { "name": "Google Business Profile", "sameAs": "https://en.wikipedia.org/wiki/Google_Business_Profile" },
+    { "name": "WhatsApp", "sameAs": "https://en.wikipedia.org/wiki/WhatsApp" }
+  ],
+  "faqs": [
+    {
+      "question": "What is a lead generation plan?",
+      "answer": "A lead generation plan is a short, written list of the channels a business will use to get enquiries, in what order, with how much budget each gets, who replies to each enquiry and how results are measured. For a small business it fits on one page and covers one month at a time."
+    },
+    {
+      "question": "Which lead generation channel should a small business start with?",
+      "answer": "Start with the free basics: a complete Google Business Profile if you serve a local area, the WhatsApp Business app set up with a greeting message and quick replies, and a simple routine to ask happy customers for reviews. Paid ads work better once people who see them can find you and get a fast reply."
+    },
+    {
+      "question": "How should I split a small ad budget between Meta and Google?",
+      "answer": "With a small budget, put it all into the one paid channel that best matches your goal, so it gets enough money to learn. Add a second channel only when the budget allows both to run properly. Treat any split as a starting suggestion and move money after two to three weeks based on your own cost per genuine lead."
+    },
+    {
+      "question": "Which ads should I run for WhatsApp enquiries?",
+      "answer": "Meta's ads that click to WhatsApp open a chat with your business in one tap from Facebook or Instagram. Meta's developer documentation lists the Engagement, Leads, Sales and Traffic objectives as supporting click-to-WhatsApp ads. Link your WhatsApp Business number to your Facebook Page first."
+    },
+    {
+      "question": "Are Meta lead ads or Google Search ads better for getting calls?",
+      "answer": "For calls from people already looking for your service, Google Search ads with a call asset are the natural fit, because they show when someone searches. Meta lead ads collect name and phone through a form inside Facebook or Instagram, so you call the person back. Test one first and measure your own cost per genuine lead."
+    },
+    {
+      "question": "Can I generate leads with no ad budget?",
+      "answer": "Yes. A free plan uses Google Business Profile, WhatsApp Business, reviews and referrals, local directories such as Bing Places and Apple Business Connect, and your own social posts. It is slower than ads, but it builds the base that makes later ads work better."
+    },
+    {
+      "question": "How do I know if my lead generation plan is working?",
+      "answer": "Log every enquiry in a simple sheet with the channel it came from and whether it was genuine. At the end of the month, divide what you spent on each paid channel by its genuine leads. That cost per genuine lead, from your own numbers, tells you where next month's money should go."
+    },
+    {
+      "question": "Is there a free tool to make a lead generation plan?",
+      "answer": "Yes. The free Lead Generation Plan Builder by Veloxis Global takes your business, city, monthly budget and goal and returns the channels in order, a suggested starting budget split, a 30-day plan, ad copy drafts and click-by-click set-up steps with AI prompts. It reads your website first if you add one."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "UTM Parameters in GA4: A Simple Guide to Clean Tracking Links",
+  "seoTitle": "UTM Parameters GA4: How to Build Tracking Links",
+  "excerpt": "UTM parameters in GA4 explained: which to fill, which medium puts traffic in the right channel, lowercase rules, Meta and Google Ads setup and a test routine.",
+  "date": "2026-12-18",
+  "category": "Growth Tips",
+  "service": "paid-ads",
+  "industry": "general",
+  "image": "/images/people/blog/geo-analytics-dashboard-laptop.jpg",
+  "imageAlt": "A laptop screen showing an analytics dashboard with charts and traffic numbers",
+  "about": [
+    { "name": "Google Analytics", "sameAs": "https://en.wikipedia.org/wiki/Google_Analytics" },
+    { "name": "UTM parameters", "sameAs": "https://en.wikipedia.org/wiki/UTM_parameters" },
+    { "name": "Digital marketing", "sameAs": "https://en.wikipedia.org/wiki/Digital_marketing" }
+  ],
+  "faqs": [
+    { "question": "What are UTM parameters in GA4?", "answer": "UTM parameters are tracking words added to the end of a web address, such as utm_source=instagram. When someone clicks the link, Google Analytics 4 reads them and records the source, medium and campaign of the visit, so your reports show which post, ad or email brought it." },
+    { "question": "Which UTM parameters are required?", "answer": "Google's GA4 help does not mark any as strictly mandatory, but it says you should always use utm_source, utm_medium and utm_campaign. Missing values show as (not set) in reports. utm_id, utm_term and utm_content are extra details you can add." },
+    { "question": "Are UTM values case sensitive in GA4?", "answer": "Yes. Google's help says utm_source=google and utm_source=Google are different values, and recommends lowercase as standard practice. Names like SpringSale and Spring_Sale also count as two separate campaigns, so choose one format and keep it." },
+    { "question": "Which utm_medium should I use for paid social ads?", "answer": "Use a medium such as paid_social. GA4's default channel group puts a link in Paid Social when the source is a social site and the medium matches the pattern ^(.*cp.*|ppc|retargeting|paid.*)$, which paid_social does. Use cpc for paid search." },
+    { "question": "Should I use UTM links in Google Ads?", "answer": "Usually not. Google says auto-tagging adds a gclid to each click, and in GA4 auto-tagging takes priority over manual tagging because there is no override option. Manual UTMs are for people who do not want auto-tagging or who need the names in another tool." },
+    { "question": "Can I use UTM links on my own website?", "answer": "You should not. A UTM link between your own pages starts a new visit tagged with your campaign, which can overwrite the real source such as Google or Instagram. Use UTM links only where people click from outside your site, and use GA4 events to measure clicks on your own banners." },
+    { "question": "What happens to links that land in Unassigned?", "answer": "GA4 sorts visits into channels using fixed rules on source and medium. If your values match no rule, the visit lands in Unassigned. Offline links such as QR codes on posters often do, which is fine as long as you read them in the Source / medium report." },
+    { "question": "Can I put an email address or phone number in a UTM link?", "answer": "No. Google's GA4 help on personally identifiable information says both the URL path and parameters must be free of PII. Use a neutral word such as a list name instead, so nobody's details travel inside a link." }
+  ]
+}

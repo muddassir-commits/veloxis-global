@@ -1,0 +1,58 @@
+{
+  "title": "How to Identify Fake Leads From Meta, Google and Website Forms",
+  "seoTitle": "How to Identify Fake Leads: Signs, Checks and Fixes",
+  "excerpt": "How to identify fake leads: the warning signs, a checklist table, a one-minute list check, and the Meta, Google Ads and website form settings that cut junk.",
+  "date": "2026-12-14",
+  "category": "Paid Ads",
+  "service": "paid-ads",
+  "industry": "general",
+  "image": "/images/people/blog/crm-laptop-charts.jpg",
+  "imageAlt": "A laptop on a desk showing charts and lead data",
+  "inlineImages": [
+    {
+      "src": "/images/people/blog/fx-hand-smartphone.jpg",
+      "alt": "A hand holding a smartphone above a desk",
+      "beforeHeading": "check-a-list",
+      "caption": "A quick confirmation message tells you within minutes whether a doubtful number is real."
+    }
+  ],
+  "about": [
+    { "name": "Lead generation", "sameAs": "https://en.wikipedia.org/wiki/Lead_generation" },
+    { "name": "Spambot", "sameAs": "https://en.wikipedia.org/wiki/Spambot" },
+    { "name": "CAPTCHA", "sameAs": "https://en.wikipedia.org/wiki/CAPTCHA" }
+  ],
+  "faqs": [
+    {
+      "question": "How do I know if a lead is fake?",
+      "answer": "Check five signs: a phone number that cannot exist in your country, made-up digits like 9999999999, a placeholder name such as test or asdf, a broken or throwaway email, and several leads arriving seconds apart. One sign is a reason to doubt a lead; two or more usually mean it is junk."
+    },
+    {
+      "question": "Why am I getting fake leads from Facebook lead ads?",
+      "answer": "Instant Forms are pre-filled from the person's profile, so sending takes one tap, including by accident or just to see what happens. Switching the form type to Higher intent adds a review step, and one multiple-choice question about intent filters out many casual submissions."
+    },
+    {
+      "question": "What is a valid Indian mobile number?",
+      "answer": "After removing +91, 91 or a leading 0, an Indian mobile number has 10 digits and starts with 6, 7, 8 or 9. Anything shorter, longer or starting with another digit cannot be a working mobile number. Landline numbers follow different rules, so allow them separately if you accept them."
+    },
+    {
+      "question": "How do I stop bots from filling my website form?",
+      "answer": "Add a free captcha such as Cloudflare Turnstile or Google reCAPTCHA v3, a hidden honeypot field that only bots fill, and a strict phone pattern. Check all three on the server, not only in the browser, and fire your lead conversion only after the form is accepted."
+    },
+    {
+      "question": "Does Google Ads verify phone numbers in lead forms?",
+      "answer": "Yes, as an option. In the lead form asset you can require phone number verification, which sends a one-time code by SMS; if the person does not verify, the lead is not submitted. Google says it currently works for Search campaigns only and may change your lead count and cost per lead."
+    },
+    {
+      "question": "Should I delete duplicate leads?",
+      "answer": "Keep the first copy and remove the repeats from your calling list, but keep the original export. Count leads by unique phone number when you judge an ad, and turn on duplicate detection in your CRM so a repeat updates the old lead instead of creating a new one."
+    },
+    {
+      "question": "Is there a free tool to check a lead list for fakes?",
+      "answer": "Yes. The free Fake Lead Checker on veloxisglobal.com reads a CSV from Meta, Google Ads, a website form or a CRM inside your browser, so the list is not uploaded. It marks each lead Good, Check or Likely fake with the reason and gives a cleaned CSV to download."
+    },
+    {
+      "question": "What should I do with leads that might be real?",
+      "answer": "Send one short, friendly confirmation message that names your business and what they asked about, then wait a day. Keep the leads who reply, fix typo emails before emailing, merge duplicates, and politely tell people outside your service area that you do not cover their area yet."
+    }
+  ]
+}
