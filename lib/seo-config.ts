@@ -199,6 +199,12 @@ export const pageMeta = {
       'Free website tracking checker: check Meta Pixel, GA4, GTM, Conversions API, lead events and form spam in 20 seconds. Fix steps and AI prompts for each issue.',
     path: '/tools/lead-leak-checker',
   },
+  leadFinder: {
+    title: 'Free Lead Finder: Business Leads List by City with Phone',
+    description:
+      'Free lead finder for India: pick a business type and city, get businesses with phone, website and address from open map data, plus outreach prompts. CSV by email.',
+    path: '/tools/lead-finder',
+  },
   websiteAudit: {
     title: 'Free AI Website Audit Tool: SEO, Speed & AI Search Check',
     description:
