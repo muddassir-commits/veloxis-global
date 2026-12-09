@@ -1,0 +1,30 @@
+{
+  "title": "Google Review QR Code: How to Make, Print and Place It the Right Way",
+  "seoTitle": "Google Review QR Code: Make, Print and Place It",
+  "excerpt": "How to make a Google review QR code from your official review link, which size to print, where to place it, and what Google's rules say the card cannot say.",
+  "date": "2026-12-22",
+  "category": "Growth Tips",
+  "industry": "local-business",
+  "service": "seo",
+  "image": "/images/people/blog/gbp-salon-interior.jpg",
+  "imageAlt": "An empty hair salon with black chairs, large mirrors and silver styling trolleys",
+  "inlineImages": [
+    { "src": "/images/people/blog/seo-map-search-on-phone.jpg", "alt": "A finger about to tap a map app on a smartphone screen showing streets and place pins", "beforeHeading": "get-the-link", "caption": "The QR code is only as good as the link inside it: start from your official review link." },
+    { "src": "/images/people/blog/local-seo-man-phone-market.jpg", "alt": "A smiling young man in a white shirt looking down at his phone in a busy market", "beforeHeading": "card-wording" }
+  ],
+  "about": [
+    { "name": "QR code", "sameAs": "https://en.wikipedia.org/wiki/QR_code" },
+    { "name": "Google Business Profile", "sameAs": "https://en.wikipedia.org/wiki/Google_Business_Profile" },
+    { "name": "Online review", "sameAs": "https://en.wikipedia.org/wiki/Online_review" }
+  ],
+  "faqs": [
+    { "question": "How do I make a QR code for Google reviews?", "answer": "Copy your review link first: on a computer go to business.google.com, select Read reviews, then Get more reviews, and click Copy. Google shows a QR code on the same screen that you can save with right-click. For more sizes, an SVG file and a printable card, paste the link into the free Google Review Link and QR tool." },
+    { "question": "Can I make a Google review QR code on my phone?", "answer": "Not from Google itself. Google's help page says review QR codes can currently only be generated in a computer browser. You can still copy the review link on a phone if your profile shows the option, then make the QR code from that link with a QR tool." },
+    { "question": "What size should a Google review QR code be?", "answer": "Big enough to scan from where the customer stands: small on a bill or receipt, larger on a table tent, and largest on a counter card or poster. Keep a blank white border around the code, print it black on white and test one printed copy with two different phones before printing many." },
+    { "question": "Can I write 'Rate us 5 stars' on the review card?", "answer": "No. Google's fake engagement policy says merchants may solicit genuine reviews only if they do not try to influence the rating or the content. A card that asks for 5 stars or shows star graphics as a target steers the rating. Ask for an honest review instead." },
+    { "question": "Can I give a discount to customers who scan the QR code and review?", "answer": "No. Google prohibits offering payment, discounts, free goods or services in exchange for a review, or for changing or removing a negative one. Loyalty offers are fine only if they have nothing to do with reviews." },
+    { "question": "Can my staff ask customers to review at the counter?", "answer": "They can mention it and point to the QR code, but Google's policy says merchants should not require or pressure customers to write reviews while on the premises. Say the same line to every customer and let them review later, in their own time." },
+    { "question": "Why does my QR code open my Google listing instead of the review box?", "answer": "It was probably made from a Google Maps or Google Search share link, which opens your listing. Make it from the link under Read reviews > Get more reviews, which opens the review box directly. The free Google Review Link and QR tool tells you which kind of link you have." },
+    { "question": "Does a Google review QR code ever expire?", "answer": "The QR code itself does not expire: it only holds the link. It stops working if the link stops working, for example if the profile is removed or you used an unofficial link format. Rescan an old printed card every few months to be sure." }
+  ]
+}
