@@ -76,6 +76,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/tools/gbp-checklist',
     '/tools/google-review-link',
     '/tools/review-reply-writer',
+    '/tools/gbp-post-writer',
     '/tools/website-audit',
     '/privacy-policy',
     '/terms',

@@ -7,6 +7,7 @@ import { utmTemplates } from './utm-builder';
 import { gbpScoreTemplates } from './gbp-checklist';
 import { reviewLinkTemplates } from './google-review-link';
 import { reviewReplyTemplates } from './review-reply-writer';
+import { gbpPostTemplates } from './gbp-post-writer';
 
 const registry: Record<string, FixTemplate[]> = {
   'lead-leak-checker': leadLeakTemplates,
@@ -16,6 +17,7 @@ const registry: Record<string, FixTemplate[]> = {
   'gbp-checklist': gbpScoreTemplates,
   'google-review-link': reviewLinkTemplates,
   'review-reply-writer': reviewReplyTemplates,
+  'gbp-post-writer': gbpPostTemplates,
 };
 
 export function getTemplate(toolSlug: string, checkId: string): FixTemplate | undefined {

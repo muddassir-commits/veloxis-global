@@ -3,9 +3,11 @@
 import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { ArrowRight, Search, Wrench, X } from 'lucide-react';
-import { freeTools, toolCategories, type FreeTool, type ToolCategoryId } from '../../data/tools';
+import { freeTools, toolCategories, toolPacks, type FreeTool, type ToolCategoryId } from '../../data/tools';
 
-type Filter = 'all' | ToolCategoryId;
+type Filter = 'all' | ToolCategoryId | `pack:${string}`;
+
+const bySlug = new Map(freeTools.map((t) => [t.slug, t]));
 
 function norm(s: string) {
   return s.toLowerCase().replace(/[^a-z0-9₹ ]+/g, ' ');
@@ -54,16 +56,25 @@ export function ToolsDirectory() {
 
   const words = useMemo(() => norm(q).split(/\s+/).filter(Boolean), [q]);
   const pool = useMemo(
-    () => freeTools.filter((t) => (!liveOnly || t.status === 'live') && (cat === 'all' || t.cats.includes(cat)) && matches(t, words)),
+    () => {
+      const pack = cat.startsWith('pack:') ? toolPacks.find((p) => `pack:${p.id}` === cat) : undefined;
+      return freeTools.filter(
+        (t) =>
+          (!liveOnly || t.status === 'live') &&
+          (cat === 'all' || (pack ? pack.slugs.includes(t.slug) : t.cats.includes(cat as ToolCategoryId))) &&
+          matches(t, words),
+      );
+    },
     [words, cat, liveOnly],
   );
   const counts = useMemo(() => {
     const c: Record<string, number> = { all: freeTools.length };
     for (const k of toolCategories) c[k.id] = freeTools.filter((t) => t.cats.includes(k.id)).length;
+    for (const p of toolPacks) c[`pack:${p.id}`] = p.slugs.length;
     return c;
   }, []);
 
-  // Grouped view (by home category) when nothing is searched and no single category is picked.
+  // Grouped view (by pack; a tool can show in several packs) when nothing is searched and no filter is picked.
   const grouped = !words.length && cat === 'all';
 
   const chip = (id: Filter, label: string) => (
@@ -100,8 +111,13 @@ export function ToolsDirectory() {
             </button>
           )}
         </div>
-        <div className="mt-3 flex gap-2 overflow-x-auto lg:flex-wrap pb-1" role="group" aria-label="Filter by category">
+        <div className="mt-3 flex gap-2 overflow-x-auto lg:flex-wrap pb-1" role="group" aria-label="Filter by pack">
+          <span className="shrink-0 self-center text-xs font-bold uppercase tracking-wider text-slate-500">Packs</span>
           {chip('all', 'All')}
+          {toolPacks.map((p) => chip(`pack:${p.id}`, p.name.replace(/ pack$/, '')))}
+        </div>
+        <div className="mt-2 flex gap-2 overflow-x-auto lg:flex-wrap pb-1" role="group" aria-label="Filter by category">
+          <span className="shrink-0 self-center text-xs font-bold uppercase tracking-wider text-slate-500">Topics</span>
           {toolCategories.map((c) => chip(c.id, c.name))}
         </div>
         <label className="mt-2 inline-flex items-center gap-2 text-sm text-slate-600 cursor-pointer">
@@ -113,7 +129,7 @@ export function ToolsDirectory() {
       <p className="mt-5 text-sm text-slate-500" aria-live="polite">
         {pool.length} {pool.length === 1 ? 'tool' : 'tools'}
         {words.length ? ` for “${q.trim()}”` : ''}
-        {cat !== 'all' ? ` in ${toolCategories.find((c) => c.id === cat)?.name}` : ''}
+        {cat !== 'all' ? ` in ${toolCategories.find((c) => c.id === cat)?.name ?? toolPacks.find((p) => `pack:${p.id}` === cat)?.name}` : ''}
       </p>
 
       {pool.length === 0 ? (
@@ -128,16 +144,26 @@ export function ToolsDirectory() {
           </div>
         </div>
       ) : grouped ? (
-        toolCategories.map((c) => {
-          const list = sortLiveFirst(pool.filter((t) => t.cats[0] === c.id));
+        toolPacks.map((p) => {
+          const list = sortLiveFirst(
+            p.slugs.map((sl) => bySlug.get(sl)).filter((t): t is FreeTool => !!t && (!liveOnly || t.status === 'live')),
+          );
           if (!list.length) return null;
+          const liveCount = p.slugs.filter((sl) => bySlug.get(sl)?.status === 'live').length;
           return (
-            <section key={c.id} id={c.id} className="mt-10 scroll-mt-64" aria-labelledby={`h-${c.id}`}>
-              <h2 id={`h-${c.id}`} className="text-2xl font-extrabold text-slate-900">{c.name}</h2>
-              <p className="mt-1 text-slate-600">{c.desc}</p>
-              <div className="mt-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-                {list.map((t) => <ToolCard key={t.slug} t={t} Heading="h3" />)}
+            <section key={p.id} id={p.id} className="mt-10 scroll-mt-64" aria-labelledby={`h-${p.id}`}>
+              <div className="flex flex-wrap items-baseline justify-between gap-2">
+                <h2 id={`h-${p.id}`} className="text-2xl font-extrabold text-slate-900">{p.name}</h2>
+                <span className="text-sm font-semibold text-slate-500">{liveCount} of {p.slugs.length} tools live</span>
               </div>
+              <p className="mt-1 text-slate-600">{p.desc}</p>
+              <div className="mt-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                {list.map((t) => <ToolCard key={`${p.id}-${t.slug}`} t={t} Heading="h3" />)}
+              </div>
+              <p className="mt-4 text-sm text-slate-700">
+                {p.dfy}{' '}
+                <Link href="/free-audit" className="font-bold text-royal-blue hover:underline">Get a free audit</Link>
+              </p>
             </section>
           );
         })

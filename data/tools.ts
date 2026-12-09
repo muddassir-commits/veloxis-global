@@ -81,6 +81,8 @@ export const freeTools: FreeTool[] = [
   { slug: 'gbp-checklist', name: 'Google Business Profile Score', cats: ['seo-offpage'], status: 'live', href: '/tools/gbp-checklist', desc: 'Score your Google Business Profile against Google’s own guidelines and get the missing items.', tags: 'gmb google my business local seo maps ranking' },
   { slug: 'google-review-link', name: 'Google Review Link and QR', cats: ['seo-offpage', 'social'], status: 'live', href: '/tools/google-review-link', desc: 'Get the direct link and QR code that opens your Google review box in one tap.', tags: 'review link qr code get more reviews' },
   { slug: 'review-reply-writer', name: 'Review Reply Writer', cats: ['seo-offpage', 'content-ai'], status: 'live', href: '/tools/review-reply-writer', desc: 'Polite, on-brand replies to good and bad Google reviews, in English or Hinglish.', tags: 'respond to reviews negative review reply' },
+  { slug: 'gbp-post-writer', name: 'Google Business Profile Post Writer', cats: ['seo-offpage', 'content-ai'], status: 'live', href: '/tools/gbp-post-writer', desc: '30 days of Google Business Profile posts for your business and city: updates, offers and events, within Google\u2019s limits and rules.', tags: 'gbp posts google posts google my business updates offers' },
+  { slug: 'gbp-description-writer', name: 'Google Business Profile Description Writer', cats: ['seo-offpage', 'content-ai'], status: 'soon', desc: 'A 750-character profile description, services list and category ideas written for your business, following Google\u2019s guidelines.', tags: 'gbp description about business profile seo categories services' },
   { slug: 'nap-checker', name: 'NAP Consistency Checker', cats: ['seo-offpage'], status: 'soon', desc: 'Check your business name, address and phone match across your site and listings.', tags: 'name address phone citations consistency local seo' },
   { slug: 'citation-list', name: 'Local Citation Finder for India', cats: ['seo-offpage'], status: 'soon', desc: 'A list of business directories worth listing on for your business type and city.', tags: 'directories listings justdial sulekha indiamart citations' },
   { slug: 'local-keyword-generator', name: 'Local Keyword Generator', cats: ['seo-offpage', 'content-ai'], status: 'soon', desc: 'Service plus city and area keyword ideas, such as "dentist in Sector 62 Noida".', tags: 'near me keywords local seo city' },
@@ -123,6 +125,7 @@ export const freeTools: FreeTool[] = [
   { slug: 'blog-keyword-ideas', name: 'Blog Keyword Ideas', cats: ['content-ai', 'seo-onpage'], status: 'soon', desc: 'Real search suggestions for your topic and city, grouped into blog post ideas.', tags: 'keyword research blog topics' },
   { slug: 'content-brief', name: 'Content Brief Builder', cats: ['content-ai', 'seo-onpage'], status: 'soon', desc: 'An outline, questions to answer and internal links for one blog post or service page.', tags: 'seo content brief outline writer' },
   { slug: 'faq-writer', name: 'FAQ Writer', cats: ['content-ai', 'seo-onpage'], status: 'soon', desc: 'Turn the questions customers ask you into clear FAQs, with the schema code ready.', tags: 'faq generator people also ask' },
+  { slug: 'whatsapp-campaign-writer', name: 'WhatsApp Offer and Campaign Writer', cats: ['content-ai', 'social'], status: 'soon', desc: 'Festival offers, reminders and broadcast messages for customers who opted in, in English or Hinglish.', tags: 'whatsapp broadcast marketing offers festival campaign' },
   { slug: 'whatsapp-followup-writer', name: 'WhatsApp Follow-up Message Writer', cats: ['content-ai', 'leads'], status: 'soon', desc: 'Day 0, day 1 and day 3 follow-up messages for new enquiries, in your tone.', tags: 'follow up templates whatsapp messages sales' },
   { slug: 'email-subject-checker', name: 'Email Subject Line Checker', cats: ['content-ai'], status: 'soon', desc: 'Check length, spam words and preview text for your email subject lines.', tags: 'email marketing subject line tester' },
 
@@ -133,4 +136,63 @@ export const freeTools: FreeTool[] = [
   { slug: 'ltv-calculator', name: 'Customer Lifetime Value Calculator', cats: ['calculators'], status: 'soon', desc: 'What a customer is worth over time, and how much you can spend to win one.', tags: 'ltv clv lifetime value repeat customers' },
   { slug: 'discount-calculator', name: 'Discount and Offer Profit Calculator', cats: ['calculators'], status: 'soon', desc: 'See what a discount, free shipping or COD charge does to your profit per order.', tags: 'discount margin cod ecommerce offer' },
   { slug: 'metrics-finder', name: 'Marketing Metrics Finder', cats: ['calculators', 'leads'], status: 'soon', desc: 'Which numbers to watch for your business type, what each means and where to find it.', tags: 'kpi metrics dashboard' },
+];
+
+// Tool packs (owner 9 Dec 2026): tools grouped by the job they do, like a product with tools inside.
+// A tool can sit in more than one pack. Every tool in freeTools must be in at least one pack.
+export interface ToolPack {
+  id: string;
+  name: string;
+  desc: string;
+  /** Done-for-you line shown under the pack. */
+  dfy: string;
+  slugs: string[];
+}
+
+export const toolPacks: ToolPack[] = [
+  {
+    id: 'google-profile', name: 'Google Profile pack', desc: 'Get found and get calls from Google Search and Maps: profile score, reviews, replies and weekly posts.',
+    dfy: 'Want your Google profile, reviews and posts handled every month?',
+    slugs: ['gbp-checklist', 'google-review-link', 'review-reply-writer', 'gbp-post-writer', 'gbp-description-writer', 'local-keyword-generator', 'nap-checker', 'citation-list', 'schema-generator'],
+  },
+  {
+    id: 'whatsapp-email', name: 'WhatsApp and Email pack', desc: 'Turn chats into customers: chat links and QR codes, follow-ups, offers and a setup check.',
+    dfy: 'Want a WhatsApp assistant that replies, follows up and books calls for you?',
+    slugs: ['whatsapp-link-qr', 'whatsapp-business-checker', 'whatsapp-followup-writer', 'whatsapp-campaign-writer', 'ctwa-planner', 'google-review-link', 'email-subject-checker'],
+  },
+  {
+    id: 'leads-tracking', name: 'Leads and Tracking pack', desc: 'Find why leads are not coming or not genuine, plan where they come from and track every enquiry.',
+    dfy: 'Want us to fix your tracking and lead flow?',
+    slugs: ['lead-leak-checker', 'fake-lead-checker', 'lead-generation-plan', 'utm-builder', 'lead-finder', 'landing-page-checker', 'consent-checker', 'pixel-capi-checker', 'google-ads-tag-checker'],
+  },
+  {
+    id: 'website-health', name: 'Website Health pack', desc: 'Speed, mobile, indexing, redirects, security and sitemaps: the technical checks behind every ranking.',
+    dfy: 'Want our team to fix what these checks find?',
+    slugs: ['website-audit', 'page-speed-checker', 'mobile-checker', 'robots-sitemap-checker', 'index-checker', 'redirect-checker', 'status-code-checker', 'security-checker', 'robots-generator', 'consent-checker'],
+  },
+  {
+    id: 'seo-content', name: 'SEO and Content pack', desc: 'Pages and posts that rank on Google and show up in AI answers: titles, headings, keywords, briefs and links.',
+    dfy: 'Want SEO pages and blog posts written and published for you?',
+    slugs: ['serp-preview', 'ai-meta-writer', 'heading-checker', 'keyword-placement-checker', 'image-seo-checker', 'internal-link-finder', 'schema-generator', 'ai-search-checker', 'readability-checker', 'blog-keyword-ideas', 'content-brief', 'faq-writer', 'competitor-compare', 'link-opportunity-finder', 'local-keyword-generator'],
+  },
+  {
+    id: 'google-ads', name: 'Google Ads pack', desc: 'Tags, keywords, negatives, ad copy and landing page checks so ad spend turns into enquiries.',
+    dfy: 'Want your Google Ads checked and fixed?',
+    slugs: ['google-ads-tag-checker', 'negative-keyword-builder', 'match-type-tool', 'rsa-writer', 'ad-length-checker', 'google-ads-landing-check', 'pmax-asset-checklist', 'google-ads-budget-planner', 'utm-builder', 'roas-calculator', 'cpl-calculator'],
+  },
+  {
+    id: 'meta-ads', name: 'Meta Ads pack', desc: 'Facebook and Instagram ads: Pixel and Conversions API, audiences, copy, creatives, lead forms and WhatsApp ads.',
+    dfy: 'Want your Meta ads checked and fixed?',
+    slugs: ['pixel-capi-checker', 'meta-ad-copy-writer', 'audience-builder', 'ad-library-helper', 'creative-size-checker', 'lead-form-builder', 'ctwa-planner', 'ad-policy-precheck', 'learning-phase-calculator', 'fake-lead-checker', 'utm-builder'],
+  },
+  {
+    id: 'social', name: 'Social Media pack', desc: 'Instagram, YouTube and posts: bios, captions, hooks, hashtags, sizes and a 30-day plan.',
+    dfy: 'Want a month of posts planned and made for you?',
+    slugs: ['instagram-bio-generator', 'caption-writer', 'reel-hook-generator', 'hashtag-generator', 'content-calendar', 'social-image-sizes', 'instagram-profile-score', 'youtube-title-checker', 'serp-preview'],
+  },
+  {
+    id: 'numbers', name: 'Numbers pack', desc: 'ROAS, cost per lead, budgets, margins and lifetime value, worked out in \u20b9.',
+    dfy: 'Want a monthly report with these numbers for your business?',
+    slugs: ['roas-calculator', 'cpl-calculator', 'conversion-rate-calculator', 'ltv-calculator', 'discount-calculator', 'metrics-finder', 'learning-phase-calculator', 'google-ads-budget-planner'],
+  },
 ];

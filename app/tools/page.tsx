@@ -6,7 +6,7 @@ import { constructMetadata, pageMeta, SITE_URL } from '../../lib/seo-config';
 import { Breadcrumb } from '../../components/ui/Breadcrumb';
 import { SchemaMarkup } from '../../components/ui/SchemaMarkup';
 import { ORG_ID } from '../../lib/schema';
-import { freeTools, toolCategories } from '../../data/tools';
+import { freeTools, toolPacks } from '../../data/tools';
 import { ToolsDirectory } from './ToolsDirectory';
 import { FaqAccordion } from '../../components/sections/FaqAccordion';
 
@@ -61,7 +61,7 @@ export default function ToolsHubPage() {
           </p>
           <p className="mt-3 text-sm text-slate-500">
             {live.length} of {freeTools.length} tools are live now; the rest are being built and are marked &ldquo;Coming soon&rdquo;. Search by
-            name or problem, or pick a category: {toolCategories.map((c) => c.name).join(', ')}.
+            name or problem, or pick a pack: {toolPacks.map((p) => p.name).join(', ')}.
           </p>
 
           <ToolsDirectory />
