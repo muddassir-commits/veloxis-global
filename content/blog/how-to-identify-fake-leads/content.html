@@ -1,0 +1,134 @@
+<p><strong>To identify fake leads, check every lead for five signs: a phone number that cannot exist in your country, made-up digits like 9999999999, a placeholder name such as "test" or "asdf", a throwaway or broken email, and several leads arriving seconds apart. Then fix the form that let them in, not only the list.</strong></p>
+<p>This guide is for business owners and marketers who run Meta lead ads, Google Ads lead forms or a website enquiry form and keep calling numbers that do not work. It covers the warning signs one by one, a checklist table, how to check a whole list in a minute with our free <a href="/tools/fake-lead-checker">Fake Lead Checker</a>, and the exact settings that cut fake leads on Meta, Google and your own website.</p>
+<p>Most articles on this topic either blame "bots" in general or sell a paid verification service. They rarely show the simple checks you can do yourself, or the free settings Meta and Google already offer. We link every setting to the platform's own help page, checked on 9 December 2026.</p>
+
+<h2 id="what-is-a-fake-lead">What counts as a fake lead?</h2>
+<p><strong>A fake lead is a form submission you cannot turn into a conversation: the contact details are wrong, made up or not meant for you.</strong> It is useful to split them into three groups, because each one has a different fix.</p>
+<ul>
+<li><strong>Junk entries:</strong> made-up numbers (1234567890), placeholder names ("test", "abc") and emails like test@test.com. Usually a person who wanted to see what happens after the form, or a curious click.</li>
+<li><strong>Bot entries:</strong> a script fills your form automatically, often many times in a short burst. This mostly hits website forms without a captcha.</li>
+<li><strong>Real but unusable:</strong> a real person, but a mistyped number, an email typo like gmial.com, a duplicate submission or someone outside the area you serve.</li>
+</ul>
+<p>The third group is worth saving: a short confirmation message often recovers them. The first two are worth stopping at the form.</p>
+
+<h2 id="why-fake-leads-hurt">Why do fake leads matter beyond wasted calls?</h2>
+<p><strong>Fake leads cost you twice: once in your team's time, and again when your ads learn from them.</strong> If every form submission is counted as a conversion, the ad platform's delivery system tries to find more people who behave like the ones who submitted, junk included. Google says its lead form "More volume" setting may bring leads that include people who are not as interested, while "More qualified" adds steps and may bring fewer but more interested leads (<a href="https://support.google.com/google-ads/answer/16726130">Google Ads Help: Create lead form assets</a>).</p>
+<p>They also hide the real picture. If a campaign shows a low cost per lead but half the numbers do not work, its real cost per reachable lead is about double. You can only see that after you check the list.</p>
+
+<h2 id="warning-signs">What are the warning signs of a fake lead?</h2>
+<p><strong>Each sign below is easy to check by eye or with a tool; one sign is enough to doubt a lead, two or more usually mean it is junk.</strong></p>
+
+<h3>1. A phone number that cannot exist</h3>
+<p>In India, a mobile number has 10 digits after you remove +91, 91 or a leading 0, and it starts with 6, 7, 8 or 9. A number like 5123456789 or one with 9 digits cannot be a working Indian mobile. Other countries have their own patterns: a UAE mobile is 05X followed by 7 digits, a UK mobile starts 07. Internationally, a full number never has more than 15 digits under the <a href="https://www.itu.int/rec/T-REC-E.164">ITU E.164 numbering plan</a>.</p>
+
+<h3>2. Made-up digit patterns</h3>
+<p>9999999999, 9876543210 and 1234567890 pass a simple "10 digits" rule but are typed by people who do not want a call. A repeated block such as 9898989898 is worth a check too, but do not reject it outright: some real numbers have repeats.</p>
+
+<h3>3. Placeholder or keyboard-mash names</h3>
+<p>"test", "asdf", "abc xyz", "na", a single letter, or numbers in the name. Keep a list of your own test entries separate: when your team tests a form, ask them to use a name like "TEST - delete" so it never mixes with real leads.</p>
+
+<h3>4. Broken, throwaway or misspelt emails</h3>
+<p>Watch for emails that are not valid at all ("abc@"), placeholder domains like example.com, which is reserved for examples and has no real inboxes (<a href="https://www.rfc-editor.org/rfc/rfc2606">IETF RFC 2606</a>), temporary inbox services such as Mailinator, and typos like gmial.com or yaho.com. The typos are usually real people: fix the domain and keep them.</p>
+
+<h3>5. Bursts of leads seconds apart</h3>
+<p>Real people rarely submit the same form within a few seconds of each other. If your export has a time column, sort by time and look for three or more leads within a few seconds. Different junk details in a burst point to a bot; the same person repeated points to a sync tool sending the lead twice.</p>
+
+<h3>6. Duplicates and out-of-area leads</h3>
+<p>The same phone number written two ways (+91 98765 01234 and 098765 01234) is one person. Count leads by unique phone number before you judge an ad. A lead from a city you do not serve is not fake, but it is not useful either, and it often means your ad location setting is too wide.</p>
+
+<h2 id="checklist-table">Fake lead checklist: sign, what it looks like, what to do</h2>
+<p><strong>Use this table to sort a list by hand, or let the checker apply the same rules to every row.</strong></p>
+<table>
+<thead>
+<tr><th>Sign</th><th>Example</th><th>Verdict</th><th>What to do</th></tr>
+</thead>
+<tbody>
+<tr><td>Impossible phone number</td><td>98123, 5123456789</td><td>Likely fake</td><td>Drop; tighten the phone field</td></tr>
+<tr><td>Made-up digit pattern</td><td>9999999999, 1234567890</td><td>Likely fake</td><td>Drop; add verification</td></tr>
+<tr><td>Placeholder name</td><td>test, asdf, abc</td><td>Likely fake</td><td>One confirmation message, then drop</td></tr>
+<tr><td>Throwaway or placeholder email</td><td>@mailinator.com, test@example.com</td><td>Likely fake</td><td>Do not email; call if the phone is valid</td></tr>
+<tr><td>No phone and no email</td><td>Only a name</td><td>Likely fake</td><td>Check the form and the CRM connection</td></tr>
+<tr><td>Email typo</td><td>@gmial.com</td><td>Check</td><td>Correct the domain, keep the lead</td></tr>
+<tr><td>Duplicate</td><td>Same phone as an earlier row</td><td>Check</td><td>Keep the first copy only</td></tr>
+<tr><td>Burst of leads</td><td>3 leads in 4 seconds</td><td>Check</td><td>Look for a bot or double sync</td></tr>
+<tr><td>Outside your area</td><td>A city you do not serve</td><td>Check</td><td>Reply politely; tighten ad location</td></tr>
+</tbody>
+</table>
+
+<h2 id="check-a-list">How to check a whole lead list in a minute</h2>
+<p><strong>Export your leads to a CSV and run them through a checker that gives a verdict and a reason for each row.</strong> Here is the routine with our free <a href="/tools/fake-lead-checker">Fake Lead Checker</a>, which reads the file inside your browser, so the list is never uploaded to a server.</p>
+<ol>
+<li><strong>Export the leads.</strong> From Meta, download the Instant Form leads as a CSV from the Leads Center or the form library. From Google Ads, download the leads of your lead form asset. From a website form or CRM, export to CSV. Save Excel files as CSV first.</li>
+<li><strong>Tell the tool about your business.</strong> Pick the country your customers are in (it decides the phone rules), the cities you serve and where the leads came from. Add your website if you want the business type and city filled in for you, and correct anything that is wrong.</li>
+<li><strong>Upload and check the columns.</strong> The tool guesses which column is the name, phone, email, time and city. Fix any wrong guess.</li>
+<li><strong>Read the verdicts.</strong> Every lead is Good, Check or Likely fake, with the reason. Click a problem, such as "Invalid phone number", to see only those rows.</li>
+<li><strong>Download the cleaned list.</strong> It drops Likely fake leads and repeat copies, and keeps Check leads with the reason so your team knows what to confirm.</li>
+<li><strong>Open the Fix Kit.</strong> For each problem found, it gives the official help page, click-by-click steps for your lead source and an AI prompt already filled with your business and your counts.</li>
+</ol>
+<p>Check one export a week for a month. If one ad or one form sends most of the junk, you will see it, because Meta and Google exports include the ad and form name for each lead.</p>
+
+<h2 id="fix-meta-lead-ads">How to reduce fake leads from Meta lead ads</h2>
+<p><strong>Switch your Instant Form to the "Higher intent" form type and add one question only a real buyer would answer.</strong> Meta pre-fills Instant Forms from the person's profile, which makes sending very easy. The "More volume" form type is built for that; "Higher intent" adds a review step where people confirm their information before they submit (<a href="https://www.facebook.com/business/help/252352181957512">Meta Business Help: About Instant Form types</a>).</p>
+<ol>
+<li>In Ads Manager, open the lead ad and find its Instant Form. Published forms cannot be edited, so duplicate the form.</li>
+<li>In the copy, set the form type to <strong>Higher intent</strong>.</li>
+<li>Keep the pre-filled Phone number and Email questions. Do not replace them with custom short-answer questions, which people can type anything into.</li>
+<li>Add one multiple-choice custom question about intent, for example when they plan to buy or which service they need (<a href="https://www.facebook.com/business/help/774623835981457">Meta Business Help: Add custom questions</a>). Use <a href="https://www.facebook.com/business/help/154286325106161">conditional answers</a> if the choices depend on an earlier answer, such as city then area.</li>
+<li>Attach the new form to the ad, publish, and compare next week's export with this one.</li>
+</ol>
+<p>Then respond fast. Meta's own guidance on responding to leads stresses quick follow-up (<a href="https://www.facebook.com/business/help/2246428158756947">Meta Business Help: Best practices to respond to leads</a>). A quick WhatsApp to every new lead also tells you within minutes whether a number is real. For bigger accounts, sending lead outcomes back to Meta through the <a href="https://developers.facebook.com/documentation/ads-commerce/conversions-api/conversion-leads-integration">Conversions API for CRM</a> lets delivery learn from the leads that became customers rather than from every submission. Our <a href="/blog/meta-ads-audit-checklist">Meta ads audit checklist</a> covers the rest of the account.</p>
+
+<h2 id="fix-google-lead-forms">How to reduce fake leads from Google Ads lead forms</h2>
+<p><strong>Set the lead form to "More qualified", add a qualifying question and turn on phone number verification for Search campaigns.</strong></p>
+<ol>
+<li>In Google Ads, open your lead form asset and edit it.</li>
+<li>Change the form type from "More volume" to <strong>More qualified</strong> (<a href="https://support.google.com/google-ads/answer/16726130">Google Ads Help: Create lead form assets</a>).</li>
+<li>Add a qualifying question and mark the answers that mean a qualified lead.</li>
+<li>Under Contact information, keep Phone number and tick the option to require phone number verification. Google sends a one-time code by SMS; if the person does not verify, the lead is not submitted. Google says this currently works for Search campaigns only (<a href="https://support.google.com/google-ads/answer/16804244">Google Ads Help: About phone number verification</a>).</li>
+<li>Save, and look for the "Phone number verified" field in your next lead download.</li>
+</ol>
+<p>Google also warns that these settings may change your number of leads and your cost per lead. That is the trade: fewer leads, but more of them reachable. Google's <a href="https://support.google.com/google-ads/answer/13489421">best practices for high-quality leads</a> cover the bidding side.</p>
+
+<h2 id="fix-website-forms">How to stop fake leads on your website form</h2>
+<p><strong>Add a free captcha, a hidden honeypot field and a strict phone pattern, and check them on the server, not only in the browser.</strong></p>
+<ol>
+<li><strong>Captcha:</strong> add <a href="https://developers.cloudflare.com/turnstile/">Cloudflare Turnstile</a> (free) or <a href="https://developers.google.com/recaptcha/docs/v3">Google reCAPTCHA v3</a>. Most WordPress form plugins and Shopify form apps have a setting for one of them.</li>
+<li><strong>Honeypot:</strong> a hidden field real visitors never see. Any submission that fills it is a bot. Many form plugins offer this as a checkbox.</li>
+<li><strong>Phone pattern:</strong> make the field <code>type="tel"</code> and add a <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/pattern">pattern</a> for your country. For Indian mobiles, a common pattern is <code>(\+91|0)?[6-9][0-9]{9}</code>, allowing an optional +91 or 0 in front.</li>
+<li><strong>Email field:</strong> use <code>type="email"</code> (<a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/email">MDN</a>) so obviously broken addresses are blocked, and block throwaway domains in your form tool if it allows it.</li>
+<li><strong>Count only real submissions:</strong> fire your Lead or generate_lead event after the form is accepted, not on the button click. Our free <a href="/tools/lead-leak-checker">Lead Leak Checker</a> looks at your page for the captcha, phone validation and lead events in one go.</li>
+</ol>
+<p>If your tracking is not set up yet, start with <a href="/blog/server-side-tracking-google-tag-manager">server-side tracking with Google Tag Manager</a>, and see our <a href="/services/high-converting-landing-pages">landing page service</a> if the form itself needs rebuilding.</p>
+
+<h2 id="what-to-do-with-doubtful-leads">What should you do with leads marked "Check"?</h2>
+<p><strong>Send one short, friendly confirmation message, wait a day, and keep or drop the lead based on the reply.</strong> For example: "Hi, this is [name] from [business]. You asked about [service] on [date]. Is this the right number to share details?" Fix typo emails before you send anything by email, merge duplicates in your CRM so the same person is not called twice, and tell out-of-area leads politely that you do not serve their area yet.</p>
+<p>Keep the "Check" list separate from the main calling list for a week. If most of them reply, your form is fine and the issue was typing mistakes. If almost none reply, treat that source the same way as Likely fake leads. A clear way to qualify the ones who do reply is in our guide to <a href="/blog/real-estate-lead-qualification-questions">lead qualification questions</a>, which works beyond real estate too.</p>
+
+<h2 id="mistakes-to-avoid">Common mistakes when cleaning lead lists</h2>
+<ul>
+<li><strong>Deleting instead of labelling.</strong> Keep the original export. Label leads, then filter; you may want to recount later.</li>
+<li><strong>Rejecting every repeated digit.</strong> Only all-same and straight sequences are certain junk. Repeated blocks need a check, not a delete.</li>
+<li><strong>Judging an ad on raw lead count.</strong> Use reachable leads, or better, leads that became a meeting or a sale.</li>
+<li><strong>Fixing the list but not the form.</strong> The same form will send the same junk next week.</li>
+<li><strong>Bulk messaging the whole list.</strong> Message people one to one, and only those who filled your form. WhatsApp's <a href="https://business.whatsapp.com/policy">Business Policy</a> expects opt-in before you message someone.</li>
+</ul>
+<p>Lead quality is one part of a working ads setup; follow-up speed and tracking are the others. See how we work across <a href="/industries">industries</a>, read about our <a href="/services/paid-ads">Meta and Google ads management</a>, or run your next export through the <a href="/tools/fake-lead-checker">Fake Lead Checker</a> and book a <a href="/free-audit">free audit</a> if you want a second pair of eyes on your forms.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://www.facebook.com/business/help/252352181957512">Meta Business Help Center: About Instant Form types</a></li>
+<li><a href="https://www.facebook.com/business/help/774623835981457">Meta Business Help Center: Add custom questions to your Instant Form</a></li>
+<li><a href="https://www.facebook.com/business/help/154286325106161">Meta Business Help Center: Conditional answers in your Instant Form</a></li>
+<li><a href="https://www.facebook.com/business/help/2246428158756947">Meta Business Help Center: Best practices to respond to leads</a></li>
+<li><a href="https://developers.facebook.com/documentation/ads-commerce/conversions-api/conversion-leads-integration">Meta for Developers: Conversions API for CRM integration</a></li>
+<li><a href="https://support.google.com/google-ads/answer/16726130">Google Ads Help: Create lead form assets</a></li>
+<li><a href="https://support.google.com/google-ads/answer/16804244">Google Ads Help: About phone number verification</a></li>
+<li><a href="https://support.google.com/google-ads/answer/13489421">Google Ads Help: Best practices for generating high-quality leads</a></li>
+<li><a href="https://developers.cloudflare.com/turnstile/">Cloudflare Docs: Turnstile</a></li>
+<li><a href="https://developers.google.com/recaptcha/docs/v3">Google for Developers: reCAPTCHA v3</a></li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/pattern">MDN Web Docs: pattern attribute</a></li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/email">MDN Web Docs: input type="email"</a></li>
+<li><a href="https://www.itu.int/rec/T-REC-E.164">ITU-T Recommendation E.164</a></li>
+<li><a href="https://www.rfc-editor.org/rfc/rfc2606">IETF RFC 2606: Reserved top level DNS names</a></li>
+<li><a href="https://business.whatsapp.com/policy">WhatsApp Business Policy</a></li>
+</ul>

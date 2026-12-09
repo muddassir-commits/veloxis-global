@@ -1,0 +1,104 @@
+<p><strong>UTM parameters are tracking words you add to the end of a link, such as utm_source, utm_medium and utm_campaign, so Google Analytics 4 (GA4) can show which post, ad or email brought each visit. Fill all three every time, write them in lowercase, and pick a medium GA4 recognises.</strong></p>
+<p>This guide is for small business owners and marketers who share links on Instagram, WhatsApp, email and ads and cannot tell which one works. You will learn what each parameter means, how GA4 sorts visits into channels, how to name things so reports stay clean, and how to test a link in two minutes. You can build links with the free <a href="/tools/utm-builder">UTM Builder</a> as you read.</p>
+<p><em>Facts in this guide come from Google Analytics Help, Google Ads Help and Meta's Business Help Center, linked where they are used. Menu names change, so confirm them in your own account.</em></p>
+
+<h2 id="what-are-utm-parameters">What are UTM parameters, in plain words?</h2>
+<p><strong>A UTM link is your normal page address with a short tracking tail.</strong> For example, <code>https://yourshop.com/offer?utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=diwali-offer</code> still opens the same page. The tail only tells GA4 where the click came from.</p>
+<p>Without it, a visit from your Instagram bio, a WhatsApp broadcast or an email often appears as plain "direct" or "referral" traffic, and you cannot compare them. With it, each shows up under its own name.</p>
+
+<h2 id="which-utm-parameters-should-i-use">Which UTM parameters should I fill in?</h2>
+<p><strong>Always fill utm_source, utm_medium and utm_campaign.</strong> Google's page on <a href="https://support.google.com/analytics/answer/10917952">collecting campaign data with custom URLs</a> does not mark any parameter as strictly mandatory, but it says to always use these three, and missing ones show as "(not set)" in your reports.</p>
+<table>
+<thead><tr><th>Parameter</th><th>What it answers</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td>utm_source</td><td>Which platform or sender?</td><td>instagram, newsletter</td></tr>
+<tr><td>utm_medium</td><td>What type of link?</td><td>social, email, paid_social, cpc</td></tr>
+<tr><td>utm_campaign</td><td>Which promotion?</td><td>diwali-offer-nov26</td></tr>
+<tr><td>utm_content</td><td>Which ad, button or version? (optional)</td><td>video-1, bio-link</td></tr>
+<tr><td>utm_term</td><td>Which keyword or audience? (optional)</td><td>women-25-35</td></tr>
+<tr><td>utm_id</td><td>Campaign ID from the platform (optional)</td><td>the ID Meta or Google shows</td></tr>
+</tbody>
+</table>
+
+<h2 id="how-does-ga4-choose-the-channel">How does GA4 choose the channel for a link?</h2>
+<p><strong>GA4 applies fixed rules to source and medium to put each visit in a channel such as Paid Social, Email or Organic Social.</strong> The rules are on Google's <a href="https://support.google.com/analytics/answer/9756891">default channel group</a> page. Some that matter for small businesses, as Google lists them:</p>
+<ul>
+<li><strong>Paid Social:</strong> the source is a social site and the medium matches <code>^(.*cp.*|ppc|retargeting|paid.*)$</code>. So <code>paid_social</code> and <code>cpc</code> work.</li>
+<li><strong>Organic Social:</strong> the source is a social site, or the medium is one of social, social-network, social-media, sm, social network or social media.</li>
+<li><strong>Email:</strong> the source or the medium is email, e-mail, e_mail or "e mail".</li>
+<li><strong>Organic Video:</strong> the source is a video site, or the medium contains the word video.</li>
+<li><strong>Display:</strong> the medium is display, banner, expandable, interstitial or cpm.</li>
+<li><strong>Affiliates:</strong> the medium is affiliate. <strong>Referral:</strong> the medium is referral, app or link.</li>
+</ul>
+<p>A medium that matches none of these lands in <strong>Unassigned</strong>. Check your medium against the list before you publish; a made-up word such as "promo-link" matches none of them.</p>
+
+<h2 id="what-should-my-source-and-medium-be">What source and medium should I use for each place?</h2>
+<p><strong>Use one source name per platform and one medium per type of link.</strong> Google's page says to give each sub-platform its own source, for example different values for Facebook and Instagram. A starting table you can copy:</p>
+<table>
+<thead><tr><th>Where the link goes</th><th>utm_source</th><th>utm_medium</th><th>Expected GA4 channel</th></tr></thead>
+<tbody>
+<tr><td>Meta ads (Facebook and Instagram)</td><td>facebook</td><td>paid_social</td><td>Paid Social</td></tr>
+<tr><td>Instagram bio or story</td><td>instagram</td><td>social</td><td>Organic Social</td></tr>
+<tr><td>WhatsApp status or broadcast</td><td>whatsapp</td><td>social</td><td>Organic Social</td></tr>
+<tr><td>Email newsletter</td><td>newsletter</td><td>email</td><td>Email</td></tr>
+<tr><td>YouTube description</td><td>youtube</td><td>organic_video</td><td>Organic Video</td></tr>
+<tr><td>QR code on a poster</td><td>flyer</td><td>offline</td><td>Unassigned (expected)</td></tr>
+</tbody>
+</table>
+<p>GA4 has no channel for printed material, so QR links show as Unassigned in the channel report. They still appear by name in the Source / medium report, which is where you should read them.</p>
+
+<h2 id="why-must-utm-values-be-lowercase">Why must UTM values be lowercase and consistent?</h2>
+<p><strong>GA4 reads values exactly as typed, so capital letters and spelling changes split one campaign into several rows.</strong> Google says "utm_source=google" and "utm_source=Google" are different values, that SpringSale and Spring_Sale are distinct, and recommends lowercase as standard practice.</p>
+<p>Common mistakes to avoid:</p>
+<ul>
+<li>Using <code>fb</code> in one link and <code>facebook</code> in another. GA4 will show two sources.</li>
+<li>Using spaces. They turn into <code>%20</code> and are easy to mistype. Use dashes.</li>
+<li>Changing the campaign name halfway through a promotion.</li>
+<li>Leaving the medium blank, so GA4 cannot place the visit in a channel.</li>
+</ul>
+<p>Write your rules once. The UTM Builder can download a one-page naming sheet filled with your business details so everyone who builds links follows it.</p>
+
+<h2 id="how-do-i-set-up-utm-for-meta-ads">How do I set up UTM parameters for Meta ads?</h2>
+<p><strong>Add them in the ad's URL parameters, and let Meta fill the names with its dynamic parameters.</strong> Meta explains where to add parameters in <a href="https://www.facebook.com/business/help/1016122818401732">How to add URL parameters to your ads in Meta Ads Manager</a>.</p>
+<ol>
+<li>In Ads Manager, open your ad and click Edit.</li>
+<li>Scroll to the tracking section and find URL parameters (the exact label can change).</li>
+<li>Paste the tracking part of your link, for example <code>utm_source=facebook&amp;utm_medium=paid_social&amp;utm_campaign={{campaign.name}}&amp;utm_content={{ad.name}}</code>.</li>
+<li>Publish, click your own ad once from a phone, and check the address shows your real names instead of the double braces.</li>
+</ol>
+<p>Because Meta copies the names you typed in Ads Manager, name campaigns in lowercase with dashes there too, or the capitals and spaces will follow you into GA4.</p>
+
+<h2 id="do-i-need-utm-for-google-ads">Do I need UTM parameters for Google Ads?</h2>
+<p><strong>Usually no, because auto-tagging does the job.</strong> Google's <a href="https://support.google.com/google-ads/answer/3095550">auto-tagging help</a> says auto-tagging adds a parameter called GCLID to the URL people click through, that it is on by default for new accounts, and that in GA4 auto-tagging takes priority over manual tagging because there is no override option.</p>
+<p>So leave auto-tagging on and keep your Final URL plain. If another tool needs the campaign names, you can add them in the Final URL suffix, and Google's <a href="https://support.google.com/google-ads/answer/2375447">ValueTrack parameters</a> let Google fill in values when someone clicks.</p>
+
+<h2 id="can-i-use-utm-on-my-own-website">Can I use UTM links on my own website?</h2>
+<p><strong>No. Never put UTM parameters on links between your own pages.</strong> A click on an internal UTM link starts a fresh visit tagged with your campaign, which hides the real source such as Google or Instagram. Your best channels then look weaker and your own banner looks like a source of customers.</p>
+<p>To find out which banner or button gets clicked, track it as a GA4 event with Google Tag Manager instead. A free check of how your site captures enquiries is the <a href="/tools/lead-leak-checker">Lead Leak Checker</a>.</p>
+
+<h2 id="what-about-personal-data-in-links">What about personal data in links?</h2>
+<p><strong>Keep emails, phone numbers and names out of every UTM value.</strong> Google's guidance on <a href="https://support.google.com/analytics/answer/6366371">avoiding PII in Analytics</a> says both the URL path and the parameters must be free of personally identifiable information. If you want to know which list a click came from, use a neutral label such as <code>spring-list</code>.</p>
+
+<h2 id="how-do-i-test-a-utm-link">How do I test a UTM link before I share it?</h2>
+<p><strong>Click it yourself and watch GA4 Realtime.</strong></p>
+<ol>
+<li>Open the link in a private browser window (or on your phone).</li>
+<li>In GA4, open Reports and then Realtime.</li>
+<li>Look for your visit and check the source and medium match what you typed.</li>
+<li>A day later, open Reports, Acquisition, Traffic acquisition and check the link landed in the channel you expected.</li>
+<li>If something is wrong, fix the link and replace it everywhere you shared it. Old data stays under the old spelling.</li>
+</ol>
+
+<h2 id="build-your-links-in-minutes">How can I build clean links in a few minutes?</h2>
+<p><strong>Use the free <a href="/tools/utm-builder">UTM Builder</a>.</strong> Give your website and it reads your business type and city to suggest campaign names, then you pick where the link will be used and it fills the source and medium. It warns about capital letters, spaces, a missing medium, mixed source names, links on your own site and personal data, shows the GA4 channel the link should land in, builds many links at once from a CSV, and keeps a saved list in your own browser. For each warning it gives click-by-click steps and an AI prompt filled with your link and business.</p>
+<p>Tracking is only half the story: the enquiry still has to be answered fast. If you want a second pair of eyes on your ads and tracking, ask for a <a href="/free-audit">free audit</a> and we will go through it with you.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://support.google.com/analytics/answer/10917952">Google Analytics Help: URL builders, collect campaign data with custom URLs</a></li>
+<li><a href="https://support.google.com/analytics/answer/9756891">Google Analytics Help: Default channel group</a></li>
+<li><a href="https://support.google.com/analytics/answer/6366371">Google Analytics Help: Best practices to avoid sending PII</a></li>
+<li><a href="https://support.google.com/google-ads/answer/3095550">Google Ads Help: About auto-tagging</a></li>
+<li><a href="https://support.google.com/google-ads/answer/2375447">Google Ads Help: ValueTrack parameters</a></li>
+<li><a href="https://www.facebook.com/business/help/1016122818401732">Meta Business Help Center: How to add URL parameters to your ads in Meta Ads Manager</a></li>
+</ul>
