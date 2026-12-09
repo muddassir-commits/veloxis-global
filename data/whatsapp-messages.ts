@@ -556,4 +556,8 @@ export const BLOG_MESSAGES: Record<string, { ref: string; message: string }> = {
     ref: 'blog-cod-rto-fix',
     message: 'I read your guide on reducing RTO. Too many cash on delivery orders from my online store come back undelivered. Can you help me set up COD confirmation and rules?',
   },
+  'how-to-get-more-google-reviews': {
+    ref: 'blog-google-reviews',
+    message: 'I read your guide on getting more Google reviews. I run a local business and want a simple way to ask every customer for a review. Can you help?',
+  },
 };
