@@ -4,12 +4,18 @@ import { leadLeakTemplates } from './lead-leak-checker';
 import { leadPlanTemplates } from './lead-generation-plan';
 import { fakeLeadTemplates } from './fake-lead-checker';
 import { utmTemplates } from './utm-builder';
+import { gbpScoreTemplates } from './gbp-checklist';
+import { reviewLinkTemplates } from './google-review-link';
+import { reviewReplyTemplates } from './review-reply-writer';
 
 const registry: Record<string, FixTemplate[]> = {
   'lead-leak-checker': leadLeakTemplates,
   'lead-generation-plan': leadPlanTemplates,
   'fake-lead-checker': fakeLeadTemplates,
   'utm-builder': utmTemplates,
+  'gbp-checklist': gbpScoreTemplates,
+  'google-review-link': reviewLinkTemplates,
+  'review-reply-writer': reviewReplyTemplates,
 };
 
 export function getTemplate(toolSlug: string, checkId: string): FixTemplate | undefined {

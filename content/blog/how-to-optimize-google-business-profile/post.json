@@ -1,0 +1,29 @@
+{
+  "title": "How to Optimize Your Google Business Profile: A Field-by-Field Guide",
+  "seoTitle": "How to Optimize Your Google Business Profile",
+  "excerpt": "How to optimize a Google Business Profile field by field: name, category, description, hours, photos, services, posts, reviews and links, using Google's rules.",
+  "date": "2026-12-20",
+  "category": "Guides",
+  "industry": "local-business",
+  "service": "seo",
+  "image": "/images/people/blog/lq-checklist-clipboard.jpg",
+  "imageAlt": "Two people going through a printed checklist on a clipboard, one pointing at it with a pen",
+  "inlineImages": [
+    { "src": "/images/people/blog/gbp-dental-clinic.jpg", "alt": "A dentist in gloves examining a young boy's teeth in a dental chair", "beforeHeading": "photos-and-videos", "caption": "Real photos of your place, team and work tell searchers what to expect before they call." }
+  ],
+  "about": [
+    { "name": "Google Business Profile", "sameAs": "https://en.wikipedia.org/wiki/Google_Business_Profile" },
+    { "name": "Local search engine optimisation", "sameAs": "https://en.wikipedia.org/wiki/Local_search_engine_optimisation" },
+    { "name": "Google Maps", "sameAs": "https://en.wikipedia.org/wiki/Google_Maps" }
+  ],
+  "faqs": [
+    { "question": "How do I optimize my Google Business Profile?", "answer": "Verify it, use your real-world business name, pick the most specific primary category, write a description of up to 750 characters, set hours and special hours, add services, products, real photos and a short video, post every week or two, ask every customer for a review and reply to all of them, and link the profile to your own website page." },
+    { "question": "What does Google use to rank local results?", "answer": "Google says local results are based mainly on relevance, distance and prominence. Relevance is how well your profile matches the search, distance is how far you are from the searcher, and prominence includes how well known you are, including reviews and ratings." },
+    { "question": "Can I add keywords or my city to my business name on Google?", "answer": "No. Google's guidelines say including unnecessary information in the business name isn't permitted. Use your real-world name as on your signboard, and put service words in categories, services, the description and posts instead." },
+    { "question": "How long can a Google Business Profile description be?", "answer": "Up to 750 characters. Google says to use it for useful information about your services and products, mission and history. Links are not allowed, and it should not focus on promotions, prices or sales." },
+    { "question": "What size should Google Business Profile photos be?", "answer": "Google's photo help page lists JPG or PNG, between 10 KB and 5 MB, with a recommended resolution of 720 x 720 pixels and a minimum of 250 x 250 pixels. Videos can be up to 30 seconds, up to 75 MB and 720p or higher." },
+    { "question": "How often should I post on my Google Business Profile?", "answer": "Google does not set a number. Posts older than six months are archived unless they have a date range, so a simple routine of one post every week or two keeps the profile current. You can schedule posts and set them to repeat." },
+    { "question": "Can I add WhatsApp to my Google Business Profile?", "answer": "Where Google offers it. Google's chat help page says verified profiles can add a WhatsApp or text messaging option under Edit profile, Contact, Chat, in select regions. If the Chat field is missing, the option is not available for your profile yet." },
+    { "question": "Should I add UTM tags to my Google Business Profile website link?", "answer": "It is a useful practice, not a Google rule. A link such as yoursite.in/?utm_source=google&utm_medium=organic&utm_campaign=gbp lets Google Analytics show visits that came from the profile. The link must still open your own website page." }
+  ]
+}
