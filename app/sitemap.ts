@@ -77,6 +77,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/tools/google-review-link',
     '/tools/review-reply-writer',
     '/tools/gbp-post-writer',
+    '/tools/gbp-description-writer',
+    '/tools/whatsapp-link-qr',
     '/tools/website-audit',
     '/privacy-policy',
     '/terms',
