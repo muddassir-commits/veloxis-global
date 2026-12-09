@@ -1,0 +1,34 @@
+{
+  "title": "How to Write a Google Business Profile Description (With Examples by Business Type)",
+  "seoTitle": "How to Write a Google Business Profile Description",
+  "excerpt": "How to write a Google Business Profile description: the 750-character limit, Google's rules, what to include, examples by business type and a free writer tool.",
+  "date": "2026-12-28",
+  "category": "Growth Tips",
+  "industry": "local-business",
+  "service": "seo",
+  "image": "/images/people/blog/gbp-dental-clinic.jpg",
+  "imageAlt": "A dentist in gloves examining a young patient in a dental chair",
+  "inlineImages": [
+    {
+      "src": "/images/people/blog/seo-map-search-on-phone.jpg",
+      "alt": "A finger about to tap a map app on a smartphone screen showing streets and place pins",
+      "beforeHeading": "examples",
+      "caption": "Most people meet your description on a phone, so the first lines matter most."
+    }
+  ],
+  "about": [
+    { "name": "Google Business Profile", "sameAs": "https://en.wikipedia.org/wiki/Google_Business_Profile" },
+    { "name": "Local search engine optimization", "sameAs": "https://en.wikipedia.org/wiki/Local_search_engine_optimization" },
+    { "name": "Copywriting", "sameAs": "https://en.wikipedia.org/wiki/Copywriting" }
+  ],
+  "faqs": [
+    { "question": "How many characters can a Google Business Profile description have?", "answer": "Up to 750. Google's help page says not to exceed 750 characters in the description field. Spaces and punctuation count, so check the count before you paste." },
+    { "question": "What should I include in my Google Business Profile description?", "answer": "Google suggests what you offer, what makes you special and how long you have been in business. In practice: what the business is, your main services, the area you serve and one true thing that makes you different. Mention years only if you know the number." },
+    { "question": "Can I add my website link or phone number to the description?", "answer": "Not a link: Google says not to include URLs or HTML code. Google's description page does not name phone numbers, but your profile has separate phone and website fields, so we advise keeping both out of the text." },
+    { "question": "Can I mention discounts or prices in the description?", "answer": "Google says to focus primarily on details about your business instead of promotions, prices or sales. Put a real offer in an Offer post with start and end dates instead." },
+    { "question": "Should I use keywords in the description?", "answer": "Use the words your customers use, once, in normal sentences: your service and your city. Repeating the same words or writing a list of keywords reads badly, and Google does not say that the description changes your ranking, so we do not promise it." },
+    { "question": "How often should I change my description?", "answer": "Google gives no schedule. Update it when something true changes: a new service, a new area or a new year in business. Re-read it every few months to be sure it is still accurate." },
+    { "question": "Can I write the description in Hindi or Hinglish?", "answer": "Yes. Write in the language your customers use to search and talk to you. Keep the same rules: under 750 characters, no links, no promotions or prices. Our free tool writes in English, Hindi and Hinglish." },
+    { "question": "Why was my description removed or not approved?", "answer": "Google reviews profile edits and may remove text that breaks its guidelines, for example links, promotional text or misleading claims. Read the reason Google shows, rewrite the text as plain facts about your business and save it again." }
+  ]
+}

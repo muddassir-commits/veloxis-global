@@ -1,0 +1,26 @@
+{
+  "title": "How to Make a WhatsApp Link and QR Code for Your Business",
+  "seoTitle": "WhatsApp Link and QR Code for Your Business",
+  "excerpt": "How to make a wa.me WhatsApp link and QR code for your business, with message examples by business type, placement ideas and the rules to follow.",
+  "date": "2026-12-30",
+  "category": "Guides",
+  "industry": "local-business",
+  "service": "ai-automation",
+  "image": "/images/people/blog/wat-messaging-app-screen.jpg",
+  "imageAlt": "A phone screen with a Messaging folder that holds two chat app icons, one of them the WhatsApp icon",
+  "about": [
+    { "name": "WhatsApp", "sameAs": "https://en.wikipedia.org/wiki/WhatsApp" },
+    { "name": "QR code", "sameAs": "https://en.wikipedia.org/wiki/QR_code" },
+    { "name": "Small business", "sameAs": "https://en.wikipedia.org/wiki/Small_business" }
+  ],
+  "faqs": [
+    { "question": "How do I make a WhatsApp link for my business?", "answer": "Write https://wa.me/ followed by your full number in international format, digits only. For an Indian number that is 91 and the 10-digit mobile number. WhatsApp documents this in its help page \"How to use click to chat\". Our free WhatsApp Link and QR tool builds it for you and removes spaces, plus signs and a leading 0." },
+    { "question": "How do I add a ready message to a WhatsApp link?", "answer": "Add ?text= after the number, then your message with spaces and special characters URL-encoded (a space becomes %20). The customer sees the message in the chat box and can edit it before sending. Keep it to one or two sentences." },
+    { "question": "How do I make a WhatsApp QR code?", "answer": "Put your wa.me link into a QR code generator. The QR code just holds the link, so scanning it with a phone camera opens the same chat. Download a PNG for print and an SVG for your printer or designer, then scan a printed test copy before printing many." },
+    { "question": "Should I use WhatsApp Business or my personal WhatsApp?", "answer": "The link works with both, but a business should use the WhatsApp Business app. It lets you add a business profile, a greeting message, an away message and quick replies. The same number cannot be on both apps at once, so a separate business number is the cleanest option." },
+    { "question": "Where should I put my WhatsApp link or QR code?", "answer": "Put it where customers already look: a button on your website, your Instagram bio, your email signature, a QR code at the counter, on bills and on visiting cards. For your Google Business Profile, check what Google accepts for your account and keep phone numbers out of post text." },
+    { "question": "Can I send WhatsApp messages to many people who never contacted me?", "answer": "No. The WhatsApp Business Messaging Policy only allows messages to people who gave you their number and agreed to hear from you. Messaging many people without permission can get your access limited or removed. A link or QR works the other way round: the customer starts the chat." },
+    { "question": "Can I use the WhatsApp logo on my QR poster?", "answer": "Only with care. WhatsApp's brand guidelines say to use the official logo files unchanged and not to combine them with other marks or make them the main feature. The safe choice is plain text such as \"Chat with us on WhatsApp\" and no logo at all." },
+    { "question": "How long should the pre-filled message be?", "answer": "Short: one or two sentences written from the customer's side, such as \"Hi, I would like to book an appointment.\" Keep personal details, OTPs and payment information out of it, and ask for names or order numbers in your first reply instead." }
+  ]
+}
