@@ -6,8 +6,21 @@
   "category": "Guides",
   "industry": "local-business",
   "service": "seo",
-  "image": "/images/people/blog/gbp-phone-map-search.jpg",
-  "imageAlt": "A hand holding a smartphone that shows a map search with a red location pin on it",
+  "image": "/images/people/blog/local-keywords-for-small-business-cover.jpg",
+  "imageAlt": "A pen pointing at a street on a printed city map",
+  "inlineImages": [
+    {
+      "src": "/images/people/blog/local-keywords-for-small-business-1.jpg",
+      "alt": "Men standing and talking on the phone in a busy Indian shopping street",
+      "beforeHeading": "build-your-list",
+      "caption": "Use the words your own customers use when they call or message."
+    },
+    {
+      "src": "/images/people/blog/local-keywords-for-small-business-2.jpg",
+      "alt": "A finger pressing the search button next to an empty search box",
+      "beforeHeading": "check-interest"
+    }
+  ],
   "about": [
     {
       "name": "Local search engine optimization",

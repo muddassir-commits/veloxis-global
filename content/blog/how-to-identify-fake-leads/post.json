@@ -1,25 +1,39 @@
 {
   "title": "How to Identify Fake Leads From Meta, Google and Website Forms",
   "seoTitle": "How to Identify Fake Leads: Signs, Checks and Fixes",
-  "excerpt": "How to identify fake leads: the warning signs, a checklist table, a one-minute list check, and the Meta, Google Ads and website form settings that cut junk.",
+  "excerpt": "How to identify fake leads: warning signs, a checklist table, a one-minute list check, and the Meta, Google Ads and website form settings that cut junk.",
   "date": "2026-12-14",
   "category": "Paid Ads",
   "service": "paid-ads",
   "industry": "general",
-  "image": "/images/people/blog/crm-laptop-charts.jpg",
-  "imageAlt": "A laptop on a desk showing charts and lead data",
+  "image": "/images/people/blog/how-to-identify-fake-leads-cover.jpg",
+  "imageAlt": "A woman at an office desk talking on the phone in front of a computer screen",
   "inlineImages": [
     {
-      "src": "/images/people/blog/fx-hand-smartphone.jpg",
-      "alt": "A hand holding a smartphone above a desk",
+      "src": "/images/people/blog/how-to-identify-fake-leads-1.jpg",
+      "alt": "A black office desk phone with a handset and number keys",
       "beforeHeading": "check-a-list",
-      "caption": "A quick confirmation message tells you within minutes whether a doubtful number is real."
+      "caption": "A quick call or message tells you within minutes whether a doubtful number is real."
+    },
+    {
+      "src": "/images/people/blog/how-to-identify-fake-leads-2.jpg",
+      "alt": "A young woman smiling while she talks on her phone at a cafe table",
+      "beforeHeading": "what-to-do-with-doubtful-leads"
     }
   ],
   "about": [
-    { "name": "Lead generation", "sameAs": "https://en.wikipedia.org/wiki/Lead_generation" },
-    { "name": "Spambot", "sameAs": "https://en.wikipedia.org/wiki/Spambot" },
-    { "name": "CAPTCHA", "sameAs": "https://en.wikipedia.org/wiki/CAPTCHA" }
+    {
+      "name": "Lead generation",
+      "sameAs": "https://en.wikipedia.org/wiki/Lead_generation"
+    },
+    {
+      "name": "Spambot",
+      "sameAs": "https://en.wikipedia.org/wiki/Spambot"
+    },
+    {
+      "name": "CAPTCHA",
+      "sameAs": "https://en.wikipedia.org/wiki/CAPTCHA"
+    }
   ],
   "faqs": [
     {

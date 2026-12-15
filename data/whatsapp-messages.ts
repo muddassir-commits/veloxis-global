@@ -556,6 +556,50 @@ export const BLOG_MESSAGES: Record<string, { ref: string; message: string }> = {
     ref: 'blog-cod-rto-fix',
     message: 'I read your guide on reducing RTO. Too many cash on delivery orders from my online store come back undelivered. Can you help me set up COD confirmation and rules?',
   },
+  'how-to-identify-fake-leads': {
+    ref: 'blog-fake-leads',
+    message: 'I read your guide on fake leads. We get many enquiries that are wrong numbers or not serious. Can you help me clean up our forms and ads?',
+  },
+  'lead-generation-plan-small-business': {
+    ref: 'blog-lead-plan',
+    message: 'I read your lead generation plan for small businesses. I want help choosing the right first channel for my business.',
+  },
+  'utm-parameters-ga4-guide': {
+    ref: 'blog-utm-ga4',
+    message: 'I read your UTM guide. I cannot tell which ads and posts bring enquiries. Can you help me set up tracking?',
+  },
+  'how-to-optimize-google-business-profile': {
+    ref: 'blog-gbp-optimize',
+    message: 'I read your guide on optimizing a Google Business Profile. Can you check my profile and tell me what to fix?',
+  },
+  'google-review-qr-code': {
+    ref: 'blog-review-qr',
+    message: 'I read your guide on review QR codes. I want to set up a review card for my business. Can you help?',
+  },
+  'how-to-reply-to-google-reviews': {
+    ref: 'blog-review-replies',
+    message: 'I read your guide on replying to Google reviews. I need help handling reviews for my business.',
+  },
+  'what-to-post-on-google-business-profile': {
+    ref: 'blog-gbp-posts',
+    message: 'I read your guide on Google Business Profile posts. Can you help me plan and publish posts for my business?',
+  },
+  'how-to-write-google-business-profile-description': {
+    ref: 'blog-gbp-description',
+    message: 'I read your guide on the Google Business Profile description. Can you review the one on my profile?',
+  },
+  'whatsapp-link-and-qr-code-for-business': {
+    ref: 'blog-wa-link-qr',
+    message: 'I read your guide on WhatsApp links and QR codes. I want more customers to start chats with my business. Can you help?',
+  },
+  'local-keywords-for-small-business': {
+    ref: 'blog-local-keywords',
+    message: 'I read your local keywords guide. I want my business to show up for searches in my area. Can you help?',
+  },
+  'whatsapp-follow-up-messages-for-leads': {
+    ref: 'blog-wa-followup',
+    message: 'I read your guide on WhatsApp follow-ups. We lose enquiries because we reply late. Can you help me set up follow-ups?',
+  },
   'how-to-get-more-google-reviews': {
     ref: 'blog-google-reviews',
     message: 'I read your guide on getting more Google reviews. I run a local business and want a simple way to ask every customer for a review. Can you help?',

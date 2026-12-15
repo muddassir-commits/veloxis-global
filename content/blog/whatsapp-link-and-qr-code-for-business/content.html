@@ -11,6 +11,27 @@
 </ul>
 <p>For an Indian mobile number such as 98765 43210, the link is <code>https://wa.me/919876543210</code>. With a message it becomes <code>https://wa.me/919876543210?text=Hi%2C%20I%20would%20like%20to%20book%20an%20appointment.</code> Indian mobile numbers have 10 digits and start with 6, 7, 8 or 9, so a number with a leading 0, a +91 typed twice or a landline code will not work.</p>
 
+<h2 id="make-link">How do I make the link by hand, step by step?</h2>
+<p><strong>Write the number, add the message, encode the spaces and test it.</strong> You can do this in a notes app on your phone.</p>
+<ol>
+  <li>Type <code>https://wa.me/</code> with no space after it.</li>
+  <li>Add your country code and number with nothing else: <code>919876543210</code>. No plus sign, no spaces, no dashes.</li>
+  <li>If you want a ready message, add <code>?text=</code> straight after the number.</li>
+  <li>Write the message, then replace every space with <code>%20</code>, every comma with <code>%2C</code> and every question mark with <code>%3F</code>.</li>
+  <li>Send the finished link to a friend or a second phone and tap it. The chat should open with your business name at the top and your message in the box.</li>
+</ol>
+<p>If the link does not work, compare it with this table:</p>
+<table>
+<thead><tr><th>What happens</th><th>Likely cause</th><th>Fix</th></tr></thead>
+<tbody>
+<tr><td>WhatsApp says the number is not on WhatsApp</td><td>A missing country code, a leading 0 or a wrong digit</td><td>Write 91 and then the 10 digits</td></tr>
+<tr><td>The chat opens with no message</td><td>The <code>?text=</code> part is missing or was cut when copied</td><td>Copy the whole link again</td></tr>
+<tr><td>The message stops halfway</td><td>An <code>&amp;</code> or <code>#</code> in the text was not encoded</td><td>Write "and" instead, or use <code>%26</code> and <code>%23</code></td></tr>
+<tr><td>Only part of the link is blue in a message</td><td>There is a space inside the link</td><td>Replace every space with <code>%20</code></td></tr>
+<tr><td>It opens a web page on a computer</td><td>That is normal: WhatsApp offers its app or WhatsApp Web</td><td>Nothing to fix; test on a phone too</td></tr>
+</tbody>
+</table>
+
 <h2 id="message-examples">What first message should I use? Examples by business type</h2>
 <p><strong>Write from the customer's side, in one or two sentences, and name one action.</strong> The customer can edit the message before sending, but most will just press send, so it should say what you need to know to reply well. Examples:</p>
 <ul>
@@ -43,11 +64,51 @@
   <li><strong>Email signature:</strong> "Message us on WhatsApp:" and the link.</li>
   <li><strong>In person:</strong> a QR card at the counter or reception, on bills, on visiting cards and on the door.</li>
 </ul>
-<p>Make one link for each product, branch or campaign so you can tell where chats come from. The tool saves them in your browser and exports a CSV. For reviews, our free <a href="/tools/google-review-link">Google review link and QR tool</a> works the same way.</p>
+<p>Make one link for each product, branch or campaign so you can tell where chats come from. The tool saves them in your browser and exports a CSV. For reviews, our free <a href="/tools/google-review-link">Google review link and QR tool</a> works the same way, and our guide to a <a href="/blog/google-review-qr-code">Google review QR code</a> covers print sizes and card wording.</p>
+
+<h2 id="link-or-qr">Should I use a link or a QR code?</h2>
+<p><strong>Use a link when the customer is already on a phone, and a QR code when they are looking at something printed.</strong> Nobody can easily scan a code shown on the same phone they are holding, which is why a QR code in an Instagram story rarely helps.</p>
+<table>
+<thead><tr><th>Place</th><th>Link or QR</th><th>First message to use</th></tr></thead>
+<tbody>
+<tr><td>Website button</td><td>Link</td><td>Hi, I was on your website and have a question about...</td></tr>
+<tr><td>Instagram or Facebook bio</td><td>Link</td><td>Hi, I found you on Instagram. I would like to know about...</td></tr>
+<tr><td>Counter or reception card</td><td>QR code</td><td>Hi, I am at your shop and would like your price list.</td></tr>
+<tr><td>Bill or invoice</td><td>QR code</td><td>Hi, I have a question about my recent bill.</td></tr>
+<tr><td>Product box or packing slip</td><td>QR code</td><td>Hi, I need help with a product I bought.</td></tr>
+<tr><td>Shop shutter or door</td><td>QR code</td><td>Hi, I came when you were closed. When do you open?</td></tr>
+<tr><td>Email signature</td><td>Link</td><td>Hi, I am writing about your email.</td></tr>
+</tbody>
+</table>
+<p>Because each place has its own first message, you can see where a chat came from just by reading it. That is the simplest tracking there is, and it needs no extra tool.</p>
+
+<h2 id="card-text">What should I print next to the QR code?</h2>
+<p><strong>Tell people what they get when they scan, in one line.</strong> A code on its own gives nobody a reason to take out their phone. Some lines you can copy:</p>
+<ul>
+  <li><strong>Clinic:</strong> "Scan to book your next visit on WhatsApp."</li>
+  <li><strong>Salon:</strong> "Scan to get our price list on WhatsApp."</li>
+  <li><strong>Restaurant:</strong> "Scan to order for pickup."</li>
+  <li><strong>Shop:</strong> "Did not find your size? Scan and ask us."</li>
+  <li><strong>Online store:</strong> "Need help with your order? Scan to chat."</li>
+</ul>
+<p>Under the code, print the phone number in normal digits as well. Some customers will prefer to save the number or type it in, and it helps if the code gets scratched. Add your reply hours too, so that a customer who scans at 11 pm knows when to expect a person.</p>
+
+<h2 id="after-the-scan">What should happen after a customer taps or scans?</h2>
+<p><strong>They should get an instant greeting, then a useful reply from a person.</strong> The link only starts the chat. What you do next decides whether it becomes a booking.</p>
+<ol>
+  <li><strong>Instant:</strong> the greeting message says who you are and asks one easy question, such as "Which service would you like to know about?"</li>
+  <li><strong>As soon as you can:</strong> a real person answers the actual question and offers one next step: a time, a photo or a price.</li>
+  <li><strong>Label the chat:</strong> new enquiry, waiting for reply, booked. Otherwise open chats disappear under new ones.</li>
+  <li><strong>Follow up politely</strong> if they go quiet, and stop if they say no.</li>
+</ol>
+<p>If many chats arrive outside working hours, an assistant that answers common questions can help. Our guide to a <a href="/blog/whatsapp-ai-chatbot-for-business">WhatsApp AI chatbot for business</a> explains when it is worth it, and our <a href="/services/ai-automation">WhatsApp and AI automation service</a> sets it up.</p>
 
 <h2 id="business-app">Should I use WhatsApp Business or personal WhatsApp?</h2>
 <p><strong>Use the WhatsApp Business app.</strong> The link works with any WhatsApp account, but the Business app adds a business profile, greeting and away messages and quick replies. WhatsApp explains it in <a href="https://faq.whatsapp.com/641572844337957" target="_blank" rel="noopener">About WhatsApp Business</a>, and you can <a href="https://faq.whatsapp.com/3059780464322392" target="_blank" rel="noopener">move your WhatsApp Messenger account</a> to it. The same number cannot be on both apps at once, so a separate business number keeps family chats away from customer chats.</p>
 <p>Then set the messages that reply when you cannot: <a href="https://faq.whatsapp.com/501866148528310" target="_blank" rel="noopener">greeting messages</a> welcome a new chat, and <a href="https://faq.whatsapp.com/2565868990219715" target="_blank" rel="noopener">away messages</a> say when you will be back. A customer who scans your QR at night should still hear from you.</p>
+
+<h2 id="several-people">What if more than one person answers the chats?</h2>
+<p><strong>Keep one public number and agree who replies when.</strong> WhatsApp Business lets you link more devices to the same account, so a colleague at reception can answer on a computer. Decide who covers which hours, label a chat as soon as someone takes it, and sign messages with a first name so the customer knows who they are talking to.</p>
 
 <h2 id="rules">What rules should I follow on WhatsApp?</h2>
 <p><strong>Let people start the chat, never message strangers in bulk, and stop when asked.</strong> The <a href="https://business.whatsapp.com/policy" target="_blank" rel="noopener">WhatsApp Business Messaging Policy</a> says you may contact people who gave you their number and agreed to hear from you, and that messaging many people without permission can lead to your access being limited or removed. A link or QR code is the safe way to grow WhatsApp chats because the customer chooses to tap or scan.</p>
@@ -63,3 +124,15 @@
   <li>You scanned the printed QR with two phones.</li>
 </ol>
 <p>Want a WhatsApp assistant that replies, follows up and books calls for you? See how we help <a href="/industries/local-business">local businesses and clinics</a>, or <a href="https://cal.com/veloxisglobal/free-marketing-audit-call" target="_blank" rel="noopener">book a free call</a>.</p>
+
+<h2 id="sources">Sources</h2>
+<p><em>Menus and policies change, so check the linked pages before you act on them.</em></p>
+<ul>
+  <li><a href="https://faq.whatsapp.com/general/chats/how-to-use-click-to-chat/" target="_blank" rel="noopener">WhatsApp Help Center: How to use click to chat</a></li>
+  <li><a href="https://faq.whatsapp.com/641572844337957" target="_blank" rel="noopener">WhatsApp Help Center: About WhatsApp Business</a></li>
+  <li><a href="https://faq.whatsapp.com/3059780464322392" target="_blank" rel="noopener">WhatsApp Help Center: Move your account to WhatsApp Business</a></li>
+  <li><a href="https://faq.whatsapp.com/501866148528310" target="_blank" rel="noopener">WhatsApp Help Center: Greeting messages</a></li>
+  <li><a href="https://faq.whatsapp.com/2565868990219715" target="_blank" rel="noopener">WhatsApp Help Center: Away messages</a></li>
+  <li><a href="https://business.whatsapp.com/policy" target="_blank" rel="noopener">WhatsApp Business Messaging Policy</a></li>
+  <li><a href="https://www.meta.com/brand/resources/whatsapp/whatsapp-brand/" target="_blank" rel="noopener">Meta: WhatsApp brand guidelines</a></li>
+</ul>

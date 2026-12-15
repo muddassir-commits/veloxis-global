@@ -7,7 +7,7 @@
   "industry": "ecommerce",
   "service": "paid-ads",
   "image": "/images/people/blog/google-merchant-center-suspension-fix-cover.jpg",
-  "imageAlt": "Illustration of a laptop showing a shopping cart icon, with a globe and a router linked by blue cables in the background",
+  "imageAlt": "A small black combination padlock standing on a laptop keyboard",
   "inlineImages": [
     {
       "src": "/images/people/blog/google-merchant-center-suspension-fix-1.jpg",
@@ -22,9 +22,18 @@
     }
   ],
   "about": [
-    { "name": "Google Merchant Center", "sameAs": "https://en.wikipedia.org/wiki/Google_Merchant_Center" },
-    { "name": "Google Shopping", "sameAs": "https://en.wikipedia.org/wiki/Google_Shopping" },
-    { "name": "E-commerce", "sameAs": "https://en.wikipedia.org/wiki/E-commerce" }
+    {
+      "name": "Google Merchant Center",
+      "sameAs": "https://en.wikipedia.org/wiki/Google_Merchant_Center"
+    },
+    {
+      "name": "Google Shopping",
+      "sameAs": "https://en.wikipedia.org/wiki/Google_Shopping"
+    },
+    {
+      "name": "E-commerce",
+      "sameAs": "https://en.wikipedia.org/wiki/E-commerce"
+    }
   ],
   "faqs": [
     {
