@@ -8,10 +8,32 @@
   "industry": "local-business",
   "image": "/images/people/blog/lead-generation-plan-small-business-cover.jpg",
   "imageAlt": "Three people around a wooden table with notebooks, a laptop and cold drinks, planning together",
+  "inlineImages": [
+    {
+      "src": "/images/people/blog/lead-generation-plan-small-business-1.jpg",
+      "alt": "A man in glasses drawing a step-by-step message plan on a whiteboard",
+      "beforeHeading": "30-day-template",
+      "caption": "Write the plan where everyone who replies to customers can see it."
+    },
+    {
+      "src": "/images/people/blog/lead-generation-plan-small-business-2.jpg",
+      "alt": "A blue and white open sign hanging in a shop window",
+      "beforeHeading": "channel-order"
+    }
+  ],
   "about": [
-    { "name": "Lead generation", "sameAs": "https://en.wikipedia.org/wiki/Lead_generation" },
-    { "name": "Google Business Profile", "sameAs": "https://en.wikipedia.org/wiki/Google_Business_Profile" },
-    { "name": "WhatsApp", "sameAs": "https://en.wikipedia.org/wiki/WhatsApp" }
+    {
+      "name": "Lead generation",
+      "sameAs": "https://en.wikipedia.org/wiki/Lead_generation"
+    },
+    {
+      "name": "Google Business Profile",
+      "sameAs": "https://en.wikipedia.org/wiki/Google_Business_Profile"
+    },
+    {
+      "name": "WhatsApp",
+      "sameAs": "https://en.wikipedia.org/wiki/WhatsApp"
+    }
   ],
   "faqs": [
     {

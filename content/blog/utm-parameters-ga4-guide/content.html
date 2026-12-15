@@ -76,6 +76,57 @@
 <p><strong>No. Never put UTM parameters on links between your own pages.</strong> A click on an internal UTM link starts a fresh visit tagged with your campaign, which hides the real source such as Google or Instagram. Your best channels then look weaker and your own banner looks like a source of customers.</p>
 <p>To find out which banner or button gets clicked, track it as a GA4 event with Google Tag Manager instead. A free check of how your site captures enquiries is the <a href="/tools/lead-leak-checker">Lead Leak Checker</a>.</p>
 
+<h2 id="naming-sheet">What does a simple UTM naming sheet look like?</h2>
+<p><strong>It is one shared sheet with a fixed list of sources and mediums, a pattern for campaign names, and a row for every link you publish.</strong> Most messy reports come from three people naming the same thing three ways, and a sheet fixes that better than any setting in GA4.</p>
+<p>A campaign name pattern that stays readable is <code>offer-place-monthyear</code>, for example <code>free-trial-noida-jan27</code>. Keep the order the same every time so that names sort together. Here is a sheet you can copy, with example rows we wrote for a gym:</p>
+<table>
+<thead><tr><th>Date</th><th>Where it was used</th><th>Source</th><th>Medium</th><th>Campaign</th><th>Content</th></tr></thead>
+<tbody>
+<tr><td>5 Jan</td><td>Instagram bio</td><td>instagram</td><td>social</td><td>free-trial-noida-jan27</td><td>bio-link</td></tr>
+<tr><td>5 Jan</td><td>Instagram story</td><td>instagram</td><td>social</td><td>free-trial-noida-jan27</td><td>story-1</td></tr>
+<tr><td>6 Jan</td><td>WhatsApp broadcast to members</td><td>whatsapp</td><td>social</td><td>refer-a-friend-jan27</td><td>broadcast-1</td></tr>
+<tr><td>8 Jan</td><td>Monthly email</td><td>newsletter</td><td>email</td><td>free-trial-noida-jan27</td><td>top-button</td></tr>
+<tr><td>10 Jan</td><td>Meta ad, video version</td><td>facebook</td><td>paid_social</td><td>free-trial-noida-jan27</td><td>video-1</td></tr>
+</tbody>
+</table>
+<p>Four rules keep the sheet useful:</p>
+<ol>
+<li>Copy the source and medium from the fixed list. Nobody types a new one without adding it to the list first.</li>
+<li>Use the same campaign name on every channel that promotes the same offer, so you can compare channels for that offer.</li>
+<li>Use <code>utm_content</code> for the thing that differs: the story, the button or the ad version.</li>
+<li>Add the row before you publish the link, not after.</li>
+</ol>
+
+<h2 id="read-the-report">Where do I read UTM results in GA4, and what do I do with them?</h2>
+<p><strong>Open Reports, then Acquisition, then Traffic acquisition, and change the first column to Session source / medium or Session campaign.</strong> The same table then shows sessions, engagement and key events for each of your links. If your enquiry form or WhatsApp button is marked as a key event, you can see which link brought enquiries and not only visits.</p>
+<p>Use the report to answer one question at a time:</p>
+<table>
+<thead><tr><th>Your question</th><th>Column to choose</th><th>What to do next</th></tr></thead>
+<tbody>
+<tr><td>Which channel brings enquiries?</td><td>Session default channel group</td><td>Give more time to the channel with more key events, not the one with more visits</td></tr>
+<tr><td>Which platform inside a channel?</td><td>Session source / medium</td><td>Stop posting links where nobody clicks or enquires</td></tr>
+<tr><td>Which offer worked?</td><td>Session campaign</td><td>Repeat the offer, and retire the one with visits but no enquiries</td></tr>
+<tr><td>Which story, button or ad version?</td><td>Session manual ad content</td><td>Use the winning version in the next campaign</td></tr>
+</tbody>
+</table>
+<p>Be careful with small numbers. A link with a handful of visits cannot tell you much, so wait until each link has had a fair chance before you decide. Also remember that GA4 counts website visits only. A customer who sees your Instagram post and walks into your shop will never appear in this report, so keep asking new customers how they found you.</p>
+<p>If visits arrive but no key events do, the problem is usually the page or the tracking, not the link. Our guides to <a href="/blog/google-ads-conversion-tracking-shopify">conversion tracking on Shopify</a> and <a href="/blog/server-side-tracking-google-tag-manager">server-side tracking with Google Tag Manager</a> cover the tracking side, and <a href="/services/high-converting-landing-pages">landing pages built for enquiries</a> covers the page side.</p>
+
+<h2 id="fix-common-problems">Why are my UTM links not showing in GA4?</h2>
+<p><strong>The usual causes are a redirect that drops the tail, a typing mistake, or looking at the report too early.</strong> Work down this list in order:</p>
+<table>
+<thead><tr><th>What you see</th><th>Likely cause</th><th>Fix</th></tr></thead>
+<tbody>
+<tr><td>No visit in Realtime at all</td><td>The GA4 tag is missing on that page, or your browser blocks it</td><td>Open the page in another browser and check the tag with Google Tag Assistant</td></tr>
+<tr><td>The visit shows, but as direct</td><td>A redirect or link shortener removed the tail</td><td>Click the final link and look at the address bar. If the tail is gone, link to the final page address</td></tr>
+<tr><td>Source shows, campaign is (not set)</td><td>utm_campaign is missing or misspelled</td><td>Rebuild the link and check each parameter name</td></tr>
+<tr><td>One campaign appears in several rows</td><td>Capitals, spaces or two spellings</td><td>Use the naming sheet. Old rows stay as they are</td></tr>
+<tr><td>The link lands in Unassigned</td><td>The medium matches none of GA4's channel rules</td><td>Pick a medium from the table above</td></tr>
+<tr><td>Everything after the # is lost</td><td>The tail was added after a # in the address</td><td>Put the UTM tail before the #</td></tr>
+</tbody>
+</table>
+<p>Redirects are the cause people miss most often. If your site sends <code>yourshop.com</code> to <code>www.yourshop.com</code>, test that the tail survives the jump. If it does not, use the final address in every link.</p>
+
 <h2 id="what-about-personal-data-in-links">What about personal data in links?</h2>
 <p><strong>Keep emails, phone numbers and names out of every UTM value.</strong> Google's guidance on <a href="https://support.google.com/analytics/answer/6366371">avoiding PII in Analytics</a> says both the URL path and the parameters must be free of personally identifiable information. If you want to know which list a click came from, use a neutral label such as <code>spring-list</code>.</p>
 
@@ -91,7 +142,7 @@
 
 <h2 id="build-your-links-in-minutes">How can I build clean links in a few minutes?</h2>
 <p><strong>Use the free <a href="/tools/utm-builder">UTM Builder</a>.</strong> Give your website and it reads your business type and city to suggest campaign names, then you pick where the link will be used and it fills the source and medium. It warns about capital letters, spaces, a missing medium, mixed source names, links on your own site and personal data, shows the GA4 channel the link should land in, builds many links at once from a CSV, and keeps a saved list in your own browser. For each warning it gives click-by-click steps and an AI prompt filled with your link and business.</p>
-<p>Tracking is only half the story: the enquiry still has to be answered fast. If you want a second pair of eyes on your ads and tracking, ask for a <a href="/free-audit">free audit</a> and we will go through it with you.</p>
+<p>Tracking is only half the story: the enquiry still has to be answered fast. If you want a second pair of eyes on your ads and tracking, see how our <a href="/services/paid-ads">Meta and Google ads service</a> works for <a href="/industries">the industries we serve</a>, or ask for a <a href="/free-audit">free audit</a> and we will go through it with you.</p>
 
 <h2 id="sources">Sources</h2>
 <ul>
