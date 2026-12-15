@@ -5,6 +5,10 @@ const nextConfig = {
   poweredByHeader: false,
 
   images: {
+    // Vercel Hobby image-optimization quota ran out (15 Dec 2026: /_next/image
+    // returned HTTP 402, images showed as empty boxes). Serve files from /public
+    // as they are; they are already sized for the web.
+    unoptimized: true,
     formats: ['image/avif', 'image/webp'],
     deviceSizes: [640, 750, 828, 1080, 1200, 1920],
     // Next 16 only serves listed qualities; the site uses 75 (default), 80 and 85.
