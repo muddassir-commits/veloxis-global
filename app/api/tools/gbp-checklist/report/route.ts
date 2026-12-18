@@ -100,7 +100,7 @@ export async function POST(request: Request) {
         <p>The PDF has every answer, the NAP check, and for each item to fix: why it matters with Google’s own help page, click-by-click steps and a ready AI prompt.</p>
         <p>Free tools that help: <a href="https://www.veloxisglobal.com/tools/google-review-link">Google Review Link and QR</a> · <a href="https://www.veloxisglobal.com/tools/review-reply-writer">Review Reply Writer</a></p>
         <p>Want this done for you every month? Book a free marketing audit call: <a href="https://cal.com/veloxisglobal/free-marketing-audit-call">cal.com/veloxisglobal/free-marketing-audit-call</a>, ask for a <a href="https://www.veloxisglobal.com/free-audit">free audit</a>, or reply to this email.</p>
-        <p>The Veloxis Global team<br/>WhatsApp +91 91940 20727 (messages only) · info@veloxisglobal.com</p>`,
+        <p>The Veloxis Global team<br/>WhatsApp: +91 91940 20727 · AI assistant &amp; bookings: +91 81155 12895 · info@veloxisglobal.com</p>`,
       attachments: [{ filename: `google-business-profile-score-${slug || 'report'}.pdf`, content: pdf, contentType: 'application/pdf' }],
     }),
     insertRow('tool_reports', {

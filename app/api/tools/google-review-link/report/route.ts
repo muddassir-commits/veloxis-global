@@ -120,7 +120,7 @@ export async function POST(request: Request) {
         <p>Source: <a href="${OFFICIAL.policy}">Google Maps fake engagement policy</a> · <a href="${OFFICIAL.getReviews}">Create a Google link or QR code to request reviews</a></p>
         ${fixHtml}
         <p style="margin-top:24px">Want this done for you every month? Book a free call with our team: <a href="https://cal.com/veloxisglobal/free-marketing-audit-call">cal.com/veloxisglobal/free-marketing-audit-call</a>, or reply to this email.</p>
-        <p>The Veloxis Global team<br/>WhatsApp +91 91940 20727 (messages only) · info@veloxisglobal.com</p>`,
+        <p>The Veloxis Global team<br/>WhatsApp: +91 91940 20727 · AI assistant &amp; bookings: +91 81155 12895 · info@veloxisglobal.com</p>`,
       attachments: [
         { filename: `google-review-qr-${slug}.png`, content: png, contentType: 'image/png' },
         { filename: `google-review-qr-${slug}.svg`, content: Buffer.from(svg, 'utf8'), contentType: 'image/svg+xml' },

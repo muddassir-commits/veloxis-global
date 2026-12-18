@@ -105,7 +105,7 @@ export async function POST(request: Request) {
         ${problems.length ? `<ul>${problems.map((p) => `<li>${escapeHtml(PROBLEM_LABELS[p.id])}: ${p.count}</li>`).join('')}</ul>` : '<p>No problems found.</p>'}
         ${fixHtml}
         <p style="margin-top:24px">Want our team to look at your forms and ads with you? Book a free audit call: <a href="https://cal.com/veloxisglobal/free-marketing-audit-call">cal.com/veloxisglobal/free-marketing-audit-call</a>, or reply to this email.</p>
-        <p>The Veloxis Global team<br/>WhatsApp +91 91940 20727 (messages only) · info@veloxisglobal.com</p>`,
+        <p>The Veloxis Global team<br/>WhatsApp: +91 91940 20727 · AI assistant &amp; bookings: +91 81155 12895 · info@veloxisglobal.com</p>`,
     }),
     insertRow('tool_reports', {
       tool: TOOL_SLUG,

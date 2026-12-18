@@ -91,7 +91,7 @@ export async function POST(request: Request) {
         <p>Before you contact anyone: the data comes from OpenStreetMap, which volunteers keep up to date, so confirm each business on Google Maps first. Keep messages personal and one-to-one, give an easy way to say no, and use WhatsApp only with people who have replied or agreed to it.</p>
         <p>The Outreach Kit on the tool page has the research steps, first messages and a call script as ready AI prompts.</p>
         <p>Want our team to help you turn this list into customers, or to bring leads to your own business? Ask for a free audit: <a href="https://www.veloxisglobal.com/free-audit">veloxisglobal.com/free-audit</a> or reply to this email.</p>
-        <p>The Veloxis Global team<br/>WhatsApp +91 91940 20727 (messages only) · info@veloxisglobal.com</p>
+        <p>The Veloxis Global team<br/>WhatsApp: +91 91940 20727 · AI assistant &amp; bookings: +91 81155 12895 · info@veloxisglobal.com</p>
         <p style="color:#64748b;font-size:12px">${escapeHtml(ATTRIBUTION)}</p>`,
       attachments: [{ filename: `lead-list-${slug || 'search'}.csv`, content: csv, contentType: 'text/csv; charset=utf-8' }],
     }),

@@ -140,7 +140,7 @@ export async function buildGbpScorePdf(r: GbpResult, p: GbpProfile, fixes: FixIt
   w.text('Want this done for you every month?', { size: 13, font: w.bold, gap: 2 });
   w.text('Book a free marketing audit call: https://cal.com/veloxisglobal/free-marketing-audit-call', { color: BLUE, gap: 1 });
   w.text('Or ask for a free audit: https://www.veloxisglobal.com/free-audit', { color: BLUE, gap: 2 });
-  w.text('Veloxis Global | WhatsApp +91 91940 20727 (messages only) | info@veloxisglobal.com | https://www.veloxisglobal.com', { size: 8.5, color: GREY });
+  w.text('Veloxis Global | WhatsApp: +91 91940 20727 | AI assistant & bookings: +91 81155 12895 | info@veloxisglobal.com | www.veloxisglobal.com', { size: 8.5, color: GREY });
   w.text('This report is based on your own answers and on public pages of your website. It does not read your Google profile. Google menus change: if a step looks different, follow the Google help page linked above.', { size: 8, color: GREY });
 
   return doc.save();

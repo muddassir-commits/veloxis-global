@@ -80,6 +80,8 @@ const nextConfig = {
     const map = {
       // Pricing is no longer published; the free audit page replaces it
       '/pricing': '/free-audit',
+      // Case study removed 18 Dec 2026 (campaign stopped, no result to show)
+      '/case-studies/google-ads-launch-new-wellness-centre': '/case-studies',
       // Industries (8 Nov 2026): /industries is a hub for three niches; old niche URLs go to the closest one
       '/industries/saas': '/industries',
       '/industries/healthcare': '/industries/local-business',
