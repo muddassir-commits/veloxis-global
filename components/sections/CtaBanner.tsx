@@ -16,9 +16,11 @@ export interface CtaBannerProps {
   showAuditLink?: boolean;
   /** Blog post title, so the WhatsApp message can name the topic if the post has no message of its own yet. */
   whatsappTitle?: string;
+  /** Show both WhatsApp lines under the buttons (owner, 18 Dec 2026: used on case-study pages) */
+  showContactLines?: boolean;
 }
 
-export const CtaBanner: React.FC<CtaBannerProps> = ({ title, description, showAuditLink = true, whatsappTitle }) => {
+export const CtaBanner: React.FC<CtaBannerProps> = ({ title, description, showAuditLink = true, whatsappTitle, showContactLines = false }) => {
   const displayTitle = title || 'Get a free marketing audit';
   const displayDescription =
     description ||
@@ -72,6 +74,14 @@ export const CtaBanner: React.FC<CtaBannerProps> = ({ title, description, showAu
               See what the free audit covers
               <span className="transition-transform group-hover:translate-x-1" aria-hidden="true">→</span>
             </Link>
+          )}
+
+          {showContactLines && (
+            <p className="mt-6 text-sm text-white/90 leading-relaxed">
+              <span className="block sm:inline">WhatsApp: <a href="https://wa.me/919194020727" className="font-semibold underline-offset-4 hover:underline">+91 91940 20727</a></span>
+              <span className="hidden sm:inline" aria-hidden="true"> · </span>
+              <span className="block sm:inline">AI assistant &amp; bookings: <a href="https://wa.me/918115512895" className="font-semibold underline-offset-4 hover:underline">+91 81155 12895</a></span>
+            </p>
           )}
 
           <div className="flex flex-wrap justify-center items-center gap-6 mt-10 text-xs font-bold uppercase tracking-wider text-white">

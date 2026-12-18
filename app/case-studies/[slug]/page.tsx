@@ -216,7 +216,8 @@ export default async function CaseStudyPage({ params }: PageProps) {
 
       <CtaBanner
         title="Get a free audit of your own account"
-        description="We’ll check your ads, website and follow-up the way we did here, and send you a short list of what to fix first."
+        description="We’ll check your ads, website and follow-up the way we did here, and send you a short list of what to fix first. Reply “yes” on WhatsApp and we’ll send more details."
+        showContactLines
       />
     </>
   );

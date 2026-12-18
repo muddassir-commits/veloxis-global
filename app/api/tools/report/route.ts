@@ -80,7 +80,7 @@ export async function POST(request: Request) {
         ${problems.length ? `<p>Problems found:</p><ul>${problems.map((c) => `<li>${escapeHtml(c.label)} (${c.status === 'fail' ? 'Fail' : 'Warning'})</li>`).join('')}</ul>` : '<p>No problems found. Nice work.</p>'}
         <p>The PDF has click-by-click steps and a ready AI prompt for each problem.</p>
         <p>Want our team to fix this for you? Ask for a free audit: <a href="https://www.veloxisglobal.com/free-audit">veloxisglobal.com/free-audit</a> or reply to this email.</p>
-        <p>The Veloxis Global team<br/>WhatsApp +91 91940 20727 (messages only) · info@veloxisglobal.com</p>`,
+        <p>The Veloxis Global team<br/>WhatsApp: +91 91940 20727 · AI assistant &amp; bookings: +91 81155 12895 · info@veloxisglobal.com</p>`,
       attachments: [{ filename: `lead-leak-report-${result.host}.pdf`, content: pdf, contentType: 'application/pdf' }],
     }),
     insertRow('tool_reports', {

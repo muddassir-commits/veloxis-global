@@ -120,7 +120,8 @@ export default function CaseStudiesPage() {
 
       <CtaBanner
         title="Want us to look inside your account?"
-        description="Start with a free audit. We’ll check your ads, website and follow-up the same way we did in these case studies, and tell you what we would fix first."
+        description="Start with a free audit. We’ll check your ads, website and follow-up the same way we did in these case studies, and tell you what we would fix first. Reply “yes” on WhatsApp and we’ll send more details."
+        showContactLines
       />
     </>
   );

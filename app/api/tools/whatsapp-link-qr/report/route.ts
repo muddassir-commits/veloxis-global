@@ -122,7 +122,7 @@ export async function POST(request: Request) {
         <p>Source: <a href="${OFFICIAL.clickToChat}">How to use click to chat</a> · <a href="${OFFICIAL.policy}">WhatsApp Business Messaging Policy</a></p>
         ${fixHtml}
         <p style="margin-top:24px">Want a WhatsApp assistant that replies, follows up and books calls for you? Book a free call with our team: <a href="https://cal.com/veloxisglobal/free-marketing-audit-call">cal.com/veloxisglobal/free-marketing-audit-call</a>, or reply to this email.</p>
-        <p>The Veloxis Global team<br/>WhatsApp +91 91940 20727 (messages only) · info@veloxisglobal.com</p>`,
+        <p>The Veloxis Global team<br/>WhatsApp: +91 91940 20727 · AI assistant &amp; bookings: +91 81155 12895 · info@veloxisglobal.com</p>`,
       attachments: [
         { filename: `whatsapp-qr-${slug}.png`, content: png, contentType: 'image/png' },
         { filename: `whatsapp-qr-${slug}.svg`, content: Buffer.from(svg, 'utf8'), contentType: 'image/svg+xml' },

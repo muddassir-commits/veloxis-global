@@ -86,7 +86,7 @@ export async function POST(request: Request) {
         <p>Your channels, in order:</p><ol>${result.channels.map((c) => `<li>${escapeHtml(c.title)}${c.paid ? ` (${escapeHtml(c.budget ?? '')})` : ' (free)'}</li>`).join('')}</ol>
         <p>The PDF has the 30-day week-by-week plan, ad copy drafts, click-by-click setup steps with official sources, and a ready AI prompt for every channel. The budget split is a starting suggestion, not a benchmark: after 2-3 weeks, move money to what brings genuine leads.</p>
         <p>Want our team to set it up with you? Book a free marketing audit call: <a href="https://cal.com/veloxisglobal/free-marketing-audit-call">cal.com/veloxisglobal/free-marketing-audit-call</a>, ask for a <a href="https://www.veloxisglobal.com/free-audit">free audit</a>, or reply to this email.</p>
-        <p>The Veloxis Global team<br/>WhatsApp +91 91940 20727 (messages only) · info@veloxisglobal.com</p>`,
+        <p>The Veloxis Global team<br/>WhatsApp: +91 91940 20727 · AI assistant &amp; bookings: +91 81155 12895 · info@veloxisglobal.com</p>`,
       attachments: [{ filename: `lead-generation-plan-${slug || 'plan'}.pdf`, content: pdf, contentType: 'application/pdf' }],
     }),
     insertRow('tool_reports', {

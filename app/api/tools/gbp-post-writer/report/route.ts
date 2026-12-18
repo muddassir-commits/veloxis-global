@@ -127,7 +127,7 @@ export async function POST(request: Request) {
         ${postHtml}
         ${fixes.length ? `<h2 style="margin-top:32px">Fix Kit</h2>${fixHtml}` : ''}
         <p style="margin-top:24px">Want us to post for you every week? Book a free call with our team: <a href="https://cal.com/veloxisglobal/free-marketing-audit-call">cal.com/veloxisglobal/free-marketing-audit-call</a>, or reply to this email.</p>
-        <p>The Veloxis Global team<br/>WhatsApp +91 91940 20727 (messages only) · info@veloxisglobal.com</p>`,
+        <p>The Veloxis Global team<br/>WhatsApp: +91 91940 20727 · AI assistant &amp; bookings: +91 81155 12895 · info@veloxisglobal.com</p>`,
     }),
     insertRow('tool_reports', {
       tool: TOOL_SLUG,
