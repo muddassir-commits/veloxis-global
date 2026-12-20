@@ -5,6 +5,7 @@ import { withinDailyLimit } from '../../../lib/rateLimit';
 import { sendEmail } from '../../../lib/mail';
 import { spamReason } from '../../../lib/spamGuard';
 import { metaFieldsSchema, sameSiteUrl, sendCapiEvent } from '../../../lib/metaCapi';
+import { hqLeadsEnabled, pageInfo, sendLeadToHq } from '../../../lib/hq';
 
 const contactSchema = z.object({
   name: z.string().min(2),
@@ -74,6 +75,18 @@ export async function POST(request: Request) {
       // No personal data in logs: the visitor is told to use WhatsApp instead.
       console.error('Contact lead could not be stored or emailed (service:', formData.service, ')');
       return NextResponse.json({ success: false, error: 'Could not submit right now. Please try WhatsApp.' }, { status: 502 });
+    }
+
+    // Copy to the company CRM (HQ). Runs after the response, so the visitor never waits for it.
+    if (hqLeadsEnabled()) {
+      after(() =>
+        sendLeadToHq({
+          full_name: formData.name,
+          phone: `+91${formData.phone}`,
+          message: [`Service: ${formData.service}`, formData.message].filter(Boolean).join('\n'),
+          ...pageInfo(request),
+        }),
+      );
     }
 
     // Meta Conversions API: server copy of the browser's Lead (same event_id, so Meta counts it once).
