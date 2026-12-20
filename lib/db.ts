@@ -2,6 +2,9 @@
 // The tables are insert-only for the publishable key (see RLS policies in Supabase),
 // so this key can add leads but never read them back.
 
+import { after } from 'next/server';
+import { hqLeadsEnabled, sendLeadToHq } from './hq';
+
 type InsertResult = { ok: true } | { ok: false; duplicate: boolean; error: string };
 
 export async function insertRow(table: string, row: Record<string, unknown>): Promise<InsertResult> {
@@ -27,7 +30,10 @@ export async function insertRow(table: string, row: Record<string, unknown>): Pr
       cache: 'no-store',
     });
 
-    if (res.ok) return { ok: true };
+    if (res.ok) {
+      if (table === 'tool_reports') copyToolLeadToHq(row);
+      return { ok: true };
+    }
 
     const body = await res.json().catch(() => ({}));
     const duplicate = body?.code === '23505';
@@ -37,6 +43,30 @@ export async function insertRow(table: string, row: Record<string, unknown>): Pr
     console.error(`Supabase insert into "${table}" threw:`, error);
     return { ok: false, duplicate: false, error: error?.message || 'Network error' };
   }
+}
+
+/** Free-tool report requests are leads too: copy them to HQ after the response, so the visitor never waits. */
+function copyToolLeadToHq(row: Record<string, unknown>) {
+  if (!hqLeadsEnabled()) return;
+  const text = (key: string) => (typeof row[key] === 'string' && row[key] ? (row[key] as string) : null);
+  const phone = text('phone');
+  const details = [
+    `Free tool report: ${text('tool') ?? 'unknown'}`,
+    typeof row.score === 'number' ? `Score: ${row.score}/100` : null,
+    text('url') && `Website: ${text('url')}`,
+    text('business_type') && `Business: ${text('business_type')}`,
+    text('city') && `City: ${text('city')}`,
+    text('summary'),
+  ];
+  after(() =>
+    sendLeadToHq({
+      full_name: text('name') ?? 'Website visitor',
+      email: text('email'),
+      phone: phone && `+91${phone}`,
+      message: details.filter(Boolean).join('\n').slice(0, 1900),
+      page: `/tools/${text('tool') ?? ''}`,
+    }).then(() => undefined),
+  );
 }
 
 export function escapeHtml(value: string): string {
