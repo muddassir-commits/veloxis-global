@@ -26,7 +26,7 @@ page. Then `docs/SEO.md` (keyword map and SEO rules) and `docs/BLOG.md` (post fo
 - Never name the founder or any person; no founder photo, Person schema or portfolio link. Author = "the
   Veloxis Global team".
 - No prices, no street address, no working hours, no self-rated review schema.
-- NAP: Veloxis Global · +91 91940 20727 (WhatsApp messages only, no calls) · info@veloxisglobal.com ·
+- NAP: Veloxis Global · +91 91940 20727 (WhatsApp messages only, no calls) · hello@veloxisglobal.com ·
   https://www.veloxisglobal.com. Never +91 88876 20727.
 - Header (owner, 2 Dec 2026; Free Tools added 9 Dec 2026): Offer, Results, Blog, About, Free Tools, Book a Call. Services/industry pages stay live, out of the header.
 - Case studies (`data/case-studies.ts`, owner decision 22 Nov 2026): real numbers from real account screens only,

@@ -80,7 +80,7 @@ export default function AgencyPartnerPage() {
           </div>
           <p className="text-sm text-white/70 mt-5">
             Prefer email?{' '}
-            <a className="underline font-bold" href="mailto:info@veloxisglobal.com?subject=Agency%20partnership">info@veloxisglobal.com</a>
+            <a className="underline font-bold" href="mailto:hello@veloxisglobal.com?subject=Agency%20partnership">hello@veloxisglobal.com</a>
           </p>
         </div>
       </section>

@@ -14,7 +14,7 @@ export { CATEGORIES, COUNTRIES };
 export const TOOL_SLUG = 'lead-finder';
 export const TOOL_NAME = 'Lead Finder';
 export const ATTRIBUTION = 'Data © OpenStreetMap contributors, available under the Open Database Licence (ODbL 1.0): https://www.openstreetmap.org/copyright';
-const UA = 'VeloxisGlobal-LeadFinder/1.0 (+https://www.veloxisglobal.com/tools/lead-finder; info@veloxisglobal.com)';
+const UA = 'VeloxisGlobal-LeadFinder/1.0 (+https://www.veloxisglobal.com/tools/lead-finder; hello@veloxisglobal.com)';
 
 const catOf = (v: unknown) => CATEGORIES.find((c) => c.value === v);
 

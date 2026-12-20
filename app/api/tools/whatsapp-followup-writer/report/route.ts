@@ -113,7 +113,7 @@ export async function POST(request: Request) {
   const [mailed, saved] = await Promise.all([
     sendEmail({
       to: d.email,
-      replyTo: 'info@veloxisglobal.com',
+      replyTo: 'hello@veloxisglobal.com',
       subject: `Your WhatsApp follow-up messages${input.businessName ? ` for ${input.businessName}` : ''}`,
       html: `
         <p>Hi ${escapeHtml(firstName)},</p>
@@ -125,7 +125,7 @@ export async function POST(request: Request) {
         <p>Sources: <a href="${OFFICIAL.policy}">WhatsApp Business Messaging Policy</a> · <a href="${OFFICIAL.serviceWindow}">Meta: Service messages</a> · <a href="${OFFICIAL.aboutBusiness}">About WhatsApp Business</a></p>
         ${fixHtml}
         <p style="margin-top:24px">Want a WhatsApp assistant that replies, follows up and books calls for you? Book a free call with our team: <a href="https://cal.com/veloxisglobal/free-marketing-audit-call">cal.com/veloxisglobal/free-marketing-audit-call</a>, or reply to this email.</p>
-        <p>The Veloxis Global team<br/>WhatsApp: +91 91940 20727 · AI assistant &amp; bookings: +91 81155 12895 · info@veloxisglobal.com</p>`,
+        <p>The Veloxis Global team<br/>WhatsApp: +91 91940 20727 · AI assistant &amp; bookings: +91 81155 12895 · hello@veloxisglobal.com</p>`,
       attachments: [{ filename: `whatsapp-followups-${slug}.txt`, content: Buffer.from(allAsText(msgs, qrs), 'utf8'), contentType: 'text/plain; charset=utf-8' }],
     }),
     insertRow('tool_reports', {
@@ -143,7 +143,7 @@ export async function POST(request: Request) {
 
   after(() =>
     sendEmail({
-      to: process.env.NOTIFICATION_EMAIL || process.env.SMTP_USER || 'info@veloxisglobal.com',
+      to: process.env.NOTIFICATION_EMAIL || process.env.SMTP_USER || 'hello@veloxisglobal.com',
       subject: `New tool lead: ${d.name} (WhatsApp Follow-up Writer${input.businessName ? `: ${input.businessName}` : ''})`,
       html: `<h2>New ${TOOL_NAME} report request</h2>
         <p><strong>Name:</strong> ${escapeHtml(d.name)}<br/><strong>Email:</strong> ${escapeHtml(d.email)}<br/><strong>Phone:</strong> ${escapeHtml(d.phone || 'not given')}<br/><strong>Website:</strong> ${escapeHtml(website || 'not given')}</p>

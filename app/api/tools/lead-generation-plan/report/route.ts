@@ -77,7 +77,7 @@ export async function POST(request: Request) {
   const [mailed, saved] = await Promise.all([
     sendEmail({
       to: d.email,
-      replyTo: 'info@veloxisglobal.com',
+      replyTo: 'hello@veloxisglobal.com',
       subject: `Your 30-day lead generation plan for ${p.name}`,
       html: `
         <p>Hi ${escapeHtml(firstName)},</p>
@@ -86,7 +86,7 @@ export async function POST(request: Request) {
         <p>Your channels, in order:</p><ol>${result.channels.map((c) => `<li>${escapeHtml(c.title)}${c.paid ? ` (${escapeHtml(c.budget ?? '')})` : ' (free)'}</li>`).join('')}</ol>
         <p>The PDF has the 30-day week-by-week plan, ad copy drafts, click-by-click setup steps with official sources, and a ready AI prompt for every channel. The budget split is a starting suggestion, not a benchmark: after 2-3 weeks, move money to what brings genuine leads.</p>
         <p>Want our team to set it up with you? Book a free marketing audit call: <a href="https://cal.com/veloxisglobal/free-marketing-audit-call">cal.com/veloxisglobal/free-marketing-audit-call</a>, ask for a <a href="https://www.veloxisglobal.com/free-audit">free audit</a>, or reply to this email.</p>
-        <p>The Veloxis Global team<br/>WhatsApp: +91 91940 20727 · AI assistant &amp; bookings: +91 81155 12895 · info@veloxisglobal.com</p>`,
+        <p>The Veloxis Global team<br/>WhatsApp: +91 91940 20727 · AI assistant &amp; bookings: +91 81155 12895 · hello@veloxisglobal.com</p>`,
       attachments: [{ filename: `lead-generation-plan-${slug || 'plan'}.pdf`, content: pdf, contentType: 'application/pdf' }],
     }),
     insertRow('tool_reports', {
@@ -104,7 +104,7 @@ export async function POST(request: Request) {
 
   after(() =>
     sendEmail({
-      to: process.env.NOTIFICATION_EMAIL || process.env.SMTP_USER || 'info@veloxisglobal.com',
+      to: process.env.NOTIFICATION_EMAIL || process.env.SMTP_USER || 'hello@veloxisglobal.com',
       subject: `New tool lead: ${d.name} (Lead Plan: ${p.typeLabel || 'business'}, ${p.city}, ${result.budgetLabel})`,
       html: `<h2>New ${TOOL_NAME} request</h2>
         <p><strong>Name:</strong> ${escapeHtml(d.name)}<br/><strong>Email:</strong> ${escapeHtml(d.email)}<br/><strong>Phone:</strong> ${escapeHtml(d.phone || 'not given')}<br/><strong>Website:</strong> ${escapeHtml(result.url || 'not given')}</p>

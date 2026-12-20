@@ -6,7 +6,7 @@ export const siteData = {
   phone: "+91-91940 20727",
   phoneRaw: "+919194020727",
   whatsapp: "+919194020727",
-  email: "info@veloxisglobal.com",
+  email: "hello@veloxisglobal.com",
   // Shown wherever an address used to appear.
   address: "Based in Noida · Serving India, the UK & the US",
   // City we are based in (no street address: service-area business).

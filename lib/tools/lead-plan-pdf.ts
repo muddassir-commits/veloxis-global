@@ -156,7 +156,7 @@ export async function buildLeadPlanPdf(r: PlanResult): Promise<Uint8Array> {
   w.text('Want our team to set this up with you?', { size: 13, font: w.bold, gap: 2 });
   w.text('Book a free marketing audit call: https://cal.com/veloxisglobal/free-marketing-audit-call', { color: BLUE, gap: 1 });
   w.text('Or ask for a free audit: https://www.veloxisglobal.com/free-audit', { color: BLUE, gap: 2 });
-  w.text('Veloxis Global | WhatsApp: +91 91940 20727 | AI assistant & bookings: +91 81155 12895 | info@veloxisglobal.com | www.veloxisglobal.com', { size: 8.5, color: GREY });
+  w.text('Veloxis Global | WhatsApp: +91 91940 20727 | AI assistant & bookings: +91 81155 12895 | hello@veloxisglobal.com | www.veloxisglobal.com', { size: 8.5, color: GREY });
   w.text('This plan is rule-based and general. It does not predict results. Platform menus change: if a step looks different, follow the official help page linked above.', { size: 8, color: GREY });
 
   return doc.save();
