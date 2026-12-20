@@ -116,7 +116,7 @@ export async function POST(request: Request) {
   const [mailed, saved] = await Promise.all([
     sendEmail({
       to: d.email,
-      replyTo: 'info@veloxisglobal.com',
+      replyTo: 'hello@veloxisglobal.com',
       subject: `Your review replies: ${c.total} review${c.total === 1 ? '' : 's'}, 3 drafts each`,
       html: `
         <p>Hi ${escapeHtml(firstName)},</p>
@@ -125,7 +125,7 @@ export async function POST(request: Request) {
         ${replyHtml}
         ${fixes.length ? `<h2 style="margin-top:32px">Fix Kit</h2>${fixHtml}` : ''}
         <p style="margin-top:24px">Want every review answered for you? Book a free call with our team: <a href="https://cal.com/veloxisglobal/free-marketing-audit-call">cal.com/veloxisglobal/free-marketing-audit-call</a>, or reply to this email.</p>
-        <p>The Veloxis Global team<br/>WhatsApp: +91 91940 20727 · AI assistant &amp; bookings: +91 81155 12895 · info@veloxisglobal.com</p>`,
+        <p>The Veloxis Global team<br/>WhatsApp: +91 91940 20727 · AI assistant &amp; bookings: +91 81155 12895 · hello@veloxisglobal.com</p>`,
     }),
     insertRow('tool_reports', {
       tool: TOOL_SLUG,
@@ -142,7 +142,7 @@ export async function POST(request: Request) {
 
   after(() =>
     sendEmail({
-      to: process.env.NOTIFICATION_EMAIL || process.env.SMTP_USER || 'info@veloxisglobal.com',
+      to: process.env.NOTIFICATION_EMAIL || process.env.SMTP_USER || 'hello@veloxisglobal.com',
       subject: `New tool lead: ${d.name} (Review Reply Writer: ${c.negative}/${c.total} negative)`,
       html: `<h2>New ${TOOL_NAME} request</h2>
         <p><strong>Name:</strong> ${escapeHtml(d.name)}<br/><strong>Email:</strong> ${escapeHtml(d.email)}<br/><strong>Phone:</strong> ${escapeHtml(d.phone || 'not given')}<br/><strong>Website:</strong> ${escapeHtml(website || 'not given')}</p>

@@ -90,7 +90,7 @@ export async function POST(request: Request) {
   const [mailed, saved] = await Promise.all([
     sendEmail({
       to: d.email,
-      replyTo: 'info@veloxisglobal.com',
+      replyTo: 'hello@veloxisglobal.com',
       subject: `Your Google Business Profile Score: ${result.score}/100 for ${bizName}`,
       html: `
         <p>Hi ${escapeHtml(firstName)},</p>
@@ -100,7 +100,7 @@ export async function POST(request: Request) {
         <p>The PDF has every answer, the NAP check, and for each item to fix: why it matters with Google’s own help page, click-by-click steps and a ready AI prompt.</p>
         <p>Free tools that help: <a href="https://www.veloxisglobal.com/tools/google-review-link">Google Review Link and QR</a> · <a href="https://www.veloxisglobal.com/tools/review-reply-writer">Review Reply Writer</a></p>
         <p>Want this done for you every month? Book a free marketing audit call: <a href="https://cal.com/veloxisglobal/free-marketing-audit-call">cal.com/veloxisglobal/free-marketing-audit-call</a>, ask for a <a href="https://www.veloxisglobal.com/free-audit">free audit</a>, or reply to this email.</p>
-        <p>The Veloxis Global team<br/>WhatsApp: +91 91940 20727 · AI assistant &amp; bookings: +91 81155 12895 · info@veloxisglobal.com</p>`,
+        <p>The Veloxis Global team<br/>WhatsApp: +91 91940 20727 · AI assistant &amp; bookings: +91 81155 12895 · hello@veloxisglobal.com</p>`,
       attachments: [{ filename: `google-business-profile-score-${slug || 'report'}.pdf`, content: pdf, contentType: 'application/pdf' }],
     }),
     insertRow('tool_reports', {
@@ -118,7 +118,7 @@ export async function POST(request: Request) {
 
   after(() =>
     sendEmail({
-      to: process.env.NOTIFICATION_EMAIL || process.env.SMTP_USER || 'info@veloxisglobal.com',
+      to: process.env.NOTIFICATION_EMAIL || process.env.SMTP_USER || 'hello@veloxisglobal.com',
       subject: `New tool lead: ${d.name} (GBP Score ${result.score}/100: ${type || 'business'}, ${profile.city || 'city not given'})`,
       html: `<h2>New ${TOOL_NAME} report request</h2>
         <p><strong>Name:</strong> ${escapeHtml(d.name)}<br/><strong>Email:</strong> ${escapeHtml(d.email)}<br/><strong>Phone:</strong> ${escapeHtml(d.mobile || 'not given')}<br/><strong>Website:</strong> ${escapeHtml(profile.website || 'not given')}</p>

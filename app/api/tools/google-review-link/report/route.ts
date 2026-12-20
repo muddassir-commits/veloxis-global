@@ -104,7 +104,7 @@ export async function POST(request: Request) {
   const [mailed, saved] = await Promise.all([
     sendEmail({
       to: d.email,
-      replyTo: 'info@veloxisglobal.com',
+      replyTo: 'hello@veloxisglobal.com',
       subject: `Your Google review kit${profile.businessName ? ` for ${profile.businessName}` : ''}`,
       html: `
         <p>Hi ${escapeHtml(firstName)},</p>
@@ -120,7 +120,7 @@ export async function POST(request: Request) {
         <p>Source: <a href="${OFFICIAL.policy}">Google Maps fake engagement policy</a> · <a href="${OFFICIAL.getReviews}">Create a Google link or QR code to request reviews</a></p>
         ${fixHtml}
         <p style="margin-top:24px">Want this done for you every month? Book a free call with our team: <a href="https://cal.com/veloxisglobal/free-marketing-audit-call">cal.com/veloxisglobal/free-marketing-audit-call</a>, or reply to this email.</p>
-        <p>The Veloxis Global team<br/>WhatsApp: +91 91940 20727 · AI assistant &amp; bookings: +91 81155 12895 · info@veloxisglobal.com</p>`,
+        <p>The Veloxis Global team<br/>WhatsApp: +91 91940 20727 · AI assistant &amp; bookings: +91 81155 12895 · hello@veloxisglobal.com</p>`,
       attachments: [
         { filename: `google-review-qr-${slug}.png`, content: png, contentType: 'image/png' },
         { filename: `google-review-qr-${slug}.svg`, content: Buffer.from(svg, 'utf8'), contentType: 'image/svg+xml' },
@@ -141,7 +141,7 @@ export async function POST(request: Request) {
 
   after(() =>
     sendEmail({
-      to: process.env.NOTIFICATION_EMAIL || process.env.SMTP_USER || 'info@veloxisglobal.com',
+      to: process.env.NOTIFICATION_EMAIL || process.env.SMTP_USER || 'hello@veloxisglobal.com',
       subject: `New tool lead: ${d.name} (Google Review Link${profile.businessName ? `: ${profile.businessName}` : ''})`,
       html: `<h2>New ${TOOL_NAME} kit request</h2>
         <p><strong>Name:</strong> ${escapeHtml(d.name)}<br/><strong>Email:</strong> ${escapeHtml(d.email)}<br/><strong>Phone:</strong> ${escapeHtml(d.phone || 'not given')}<br/><strong>Website:</strong> ${escapeHtml(website || 'not given')}</p>
