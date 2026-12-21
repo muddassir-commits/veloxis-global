@@ -9,7 +9,7 @@ import { ToolError } from '../../../../../lib/tools/safeFetch';
 import { NOINDEX_HEADERS, verifyCaptcha, withinBurst, withinToolQuota } from '../../../../../lib/tools/guard';
 
 // "Email me the full plan (PDF)": rebuilds the plan on the server from the inputs (the browser's copy is never
-// trusted), emails the PDF and saves the visitor as a CRM lead (tool_reports -> trigger -> crm_leads, source "tools").
+// trusted), emails the PDF and saves the visitor as a CRM lead (tool_reports + a copy to HQ via lib/db.ts).
 export const maxDuration = 60;
 
 const schema = z.object({

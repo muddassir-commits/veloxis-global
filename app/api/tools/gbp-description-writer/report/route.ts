@@ -12,7 +12,7 @@ import { NOINDEX_HEADERS, verifyCaptcha, withinBurst, withinToolQuota } from '..
 
 // "Email me my description kit": the browser sends the lists and settings the visitor typed. The descriptions,
 // services, category ideas, checks and the Fix Kit are rebuilt here from our own templates, and every
-// visitor-supplied text is escaped. The CRM row (tool_reports -> trigger -> crm_leads, source "tools") keeps only
+// visitor-supplied text is escaped. The CRM row (tool_reports + a copy to HQ via lib/db.ts) keeps only
 // counts and the business type.
 export const maxDuration = 30;
 

@@ -10,7 +10,7 @@ import { NOINDEX_HEADERS, verifyCaptcha, withinBurst, withinToolQuota } from '..
 
 // "Email me the full report (PDF)": re-runs the check on the server (the browser's copy is never
 // trusted, so nobody can make us email their own text), emails the PDF, and saves the visitor as a
-// CRM lead (tool_reports -> trigger crm_from_tool_report -> crm_leads, source "tools").
+// CRM lead (tool_reports + a copy to HQ via lib/db.ts).
 export const maxDuration = 60;
 
 const schema = z.object({

@@ -12,7 +12,7 @@ import { NOINDEX_HEADERS, verifyCaptcha, withinBurst, withinToolQuota } from '..
 
 // "Email me my keyword kit": the browser sends the lists and settings the visitor typed. The keywords, the Fix Kit
 // and all text are rebuilt here from our own templates, and every visitor-supplied text is escaped. The CRM row
-// (tool_reports -> trigger -> crm_leads, source "tools") keeps only counts and the business type.
+// (tool_reports + a copy to HQ via lib/db.ts) keeps only counts and the business type.
 export const maxDuration = 30;
 
 const schema = z.object({

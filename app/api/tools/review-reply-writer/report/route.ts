@@ -9,7 +9,7 @@ import { NOINDEX_HEADERS, verifyCaptcha, withinBurst, withinToolQuota } from '..
 
 // "Email me my replies": the browser sends the reviews the visitor pasted (the page says so), the settings and the
 // business details. Replies and the Fix Kit are rebuilt here from our own templates, and every visitor-supplied
-// text is escaped. The CRM row (tool_reports -> trigger -> crm_leads, source "tools") keeps only counts, never
+// text is escaped. The CRM row (tool_reports + a copy to HQ via lib/db.ts) keeps only counts, never
 // the review text.
 export const maxDuration = 30;
 
