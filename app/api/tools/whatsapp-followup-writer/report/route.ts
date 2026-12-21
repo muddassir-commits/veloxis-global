@@ -13,7 +13,7 @@ import { NOINDEX_HEADERS, verifyCaptcha, withinBurst, withinToolQuota } from '..
 
 // "Email me the full report": the server rebuilds every message itself from the inputs (so nobody can make us email
 // arbitrary text), rebuilds the quick replies and Fix Kit from our own templates, and saves the visitor as a CRM lead
-// (tool_reports -> trigger -> crm_leads, source "tools"). Nothing is fetched from any link.
+// (tool_reports + a copy to HQ via lib/db.ts). Nothing is fetched from any link.
 export const maxDuration = 30;
 
 const schema = z.object({

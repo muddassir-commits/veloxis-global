@@ -10,7 +10,7 @@ import { NOINDEX_HEADERS, verifyCaptcha, withinBurst, withinToolQuota } from '..
 // "Email me the report": the lead list itself never reaches this server. The browser sends only the summary
 // counts (how many leads, how many per problem) plus the visitor's business details. The Fix Kit is rebuilt here
 // from our own templates, so the email contains no visitor-supplied text except cleaned business fields.
-// Saves the visitor as a CRM lead (tool_reports -> trigger crm_from_tool_report -> crm_leads, source "tools").
+// Saves the visitor as a CRM lead (tool_reports + a copy to HQ via lib/db.ts).
 export const maxDuration = 30;
 
 const count = z.number().int().min(0).max(100000);

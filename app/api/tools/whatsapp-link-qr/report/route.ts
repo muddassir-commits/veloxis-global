@@ -14,7 +14,7 @@ import { NOINDEX_HEADERS, verifyCaptcha, withinBurst, withinToolQuota } from '..
 
 // "Email me my WhatsApp kit": the server rebuilds the link itself from the number and message (so nobody can make
 // us email an arbitrary link), makes the QR code (PNG + SVG attachments) and rebuilds the snippets and Fix Kit
-// from our own templates. Saves the visitor as a CRM lead (tool_reports -> trigger -> crm_leads, source "tools").
+// from our own templates. Saves the visitor as a CRM lead (tool_reports + a copy to HQ via lib/db.ts).
 // Nothing is fetched from any link.
 export const maxDuration = 30;
 

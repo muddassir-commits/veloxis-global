@@ -8,7 +8,7 @@ import { ToolError } from '../../../../../lib/tools/safeFetch';
 import { NOINDEX_HEADERS, verifyCaptcha, withinBurst, withinToolQuota } from '../../../../../lib/tools/guard';
 
 // "Email me the full list (CSV)": re-runs the search on the server (cached, so cheap), emails every row as a
-// CSV with the OpenStreetMap credit, and saves the visitor as a CRM lead (tool_reports -> crm_leads, source "tools").
+// CSV with the OpenStreetMap credit, and saves the visitor as a CRM lead (tool_reports + a copy to HQ via lib/db.ts).
 export const maxDuration = 60;
 
 const schema = z.object({

@@ -3,6 +3,8 @@
 // so this key can add leads but never read them back.
 
 import { after } from 'next/server';
+import { headers } from 'next/headers';
+import { freeTools } from '@/data/tools';
 import { hqLeadsEnabled, sendLeadToHq } from './hq';
 
 type InsertResult = { ok: true } | { ok: false; duplicate: boolean; error: string };
@@ -31,7 +33,7 @@ export async function insertRow(table: string, row: Record<string, unknown>): Pr
     });
 
     if (res.ok) {
-      if (table === 'tool_reports') copyToolLeadToHq(row);
+      if (table === 'tool_reports') await copyToolLeadToHq(row);
       return { ok: true };
     }
 
@@ -46,10 +48,13 @@ export async function insertRow(table: string, row: Record<string, unknown>): Pr
 }
 
 /** Free-tool report requests are leads too: copy them to HQ after the response, so the visitor never waits. */
-function copyToolLeadToHq(row: Record<string, unknown>) {
+async function copyToolLeadToHq(row: Record<string, unknown>) {
   if (!hqLeadsEnabled()) return;
   const text = (key: string) => (typeof row[key] === 'string' && row[key] ? (row[key] as string) : null);
   const phone = text('phone');
+  const slug = text('tool');
+  const toolName = freeTools.find((t) => t.slug === slug)?.name ?? null;
+  const utm = await utmFromReferer();
   const details = [
     `Free tool report: ${text('tool') ?? 'unknown'}`,
     typeof row.score === 'number' ? `Score: ${row.score}/100` : null,
@@ -64,9 +69,26 @@ function copyToolLeadToHq(row: Record<string, unknown>) {
       email: text('email'),
       phone: phone && `+91${phone}`,
       message: details.filter(Boolean).join('\n').slice(0, 1900),
-      page: `/tools/${text('tool') ?? ''}`,
+      page: `/tools/${slug ?? ''}`,
+      website: text('url'),
+      city: text('city'),
+      tool: slug,
+      tool_name: toolName,
+      ...utm,
     }).then(() => undefined),
   );
+}
+
+/** UTM tags of the tool page the visitor came from (Referer header); empty when there is none. */
+async function utmFromReferer() {
+  try {
+    const ref = (await headers()).get('referer');
+    if (!ref) return {};
+    const p = new URL(ref).searchParams;
+    return { utm_source: p.get('utm_source'), utm_medium: p.get('utm_medium'), utm_campaign: p.get('utm_campaign') };
+  } catch {
+    return {};
+  }
 }
 
 export function escapeHtml(value: string): string {

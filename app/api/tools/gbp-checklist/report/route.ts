@@ -11,7 +11,7 @@ import { NOINDEX_HEADERS, verifyCaptcha, withinBurst, withinToolQuota } from '..
 
 // "Email me the report (PDF)": the browser sends the checklist answers, the business details and the NAP fields.
 // The score, Fix Kit and PDF are rebuilt here from our own templates (the browser's result is never trusted), then
-// emailed, and the visitor is saved as a CRM lead (tool_reports -> trigger -> crm_leads, source "tools").
+// emailed, and the visitor is saved as a CRM lead (tool_reports + a copy to HQ via lib/db.ts).
 export const maxDuration = 60;
 
 const text = (max: number) => z.string().max(max).optional();

@@ -14,7 +14,7 @@ import { NOINDEX_HEADERS, verifyCaptcha, withinBurst, withinToolQuota } from '..
 // "Email me my review kit": the server re-checks the link itself (only official Google review links pass, so
 // nobody can make us email an arbitrary link), makes the QR code (PNG + SVG attachments), and rebuilds the
 // messages and Fix Kit from our own templates. Saves the visitor as a CRM lead
-// (tool_reports -> trigger crm_from_tool_report -> crm_leads, source "tools"). Nothing is fetched from the link.
+// (tool_reports + a copy to HQ via lib/db.ts). Nothing is fetched from the link.
 export const maxDuration = 30;
 
 const schema = z.object({

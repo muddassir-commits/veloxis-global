@@ -11,6 +11,11 @@ export type HqLead = {
   email?: string | null;
   message?: string | null;
   page?: string | null;
+  website?: string | null;
+  city?: string | null;
+  /** Free tools: the address ("website-audit") and the name people see ("Website Audit"). */
+  tool?: string | null;
+  tool_name?: string | null;
   utm_source?: string | null;
   utm_medium?: string | null;
   utm_campaign?: string | null;
