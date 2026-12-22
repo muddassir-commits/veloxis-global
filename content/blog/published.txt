@@ -19,6 +19,7 @@ google-ads-search-terms-report
 google-ads-vs-meta-ads-real-estate-india
 google-business-profile-checklist
 google-merchant-center-suspension-fix
+google-review-qr-code
 google-shopping-ads-india
 how-to-book-real-estate-site-visits
 how-to-generate-real-estate-leads
