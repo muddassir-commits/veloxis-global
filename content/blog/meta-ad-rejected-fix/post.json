@@ -1,0 +1,63 @@
+{
+  "title": "Meta Ad Rejected? Why It Happens and How to Get It Approved",
+  "seoTitle": "Meta Ad Rejected? Reasons and Fixes, Step by Step",
+  "excerpt": "Meta ad rejected? Read the policy in the notice, edit or request a review in Account Quality, and rewrite risky copy for health, beauty and supplement ads.",
+  "date": "2027-01-04",
+  "category": "Paid Ads",
+  "industry": "ecommerce",
+  "service": "paid-ads",
+  "image": "/images/people/blog/meta-ad-rejected-fix-cover.jpg",
+  "imageAlt": "A red stop sign on a post in front of a blurred yellow field and cloudy sky",
+  "inlineImages": [
+    {
+      "src": "/images/people/blog/meta-ad-rejected-fix-1.jpg",
+      "alt": "Two hands holding a smartphone with a blank screen",
+      "beforeHeading": "request-review-steps",
+      "caption": "Keep the rejected ad as it is, then request the review."
+    },
+    {
+      "src": "/images/people/blog/meta-ad-rejected-fix-2.jpg",
+      "alt": "A wooden clipboard with a blank list on white marble beside a pen and a laptop keyboard",
+      "beforeHeading": "prevent-rejections"
+    }
+  ],
+  "about": [
+    { "name": "Facebook", "sameAs": "https://en.wikipedia.org/wiki/Facebook" },
+    { "name": "Online advertising", "sameAs": "https://en.wikipedia.org/wiki/Online_advertising" },
+    { "name": "E-commerce", "sameAs": "https://en.wikipedia.org/wiki/E-commerce" }
+  ],
+  "faqs": [
+    {
+      "question": "Why was my Meta ad rejected?",
+      "answer": "Because Meta's review found a violation of its Advertising Standards, and the notice names the policy. Common causes for online stores are copy that asserts a personal attribute about the viewer, restricted health, beauty or supplement claims, misleading prices or offers, and products or images you have no right to use."
+    },
+    {
+      "question": "How do I request a review of a rejected Meta ad?",
+      "answer": "Leave the ad unedited and undeleted, open Account Quality for the ad account, select the rejected ad and choose the review option. Add a short factual reason if asked, submit once, and wait for the decision. Meta's help article on troubleshooting a rejected ad shows the current buttons."
+    },
+    {
+      "question": "Should I edit a rejected Facebook ad or request a review?",
+      "answer": "Edit it if it plausibly breaks the cited policy, because an edited ad is reviewed again as a new ad. Request a review only when you have read the policy and are confident the ad already complies. Editing before an appeal means Meta is no longer reconsidering the original decision."
+    },
+    {
+      "question": "How long does Meta ad review take?",
+      "answer": "Meta says review is typically completed within 24 hours, though some ads take longer. Edited ads are reviewed again. Submit new creative at least a day before it must go live, and more before a big sale, so one rejection still leaves time for an edit and a re-review."
+    },
+    {
+      "question": "Can I delete a rejected ad and upload it again?",
+      "answer": "It is better not to. Deleting removes the ad you would appeal, and re-uploading near-identical content usually repeats the rejection. Meta says it may restrict advertiser accounts that do not follow its Advertising Standards. Fix the cause, then edit the ad or build a genuinely different one."
+    },
+    {
+      "question": "Why do health and supplement ads get rejected on Meta?",
+      "answer": "They fall under stricter policies. Meta requires ads for weight-loss products, supplements and cosmetic products or procedures to target adults aged 18 or older, restricts outcome claims, and prohibits unsafe substances or supplements as it determines at its sole discretion. Copy that names a condition the viewer has also breaks the personal attributes rule."
+    },
+    {
+      "question": "What is the personal attributes policy on Meta ads?",
+      "answer": "Ads must not contain content that asserts or implies personal attributes, such as health conditions, age or religion. Meta lists \"Do you have diabetes?\" as prohibited. Using \"you\" without a personal attribute is allowed, so rewrite lines so the product, not the viewer, is the subject of the sentence."
+    },
+    {
+      "question": "Does a rejected ad affect my ad account?",
+      "answer": "It can. Meta says ads stay subject to re-review at all times and that it may restrict advertiser accounts that do not follow its Advertising Standards. One rejection is a signal to fix the cause and check similar ads, not a reason to keep launching near-copies of the same creative."
+    }
+  ]
+}

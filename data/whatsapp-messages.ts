@@ -464,6 +464,10 @@ export const BLOG_MESSAGES: Record<string, { ref: string; message: string }> = {
     ref: 'blog-ai-first-tasks',
     message: 'I read your guide on AI automation for small business. I want to automate replies, reminders and review requests without losing the personal touch. Can you help me pick where to start?',
   },
+  'meta-ad-rejected-fix': {
+    ref: 'blog-meta-rejected',
+    message: 'I read your guide on rejected Meta ads. One of my store ads was rejected and I am not sure whether to edit it or request a review. Can you help?',
+  },
   'meta-ads-not-spending': {
     ref: 'blog-meta-not-spending',
     message: 'I read your guide on Meta ads not spending. My ads show active but are hardly spending. Can you help me find what is blocking them?',
