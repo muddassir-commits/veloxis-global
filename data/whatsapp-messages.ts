@@ -608,4 +608,8 @@ export const BLOG_MESSAGES: Record<string, { ref: string; message: string }> = {
     ref: 'blog-google-reviews',
     message: 'I read your guide on getting more Google reviews. I run a local business and want a simple way to ask every customer for a review. Can you help?',
   },
+  'shopify-seo-checklist': {
+    ref: 'blog-shopify-seo',
+    message: 'I read your Shopify SEO checklist. I run an online store and want more organic traffic. Can you check my store and tell me what to fix first?',
+  },
 };
