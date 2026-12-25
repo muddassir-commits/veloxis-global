@@ -1,0 +1,195 @@
+<p><strong>A Shopify SEO checklist comes down to nine jobs: launch the store publicly, verify Google Search Console and submit sitemap.xml, fix titles and descriptions, point internal links to clean product URLs, write original product and collection copy, add complete Product structured data, compress images and apps, set 301 redirects, and review Search Console monthly.</strong></p>
+<p>This guide is for founders and marketers of online stores and D2C brands on Shopify, in India, the US, the UK and beyond, who want organic traffic that does not depend on ad spend. Most Shopify SEO checklists that rank today are long lists of generic tips. This one is ordered by what to do first, gives the exact Shopify admin paths, and separates what Shopify already handles for you from what is left to you. Every rule links to its official source.</p>
+
+<p><em>General information, not legal or financial advice. Shopify's admin and Google's guidance change; the pages below were checked on 25 December 2026. Rankings are never guaranteed, and results take weeks or months.</em></p>
+
+<h2 id="what-shopify-handles">What does Shopify already do for SEO, and what is left to you?</h2>
+<p><strong>Shopify automatically creates your sitemap and uses a simple, readable URL structure, so your work is mostly the content, structure and speed decisions it cannot make for you.</strong> Knowing the split stops you from wasting time on settings that already work.</p>
+<p>Shopify's own help pages say that a store's <a href="https://help.shopify.com/en/manual/promoting-marketing/seo/find-site-map" target="_blank" rel="noopener">sitemap</a> is generated automatically at <code>/sitemap.xml</code>, links to separate sitemaps for products, collections, blogs and pages, and updates as you add content. Its <a href="https://help.shopify.com/en/manual/promoting-marketing/seo/optimize-site" target="_blank" rel="noopener">site structure guide</a> lists a logical category hierarchy and readable URLs as things the platform handles. What it leaves to you is in the table below.</p>
+<table>
+  <thead><tr><th>Handled by Shopify</th><th>Left to you</th></tr></thead>
+  <tbody>
+    <tr><td>Sitemap at /sitemap.xml that updates itself</td><td>Verifying Search Console and submitting the sitemap</td></tr>
+    <tr><td>Readable URL structure</td><td>Choosing clean URL handles and redirecting any you change</td></tr>
+    <tr><td>Editable title and description fields</td><td>Writing a unique title and description for each page</td></tr>
+    <tr><td>Image alt text fields</td><td>Writing useful alt text for product images</td></tr>
+    <tr><td>Theme-level structured data (varies by theme)</td><td>Checking it is complete and not duplicated by an app</td></tr>
+    <tr><td>Hosting</td><td>Keeping the theme light and apps few</td></tr>
+  </tbody>
+</table>
+
+<h2 id="launch-and-index">How do you make sure Google can find your Shopify store?</h2>
+<p><strong>Remove the storefront password, use your own domain as the primary domain, then verify the store in Google Search Console and submit <code>sitemap.xml</code>.</strong> Shopify's <a href="https://help.shopify.com/en/manual/promoting-marketing/seo/troubleshooting-store-not-showing-on-search" target="_blank" rel="noopener">troubleshooting guide</a> says a store in private mode cannot be indexed and a free trial store stays hidden until you choose a plan.</p>
+<ol>
+  <li>In the Shopify admin, open <strong>Online Store</strong> and check that access is public, not password protected.</li>
+  <li>Make sure your custom domain is the <strong>primary domain</strong>. Shopify warns that if the myshopify.com address is still primary, pages point search engines to it instead of your domain.</li>
+  <li>In Google Search Console add a URL prefix property with <code>https://</code>, choose the HTML tag method and paste the meta tag into <code>theme.liquid</code> just below the opening <code>&lt;head&gt;</code> tag, as <a href="https://help.shopify.com/en/manual/promoting-marketing/seo/find-site-map" target="_blank" rel="noopener">Shopify's sitemap guide</a> describes. Click <strong>Verify</strong>.</li>
+  <li>In Search Console go to <strong>Indexing &gt; Sitemaps</strong>, enter <code>sitemap.xml</code> and click <strong>Submit</strong>.</li>
+  <li>Open <code>yourdomain.com/robots.txt</code> and make sure there is no <code>Disallow: /</code> rule. This only happens if someone edited <code>robots.txt.liquid</code>.</li>
+  <li>Search <code>site:yourdomain.com</code> on Google after a few days. New pages need time, and no timeline is guaranteed.</li>
+</ol>
+<p>If you sell to several countries on separate domains, Shopify says each domain has its own sitemap and needs its own verification and submission.</p>
+
+<h2 id="titles-descriptions">How do you write Shopify page titles and meta descriptions?</h2>
+<p><strong>Give every page its own title that starts with what the page is about, and its own description that says why someone should click.</strong> Shopify allows page titles up to 70 characters but suggests about 60 so search engines do not cut them, and recommends descriptions of around 160, according to its <a href="https://help.shopify.com/en/manual/promoting-marketing/seo/adding-keywords" target="_blank" rel="noopener">SEO keywords guide</a>.</p>
+<p>Where to edit them in the admin:</p>
+<ul>
+  <li><strong>Products:</strong> open the product, scroll to the search engine listing preview and edit the page title and description. Collections, pages and blog posts have the same section (on pages it is labelled <strong>Edit website SEO</strong>).</li>
+  <li><strong>Homepage:</strong> <strong>Online Store &gt; Preferences</strong>, in the title and meta description section.</li>
+</ul>
+<p>Google also says that <a href="https://developers.google.com/search/docs/appearance/title-link" target="_blank" rel="noopener">it may rewrite titles</a>, and that there is no fixed length limit; titles are shortened to fit the screen. Its advice is to give every page a title, keep it descriptive and concise, avoid repeating the same words, and make each title distinct. Use this pattern:</p>
+<table>
+  <thead><tr><th>Page type</th><th>Title pattern</th><th>Description should cover</th></tr></thead>
+  <tbody>
+    <tr><td>Product</td><td>Product type + key feature | Brand</td><td>What it is, who it is for, delivery or return reassurance</td></tr>
+    <tr><td>Collection</td><td>What you sell in this group | Brand</td><td>The range, how to choose, what makes your range different</td></tr>
+    <tr><td>Homepage</td><td>What you sell + who for | Brand</td><td>Your clearest one-line offer</td></tr>
+    <tr><td>Blog post</td><td>The question or task the post answers</td><td>What the reader will be able to do</td></tr>
+  </tbody>
+</table>
+<p>Shopify's collection descriptions and titles are often left on the defaults. That is a quick win: open your five most important collections first and rewrite them by hand.</p>
+
+<h2 id="urls-duplicates">How do you fix duplicate product URLs on Shopify?</h2>
+<p><strong>Make your theme link to the clean <code>/products/handle</code> address instead of the longer <code>/collections/name/products/handle</code> address, so internal links and canonical tags agree.</strong> Shopify can show the same product at both addresses, which creates a duplicate-URL signal.</p>
+<p>Patrick Stox's <a href="https://patrickstox.com/technical-seo/platform-seo/ecommerce-platforms/shopify-seo-checklist/" target="_blank" rel="noopener">Shopify SEO checklist</a> explains that the canonical tag usually points to the clean URL, but some themes build product links with a collection filter in the Liquid code, so internal links point to the long version. Google's guidance on <a href="https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls" target="_blank" rel="noopener">consolidating duplicate URLs</a> calls a canonical tag a strong signal, not a command, and says to link internally to the canonical URL and to list one canonical URL per page in the sitemap.</p>
+<ol>
+  <li>Open a collection page on your live store and click a product. Look at the address bar.</li>
+  <li>If the address contains <code>/collections/</code> before <code>/products/</code>, your theme links to the long version.</li>
+  <li>Open <strong>Online Store &gt; Themes &gt; Edit code</strong>, search the product card snippet for a <code>within: collection</code> filter and remove it, or ask a developer to do it. Take a theme copy first.</li>
+  <li>Re-check the same click path on the live store.</li>
+</ol>
+<p>Also remember that the fixed URL prefixes (<code>/products/</code>, <code>/collections/</code>, <code>/pages/</code>, <code>/blogs/</code>) cannot be changed. Only the last part, the handle, is yours. Keep handles short and readable, for example <code>cotton-kurta-men</code>, not a copy of a long marketing title.</p>
+
+<h2 id="product-collection-content">How do you write product and collection copy that ranks?</h2>
+<p><strong>Write original copy that answers what a buyer would ask, put the main search phrase in the title and first lines, and add a short intro and buying guide to each collection page.</strong> Supplier descriptions copied across many stores give search engines no reason to prefer yours.</p>
+<p>Use this order on a product page:</p>
+<ol>
+  <li>A clear title with product type first.</li>
+  <li>A two-line summary of the main benefit.</li>
+  <li>Price, availability and delivery information visible without scrolling.</li>
+  <li>Specifications: material, size, fit or dimensions, care, what is in the box.</li>
+  <li>Answers to common questions, such as sizing, returns and warranty.</li>
+  <li>Photos with descriptive alt text.</li>
+</ol>
+<p>Shopify's own <a href="https://help.shopify.com/en/manual/promoting-marketing/seo/optimizing-store-for-ai" target="_blank" rel="noopener">guidance on optimising a store for AI</a> says the same things: concise product titles, benefit-led summaries, prominent price and availability, detailed specifications, sizing and care details, and descriptive alt text. If extra detail does not suit shoppers, it suggests placing it lower on the page rather than deleting it.</p>
+<p>For collection pages, add two to four sentences at the top describing the range, plus a short buying guide below the products. Link to the best-selling sub-collections from this text. For product images, in the admin open <strong>Products</strong>, open the product, click the image, choose <strong>Edit alt text</strong> and <strong>Save alt text</strong>. Write what is visible, for example "Black cotton kurta on a hanger", not a string of keywords. Our guide to <a href="/blog/product-page-conversion-rate-optimization">product page conversion rate optimization</a> covers how the same page can also sell better.</p>
+
+<h2 id="structured-data">What structured data does a Shopify product page need?</h2>
+<p><strong>A product page needs Product markup with a name, image and offer (price and currency), and ideally SKU, GTIN, brand, availability, shipping and return information.</strong> Google's <a href="https://developers.google.com/search/docs/appearance/structured-data/merchant-listing" target="_blank" rel="noopener">merchant listing documentation</a> lists name, image and offers as required, and price and priceCurrency inside the offer, with a price above zero.</p>
+<p>Recommended properties from the same page include sku, gtin, mpn, brand, description, review, availability, itemCondition, shipping details and a return policy. Google adds that shipping markup needs a delivery time, destination and rate, and return markup needs the country and a return policy category. Google's <a href="https://developers.google.com/search/docs/appearance/structured-data/product" target="_blank" rel="noopener">Product structured data overview</a> also recommends variant markup if you sell variants and a store-wide shipping and return policy under Organization markup.</p>
+<table>
+  <thead><tr><th>Step</th><th>What to do</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td>Copy a product URL into Google's Rich Results Test.</td></tr>
+    <tr><td>2</td><td>Check that Product and Merchant listing items are detected, with no critical errors.</td></tr>
+    <tr><td>3</td><td>Fill missing fields in the Shopify product: SKU, barcode (GTIN), brand (vendor), weight.</td></tr>
+    <tr><td>4</td><td>Check for two sets of Product markup, one from the theme and one from an app. Patrick Stox's checklist notes this can show as "ambiguous data" in Search Console. Keep one.</td></tr>
+    <tr><td>5</td><td>Use the URL Inspection tool in Search Console to confirm Google sees the page, then request a recrawl.</td></tr>
+  </tbody>
+</table>
+<p>Only add review or rating markup for real reviews from real buyers that are shown on the page.</p>
+
+<h2 id="speed-and-apps">How do theme speed and apps affect Shopify SEO?</h2>
+<p><strong>A slow theme and a pile of apps hurt the page experience; Google's "good" targets for real visitors are LCP of 2.5 seconds or less, INP of 200 milliseconds or less and CLS of 0.1 or less, measured at the 75th percentile.</strong> These thresholds come from <a href="https://web.dev/articles/vitals" target="_blank" rel="noopener">web.dev's Core Web Vitals guide</a>, which says to measure mobile and desktop separately.</p>
+<p>Apps are the usual cause on Shopify, because many inject JavaScript into every page. Stox's checklist also notes that uninstalled apps can leave code behind in the theme.</p>
+<ol>
+  <li>List every installed app and write down what it does for revenue. Remove any nobody uses.</li>
+  <li>After uninstalling, open the theme code and search for leftover snippets from that app.</li>
+  <li>Compress product photos before upload and use the right size for the layout.</li>
+  <li>Check mobile first. Most shoppers browse on a phone.</li>
+  <li>Check Google PageSpeed Insights and judge by real-visitor data where available.</li>
+</ol>
+<p>If speed is a bigger project, our <a href="/services/shopify-development">Shopify development</a> work covers theme clean-ups, and our <a href="/blog/shopify-store-conversion-checklist">Shopify conversion checklist</a> has the mobile checks that also help conversion.</p>
+
+<h2 id="site-structure">How should you structure collections and navigation?</h2>
+<p><strong>Group products into collections that match how shoppers search, and keep every important page within three clicks of the homepage.</strong> Shopify's site structure guide says menu titles should describe their contents, link text should match the page title it links to, and each page should appear in a menu and be "no more than 3 clicks away from the home page, wherever possible".</p>
+<ol>
+  <li>Write down the 10 to 15 search phrases buyers use, such as product type, use and audience.</li>
+  <li>Create one collection per main phrase and give each a custom title, description and intro.</li>
+  <li>Add them to the main menu under <strong>Content &gt; Menus</strong>.</li>
+  <li>Link related collections from each other and from relevant product pages.</li>
+  <li>Hide thin or empty collections from search, and delete the ones that will not return.</li>
+</ol>
+<p>Avoid filters that create thousands of near-identical URLs for no reason, and avoid collections with only one product.</p>
+
+<h2 id="redirects">How do you set up 301 redirects on Shopify?</h2>
+<p><strong>In the admin go to Content &gt; Menus, open URL redirects, click Create URL redirect, enter the old path in Redirect from and the new one in Redirect to, then Save.</strong> Use this every time a product, collection or page is removed or its handle changes. These steps follow <a href="https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect" target="_blank" rel="noopener">Shopify's URL redirect guide</a>.</p>
+<ul>
+  <li>For many URLs, use the <strong>Import</strong> button with a CSV. Shopify supplies a sample template, and if a "Redirect from" path already exists the import updates its destination.</li>
+  <li>Redirect to the closest relevant page, not always the homepage.</li>
+  <li>After a migration, map every old URL to a new one before launch and watch for 404 errors in Search Console afterwards.</li>
+  <li>When you change a handle, check that a redirect exists from the old path.</li>
+</ul>
+<p>If you are moving to Shopify from another platform, this step matters more than any other, because every old address that shows an error loses the visits it used to bring.</p>
+
+<h2 id="blog-and-ai-search">How do you use a blog and AI search to bring in more traffic?</h2>
+<p><strong>Publish guides that answer the questions your buyers ask before they purchase, link them to the matching collections and products, and write each answer clearly enough that a search or AI assistant can quote it.</strong> Product pages rarely rank for "how to" and "which one" searches; guides do.</p>
+<ol>
+  <li>List ten questions customers ask on WhatsApp, email or in reviews.</li>
+  <li>Write one post per question. Start with a direct answer in the first paragraph, then the steps.</li>
+  <li>Add a short FAQ and link to the matching products and collections from the text.</li>
+  <li>Use the same product names and facts as on your product pages, so the details agree.</li>
+</ol>
+<p>For measuring which posts bring visitors who buy, tag links with campaign parameters as in our <a href="/blog/utm-parameters-ga4-guide">UTM parameters and GA4 guide</a>.</p>
+
+<h2 id="monthly-review">What should you check in Search Console every month?</h2>
+<p><strong>Check the Performance report for queries and pages, the Pages report for indexing problems, and the Shopping and enhancement reports for product data errors.</strong> Ten minutes a month finds most problems before they cost traffic.</p>
+<table>
+  <thead><tr><th>Check</th><th>What to look for</th><th>Action</th></tr></thead>
+  <tbody>
+    <tr><td>Performance &gt; Queries</td><td>Searches with many impressions but few clicks</td><td>Rewrite the title and description of that page</td></tr>
+    <tr><td>Performance &gt; Pages</td><td>Pages losing clicks compared with the previous period</td><td>Refresh the content, check for new competitors</td></tr>
+    <tr><td>Pages (indexing)</td><td>Important products not indexed, or unexpected noindex</td><td>Inspect the URL and fix the cause</td></tr>
+    <tr><td>Product / merchant listing reports</td><td>Missing price, availability or ambiguous data</td><td>Fix the theme or app markup</td></tr>
+    <tr><td>Sitemaps</td><td>Submitted URLs vs indexed</td><td>Look into big gaps</td></tr>
+  </tbody>
+</table>
+<p>If you also list products in Google Shopping, a suspended account can hide them everywhere; see our guide to <a href="/blog/google-merchant-center-suspension-fix">fixing a Google Merchant Center suspension</a>.</p>
+
+<h2 id="launch-checklist">Shopify SEO checklist: the full list in order</h2>
+<p><strong>Work through these items in order; the first five unlock everything after them.</strong></p>
+<table>
+  <thead><tr><th>#</th><th>Task</th><th>Done when</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td>Store is public, custom domain is primary</td><td>No password page, myshopify address redirects</td></tr>
+    <tr><td>2</td><td>Search Console verified, sitemap.xml submitted</td><td>Sitemap shows "Success"</td></tr>
+    <tr><td>3</td><td>robots.txt checked</td><td>No Disallow: / rule</td></tr>
+    <tr><td>4</td><td>Titles and descriptions written for homepage, collections, products</td><td>No page uses a default or duplicate</td></tr>
+    <tr><td>5</td><td>Internal links use clean /products/ URLs</td><td>Click path from a collection shows the clean URL</td></tr>
+    <tr><td>6</td><td>Original product copy and alt text</td><td>No supplier copy on top products</td></tr>
+    <tr><td>7</td><td>Collection intros and buying guides</td><td>Top collections have custom text</td></tr>
+    <tr><td>8</td><td>Product structured data tested</td><td>Rich Results Test shows no critical errors</td></tr>
+    <tr><td>9</td><td>Unused apps removed, images compressed</td><td>Core Web Vitals in the good range on mobile</td></tr>
+    <tr><td>10</td><td>301 redirects for any removed or renamed URL</td><td>No broken old addresses</td></tr>
+    <tr><td>11</td><td>Blog posts answering buyer questions</td><td>One new guide published a month</td></tr>
+    <tr><td>12</td><td>Monthly Search Console review</td><td>Dated task in the team calendar</td></tr>
+  </tbody>
+</table>
+
+<h2 id="mistakes">What Shopify SEO mistakes are most common?</h2>
+<p><strong>The most common mistakes are leaving default titles, copying supplier descriptions, leaving the store password on, ignoring redirects and installing apps that slow the theme.</strong></p>
+<ul>
+  <li><strong>Forgetting the password page.</strong> A store in private mode cannot be crawled.</li>
+  <li><strong>Editing robots.txt.liquid carelessly.</strong> Shopify allows the edit but Stox's checklist notes it is unsupported and a wrong rule can block crawling.</li>
+  <li><strong>Hand-editing the sitemap.</strong> It cannot be hand-edited; fix the underlying pages instead.</li>
+  <li><strong>Keyword stuffing.</strong> Google advises against repeating the same words in titles.</li>
+  <li><strong>Deleting products without a redirect.</strong> Buyers and Google land on an error page.</li>
+  <li><strong>Judging SEO in a week.</strong> New pages need time to be found and crawled.</li>
+</ul>
+<p>Our free <a href="/tools/website-audit">website audit tool</a> checks several of these basics, and our <a href="/industries/ecommerce">e-commerce and D2C marketing</a> page shows how we work with online stores. If you would rather have someone go through your store with you, ask for a <a href="/free-audit">free audit</a>; our <a href="/services/seo">SEO service</a> covers the technical, content and local pieces.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+  <li><a href="https://help.shopify.com/en/manual/promoting-marketing/seo/find-site-map" target="_blank" rel="noopener">Shopify Help Center: Finding and submitting a sitemap</a></li>
+  <li><a href="https://help.shopify.com/en/manual/promoting-marketing/seo/optimize-site" target="_blank" rel="noopener">Shopify Help Center: Optimizing site structure for search engines</a></li>
+  <li><a href="https://help.shopify.com/en/manual/promoting-marketing/seo/troubleshooting-store-not-showing-on-search" target="_blank" rel="noopener">Shopify Help Center: Troubleshooting a store missing from search results</a></li>
+  <li><a href="https://help.shopify.com/en/manual/promoting-marketing/seo/adding-keywords" target="_blank" rel="noopener">Shopify Help Center: Adding keywords for SEO to your store</a></li>
+  <li><a href="https://help.shopify.com/en/manual/promoting-marketing/seo/optimizing-store-for-ai" target="_blank" rel="noopener">Shopify Help Center: Optimizing your store for AI</a></li>
+  <li><a href="https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect" target="_blank" rel="noopener">Shopify Help Center: URL redirects</a></li>
+  <li><a href="https://developers.google.com/search/docs/appearance/title-link" target="_blank" rel="noopener">Google Search Central: Title links</a></li>
+  <li><a href="https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls" target="_blank" rel="noopener">Google Search Central: Consolidate duplicate URLs</a></li>
+  <li><a href="https://developers.google.com/search/docs/appearance/structured-data/merchant-listing" target="_blank" rel="noopener">Google Search Central: Merchant listing structured data</a></li>
+  <li><a href="https://developers.google.com/search/docs/appearance/structured-data/product" target="_blank" rel="noopener">Google Search Central: Product structured data</a></li>
+  <li><a href="https://web.dev/articles/vitals" target="_blank" rel="noopener">web.dev: Web Vitals</a></li>
+  <li><a href="https://patrickstox.com/technical-seo/platform-seo/ecommerce-platforms/shopify-seo-checklist/" target="_blank" rel="noopener">Patrick Stox: Shopify SEO checklist</a></li>
+</ul>

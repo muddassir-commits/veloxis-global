@@ -1,0 +1,31 @@
+{
+  "title": "Shopify SEO Checklist: What to Fix First to Rank Your Store",
+  "seoTitle": "Shopify SEO Checklist: Fixes in the Order to Do Them",
+  "excerpt": "Shopify SEO checklist with admin paths: sitemap, titles, duplicate URLs, product schema, speed, redirects and a monthly Search Console review.",
+  "date": "2027-01-05",
+  "category": "Guides",
+  "industry": "ecommerce",
+  "service": "seo",
+  "image": "/images/people/blog/shopify-seo-checklist-cover.jpg",
+  "imageAlt": "A small amber glass dropper bottle with a blank label standing on a stone block against a beige wall",
+  "inlineImages": [
+    { "src": "/images/people/blog/shopify-seo-checklist-1.jpg", "alt": "An open lined notebook with a blue pen resting on a worn wooden desk", "beforeHeading": "product-collection-content", "caption": "Write your own product and collection copy; supplier text gives search engines no reason to pick your store." },
+    { "src": "/images/people/blog/shopify-seo-checklist-2.jpg", "alt": "A small gift box wrapped in kraft paper and tied with twine, topped with a wooden tag and dried leaves on a grey wooden table", "beforeHeading": "redirects" }
+  ],
+  "about": [
+    { "name": "Search engine optimization", "sameAs": "https://en.wikipedia.org/wiki/Search_engine_optimization" },
+    { "name": "Shopify", "sameAs": "https://en.wikipedia.org/wiki/Shopify" },
+    { "name": "Google Search Console", "sameAs": "https://en.wikipedia.org/wiki/Google_Search_Console" }
+  ],
+  "faqs": [
+    { "question": "What should be on a Shopify SEO checklist?", "answer": "Make the store public, verify Google Search Console and submit sitemap.xml, write unique titles and descriptions, link to clean product URLs, write original product and collection copy, test Product structured data, keep apps and images light, add 301 redirects for removed URLs, and review Search Console monthly." },
+    { "question": "Is Shopify good for SEO?", "answer": "Shopify handles the basics for you, including an automatically generated sitemap and a readable URL structure. Ranking still depends on your own work: original content, clear titles, clean internal links, a fast theme and good product data. The platform gives a base, not a guaranteed result." },
+    { "question": "How do I submit my Shopify sitemap to Google?", "answer": "Verify your store as a URL prefix property in Google Search Console using the HTML tag method, pasting the tag into theme.liquid below the opening head tag. Then open Indexing, then Sitemaps, enter sitemap.xml and click Submit. Your store must not be in password mode." },
+    { "question": "How long should a Shopify title tag and meta description be?", "answer": "Shopify allows page titles up to 70 characters but suggests about 60 so search engines do not shorten them, and around 160 characters for descriptions. Google says there is no fixed title limit and may rewrite titles, so put the key words first and keep each page's title unique." },
+    { "question": "Why is my Shopify store not showing on Google?", "answer": "Common causes are password or private mode, a free-trial store, a brand-new store that has not been crawled yet, an unsubmitted sitemap, the myshopify.com address still being primary, a robots.txt.liquid rule that blocks crawlers, or a product hidden by a tag or status. Check each in that order." },
+    { "question": "How do I fix duplicate product URLs on Shopify?", "answer": "Shopify can show a product at /products/handle and at a longer /collections/name/products/handle address. Check where collection pages link, and if your theme links to the long version, edit the product card code so it links to the clean URL, matching the canonical tag." },
+    { "question": "What structured data do Shopify product pages need?", "answer": "Google's merchant listing guidance requires Product markup with name, image and an offer containing a price above zero and a currency. Recommended extras include SKU, GTIN, brand, availability, shipping details and return policy. Test pages with Google's Rich Results Test and keep only one source of markup." },
+    { "question": "How do I set up a 301 redirect in Shopify?", "answer": "In the Shopify admin go to Content, then Menus, open URL redirects and click Create URL redirect. Enter the old path under Redirect from, the new path under Redirect to, and save. For many URLs, use Import with a CSV file. Redirect to the closest relevant page." },
+    { "question": "Do Shopify apps hurt SEO?", "answer": "They can, mostly through speed. Many apps add JavaScript to every page, and removed apps can leave code in the theme. Review each app, remove the unused ones, search the theme code for leftovers and check Core Web Vitals on mobile: LCP 2.5 seconds or less, INP 200 milliseconds or less, CLS 0.1 or less." }
+  ]
+}
