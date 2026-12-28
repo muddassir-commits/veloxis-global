@@ -1,0 +1,184 @@
+<p><strong>Set up your ecommerce email flows in this order: a welcome series, an abandoned checkout flow, a post-purchase flow, a browse or cart abandonment flow, then a win-back flow, and add a sunset flow to retire people who never engage. Welcome and abandoned checkout go first because they reach shoppers at their highest intent.</strong></p>
+<p>This guide is for founders and marketers of online stores and D2C brands on Shopify or a similar platform, in India, the US, the UK and beyond, who have a growing email list and no automation yet. It gives the build order, the trigger, timing, filters and message plan for each flow, the one-time deliverability setup, and a launch checklist. Settings are taken from the official Klaviyo and Shopify help pages, linked as we go; where we suggest a starting value that no source gives, we say so.</p>
+<p><em>General information, not legal advice. Platform menus and email rules change; the pages below were checked on 28 December 2026. Your own results will differ, so measure each flow on your own data.</em></p>
+
+<h2 id="what-is-an-email-flow">What is an ecommerce email flow, and how is it different from a campaign?</h2>
+<p><strong>A flow is an automated email (or SMS) sequence that starts when a shopper does something, such as joining your list or starting checkout, while a campaign is a one-off email you send to a list or segment on a date you choose.</strong> You build a flow once and it runs for every shopper who triggers it.</p>
+<p>In Klaviyo, the platform most guides use, flows are triggered by a list, a segment, a date or a metric. Only metric-triggered flows can use event data, which is what lets an abandoned cart email show the exact product the shopper left behind. Klaviyo lists abandoned cart, post-purchase, product review, browse abandonment and winback as the common flows that use <a href="https://help.klaviyo.com/hc/en-us/articles/115002779071" target="_blank" rel="noopener">event variables</a>. Shopify has its own built-in automations under Apps, then Messaging, then Automations, which cover a smaller set. The logic in this guide works in either; the exact menu names differ.</p>
+<p>The reason to build flows before sending more campaigns is simple: a flow answers a moment of intent. A shopper who just subscribed or just left a cart is paying attention now, and a campaign sent next Thursday misses that moment.</p>
+
+<h2 id="which-flows-first">Which email flows should an online store set up first?</h2>
+<p><strong>Start with the welcome series and the abandoned checkout flow, then add post-purchase, browse or cart abandonment, win-back and a sunset flow, in that order.</strong> The first two act on the clearest buying signals; the later ones grow repeat orders and keep your list healthy.</p>
+<p>Published guides from ecommerce agencies broadly agree on this order, although they disagree on exact timings and benchmarks, and most of the revenue-share figures they quote come from vendors rather than neutral studies. We therefore give you build steps, not a promised revenue number. Use the table as your build plan.</p>
+<table>
+  <thead><tr><th>Order</th><th>Flow</th><th>Trigger</th><th>Why in this position</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td>Welcome series</td><td>Joins your list</td><td>Every new subscriber is in it, and it sets the first impression and the sender reputation for later emails</td></tr>
+    <tr><td>2</td><td>Abandoned checkout</td><td>Started Checkout</td><td>The shopper already gave an email and chose products</td></tr>
+    <tr><td>3</td><td>Post-purchase</td><td>Placed Order</td><td>Gets the second order and the review, and cuts support questions</td></tr>
+    <tr><td>4</td><td>Cart and browse abandonment</td><td>Added to Cart, Viewed Product</td><td>Catches shoppers who never reached checkout; weaker intent, so keep it short</td></tr>
+    <tr><td>5</td><td>Win-back</td><td>Time since last order</td><td>Reactivates past buyers before they are lost</td></tr>
+    <tr><td>6</td><td>Sunset</td><td>Added to a never-engaged segment</td><td>Protects deliverability by removing people who never respond</td></tr>
+  </tbody>
+</table>
+<p>If you only have a free afternoon, build rows 1 and 2. If your store is on Shopify and you are not ready for a dedicated email platform, turn on Shopify's own abandoned checkout automation first (covered below) and add the rest later.</p>
+
+<h2 id="deliverability-first">What should you set up before the first flow goes live?</h2>
+<p><strong>Authenticate your sending domain with SPF, DKIM and DMARC, include a visible unsubscribe link, and keep complaints low, because a perfect flow does nothing if it lands in spam.</strong> Do this once, before you turn anything on.</p>
+<p>Google's <a href="https://support.google.com/a/answer/81126" target="_blank" rel="noopener">email sender guidelines</a> are written for senders of more than 5,000 messages a day to Gmail addresses, but they describe the standard that every store should meet. They say to set up SPF and DKIM for your domain plus DMARC (the policy can be set to none), use DKIM keys of at least 1024 bits (2048 bits recommended), align the From domain with the SPF or DKIM domain, support one-click unsubscribe on marketing mail with a clearly visible unsubscribe link in the body, and keep the spam rate in Google Postmaster Tools below 0.30%, aiming for under 0.10%.</p>
+<p>Your email platform will give you the DNS records to add at your domain provider. In practice:</p>
+<ol>
+  <li>Use a sending address on your own domain (for example <code>hello@yourstore.com</code>), not a free webmail address.</li>
+  <li>In your email platform, open the domain or sending settings and copy the SPF, DKIM and DMARC records it shows.</li>
+  <li>Add those records at your domain provider, then use the platform's verify button.</li>
+  <li>Send a test to a Gmail address and check that the message shows as authenticated.</li>
+  <li>Add your business name, a working reply-to address and a postal address in the footer. The US <a href="https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business" target="_blank" rel="noopener">CAN-SPAM guide from the FTC</a> requires accurate sender details, an honest subject line, a clear ad disclosure, a valid postal address and an opt-out you honour within 10 business days. It also notes that the penalty can reach $53,088 per separate email in violation (the FTC updates this figure, so check the page).</li>
+</ol>
+<p>Laws differ by country. If you email customers in India, the UK or the EU, check the rules for consent and unsubscribe in those places too.</p>
+
+<h2 id="welcome-series">How do you build a welcome series?</h2>
+<p><strong>Trigger the series when someone joins your list, send three to four short emails over about a week, and use a flow filter so anyone who orders leaves the series at once.</strong> The goal is a first purchase, so each email answers one buying question.</p>
+<p>The filter matters. Klaviyo's abandoned cart guide recommends a profile filter of <em>Placed Order zero times since starting this flow</em>, set under <em>What someone has done (or not done)</em>, and notes that Klaviyo checks profile filters before each message, so buyers also drop out of later messages. The same filter belongs on your welcome series; without it, a customer who bought on day one keeps getting "here is a first-order offer" emails.</p>
+<p>A message plan you can copy and adapt:</p>
+<table>
+  <thead><tr><th>Email</th><th>When (suggested start)</th><th>Job</th><th>Content</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td>Right after signup</td><td>Deliver what you promised</td><td>The offer or guide the form advertised, plus who you are in two lines</td></tr>
+    <tr><td>2</td><td>Day 2</td><td>Show your best sellers</td><td>Three or four products, with one reason to buy each</td></tr>
+    <tr><td>3</td><td>Day 4</td><td>Remove doubt</td><td>Shipping times, returns, how to contact you, real customer reviews you hold</td></tr>
+    <tr><td>4 (optional)</td><td>Day 7</td><td>Gentle last nudge</td><td>A reminder of the offer if you made one, and a link to your bestsellers</td></tr>
+  </tbody>
+</table>
+<p>The timings are our suggested starting points, not a benchmark. Review opens, clicks and orders after a few weeks and adjust.</p>
+<p>Use different content for different sources if you can. A shopper who joined from a product page should see that product in email 2, not a generic list. Do not promise a discount in the signup form unless the first email delivers it.</p>
+
+<h2 id="abandoned-checkout">How do you set up an abandoned checkout flow?</h2>
+<p><strong>Trigger the flow on Started Checkout, wait two to four hours for the first email, send a second email 20 to 48 hours later, and exclude anyone who has placed an order.</strong> These are the settings in Klaviyo's help article on the abandoned cart flow.</p>
+<p>The steps, taken from Klaviyo's <a href="https://help.klaviyo.com/hc/en-us/articles/115002779411" target="_blank" rel="noopener">abandoned cart setup guide</a>:</p>
+<ol>
+  <li>Create a flow triggered by the <strong>Started Checkout</strong> metric.</li>
+  <li>Add a time delay straight after the trigger. Klaviyo says to send the first message 2 to 4 hours after checkout starts (its pre-built flows use 4 hours) and the next 20 to 48 hours later. If your integration syncs data hourly, use a first delay of at least 1 hour and 15 minutes so the event has arrived before the email sends. Use longer delays for big-ticket items.</li>
+  <li>Add the profile filter <em>Placed Order zero times since starting this flow</em> so buyers are skipped.</li>
+  <li>Write two to three messages. Include the dynamic content block that shows each abandoned item's image, title, quantity and price, with a Return to Cart button, and feature only the abandoned products.</li>
+  <li>Keep coupons out of the first email. Klaviyo suggests offering them in the final email, or only to people who have never purchased, using a conditional split.</li>
+  <li>Click <em>Update status</em>, choose <em>Live</em> and save. Turn off any abandoned cart emails in your store platform so shoppers do not get two sets.</li>
+</ol>
+<p>Klaviyo also suggests a second flow triggered by <strong>Added to Cart</strong> for shoppers who never start checkout, with the filter <em>Started Checkout zero times since starting this flow</em> so nobody receives messages from both. For full message copy and examples, see our guide to the <a href="/blog/abandoned-cart-email-sequence">abandoned cart email sequence</a>.</p>
+<h3>Shopify's built-in abandoned checkout emails</h3>
+<p>If you use Shopify's own automation instead, go to Apps, then Messaging, then Automations. In the <em>Abandoned checkout emails by Shopify</em> automation, open the actions icon, choose <em>Edit settings</em>, select <em>Send abandoned checkout emails automatically</em>, set <em>Send to</em> and <em>Send after</em>, and save. Shopify's <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/abandoned-checkouts" target="_blank" rel="noopener">abandoned checkout help page</a> says a checkout counts as abandoned when it stays incomplete for more than ten minutes after the customer has entered an email address. It also lists cases where no email is sent, such as a payment error, an address you do not ship to, or a phone number entered instead of an email. Only Online Store and Buy Button checkouts are eligible, not POS or third-party channels.</p>
+
+<h2 id="post-purchase">How do you build a post-purchase flow?</h2>
+<p><strong>Trigger it on Placed Order, send an order confirmation-style thank you first, then usage help, then a review request after delivery, and only later a reorder or cross-sell email.</strong> The aim is a happy second order, not an immediate upsell.</p>
+<p>Your platform already sends transactional emails (order confirmation, shipping). The post-purchase flow is the marketing layer on top, so do not duplicate those. A sensible message plan:</p>
+<ol>
+  <li><strong>Thank you and what happens next.</strong> A short, human note shortly after the order with delivery expectations and a support address.</li>
+  <li><strong>How to use it.</strong> A few days after the order, send care or usage tips, a size or setup guide, or a short video. This reduces returns and support messages.</li>
+  <li><strong>Review request.</strong> Send it after the product should have arrived, not at purchase. Ask one simple question and link to your review page.</li>
+  <li><strong>Related products.</strong> Suggest items that go with what they bought, not your whole catalogue.</li>
+  <li><strong>Reorder reminder (consumables only).</strong> Time it to how long the product usually lasts, which you know from your own sales data.</li>
+</ol>
+<p>Personalise each email with the order's product names and images using event data. Klaviyo's <a href="https://help.klaviyo.com/hc/en-us/articles/115002779071" target="_blank" rel="noopener">event variables guide</a> explains that the variables are case-sensitive, that array items start at 0 (so the first item in a Shopify order is <code>line_items.0</code>), and that email can loop through all items in an order. Always send a test using a real order before going live.</p>
+<p>For ideas beyond the inbox, see our guide on <a href="/blog/d2c-customer-retention">D2C customer retention</a>.</p>
+
+<h2 id="browse-abandonment">Do you need browse and cart abandonment flows?</h2>
+<p><strong>Yes, but add them after the first three flows and keep them to one or two emails, because a shopper who only looked at a product has shown far weaker intent than one who started checkout.</strong> Send them only to people you can already email.</p>
+<p>Browse abandonment fires when a known subscriber views a product and leaves without adding it to the cart. It only works for people whose email you have captured, which means signed-in customers and subscribers who clicked through from an email. A practical set-up:</p>
+<ul>
+  <li>Trigger: <em>Viewed Product</em> (browse) or <em>Added to Cart</em> (cart).</li>
+  <li>Filters: not started checkout since starting the flow, not placed an order since starting the flow, and not in another abandonment flow.</li>
+  <li>Message: show the product they viewed with one benefit, one proof point you can really back up, and a link back. No discount.</li>
+  <li>Frequency cap: do not let a shopper re-enter the flow for several days, so a person browsing daily is not emailed daily. Klaviyo supports a "Has not been in this flow" filter for a set period for this.</li>
+</ul>
+<p>If your store gets little traffic, skip browse abandonment until the first three flows are working. It is the easiest flow to over-send.</p>
+
+<h2 id="win-back">How do you set up a win-back flow?</h2>
+<p><strong>Trigger it when a past customer has not ordered for longer than your normal reorder gap, send two or three emails, and exclude anyone who orders or has become inactive on email.</strong> The gap comes from your own order history, not a generic number.</p>
+<p>To find your gap, open your order data and look at how long customers usually take to place a second order. If most second orders arrive within, say, a month, a win-back trigger at two to three times that gap is a sensible starting point (a rule of thumb from us, not a published benchmark). A store selling items people buy once a year should wait far longer than one selling a monthly refill.</p>
+<table>
+  <thead><tr><th>Email</th><th>Angle</th><th>What to include</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td>We have missed you</td><td>What is new or restocked, with products matched to what they bought before</td></tr>
+    <tr><td>2</td><td>Help and reassurance</td><td>A question about whether anything went wrong, a link to support, answers to common objections</td></tr>
+    <tr><td>3</td><td>Final reason to return</td><td>An incentive if you offer one, with a clear end date you will actually keep</td></tr>
+  </tbody>
+</table>
+<p>Use the <em>Placed Order zero times since starting this flow</em> filter again. Anyone who opens nothing across the win-back should flow into your sunset process rather than staying on your list forever.</p>
+
+<h2 id="sunset-flow">What is a sunset flow and why does a store need one?</h2>
+<p><strong>A sunset flow sends one to three emails to subscribers who have never engaged, asks them to stay or go, and then suppresses the ones who do not respond, which protects your sender reputation.</strong> It rarely shows up as revenue, so it is built last.</p>
+<p>Klaviyo's <a href="https://help.klaviyo.com/hc/en-us/articles/360017518492" target="_blank" rel="noopener">sunset flow guide</a> defines its recommended segment with these conditions joined by AND: the profile can receive email marketing, was created at least 180 days ago, received at least 5 emails in the last 72 weeks, and has zero email opens, clicks, site activity, product views, checkouts started and orders over all time. Then:</p>
+<ol>
+  <li>Create the flow from the <em>sunset unengaged subscribers</em> template or build it manually, with the trigger <em>Added to segment</em> and your sunset segment.</li>
+  <li>Add the filters <em>Opened Email zero times since starting the flow</em> and <em>Clicked Email zero times since starting the flow</em>.</li>
+  <li>Add one to three emails that ask people to unsubscribe if they are no longer interested. Klaviyo says to limit the flow to no more than three.</li>
+  <li>Add a grace period after the last email: about 3 days if you send daily, 7 to 10 days if you send less often.</li>
+  <li>Add an update-property action that sets a Boolean property named <em>Unengaged</em> to True.</li>
+  <li>Set the flow live. Then create a segment where Unengaged is true and use <em>Suppress current members</em>. The flow does not suppress anyone by itself.</li>
+</ol>
+<p>Removing people who never engage means smaller sends but cleaner engagement figures, and the Google guidance above ties your spam rate to how many unwanted messages you send. Review the thresholds against your own list size before you suppress anyone.</p>
+
+<h2 id="build-order-timeline">What is a realistic build order for the first two weeks?</h2>
+<p><strong>Week one: email authentication, welcome series and abandoned checkout. Week two: post-purchase, then cart abandonment. Win-back and sunset come after you have a few weeks of data.</strong> Building in this order puts the highest-intent flows live first and lets you fix problems before adding more.</p>
+<table>
+  <thead><tr><th>When</th><th>Task</th><th>Done when</th></tr></thead>
+  <tbody>
+    <tr><td>Day 1</td><td>Domain authentication and footer details</td><td>A test email shows authenticated and has an unsubscribe link</td></tr>
+    <tr><td>Day 2</td><td>Signup form and list connected</td><td>A test signup enters the welcome flow</td></tr>
+    <tr><td>Days 3 to 4</td><td>Welcome series live</td><td>A test order removes you from the series</td></tr>
+    <tr><td>Days 5 to 7</td><td>Abandoned checkout live, platform duplicate switched off</td><td>A test checkout produces one email with the right products</td></tr>
+    <tr><td>Week 2</td><td>Post-purchase and cart abandonment</td><td>Real order data fills the product blocks correctly</td></tr>
+    <tr><td>Week 4 onward</td><td>Win-back, then sunset</td><td>Gap and engagement thresholds set from your own data</td></tr>
+  </tbody>
+</table>
+<p>Test every flow with a real test shopper before turning it on: sign up, abandon a checkout, place an order and confirm the right emails fire, that buyers exit, and that no shopper gets two flows at once. Our <a href="/blog/shopify-store-conversion-checklist">Shopify store conversion checklist</a> covers the store-side fixes that make the clicks from these emails convert.</p>
+
+<h2 id="measure-flows">How do you measure whether your email flows work?</h2>
+<p><strong>Judge each flow by orders it produces and by how much it adds on top of what shoppers would have bought anyway, not by opens alone.</strong> Open rates are unreliable because email apps can load images automatically.</p>
+<p>Track these for each flow, per message:</p>
+<ul>
+  <li>Placed orders and revenue attributed to the flow, compared over the same period before launch.</li>
+  <li>Click rate and unsubscribe rate per message, to find the weak email.</li>
+  <li>Spam complaint rate, checked in Google Postmaster Tools against the 0.10% and 0.30% lines mentioned above.</li>
+  <li>The share of recipients who bought through another channel after receiving the email, so you do not over-credit the flow.</li>
+</ul>
+<p>Change one thing at a time (subject line, delay, offer) and let each test run long enough to collect a meaningful number of orders. If your store is small, test the biggest levers first: the first-email delay in abandoned checkout and whether to include an incentive in the last email. Treat any benchmark from another store as a starting hypothesis, not a target.</p>
+
+<h2 id="common-mistakes">What are the most common ecommerce email flow mistakes?</h2>
+<p><strong>The usual failures are overlapping flows, no buyer exit filter, discounting in the first message, weak data in product blocks, and skipping authentication.</strong> Each is cheap to prevent.</p>
+<table>
+  <thead><tr><th>Mistake</th><th>What happens</th><th>Fix</th></tr></thead>
+  <tbody>
+    <tr><td>No "Placed Order zero times" filter</td><td>Buyers keep getting "come back and buy" emails</td><td>Add the filter to every flow that aims at a first or repeat purchase</td></tr>
+    <tr><td>Platform and email tool both send abandoned emails</td><td>Shoppers get duplicates</td><td>Switch off the store platform's abandoned emails once yours is live</td></tr>
+    <tr><td>Coupon in the first abandoned email</td><td>You discount buyers who would have bought anyway</td><td>Keep the first email as a reminder; offer an incentive last, or to first-time buyers only</td></tr>
+    <tr><td>Event variables typed wrong</td><td>Blank or wrong product names and images</td><td>Copy variables from the preview, remember they are case-sensitive, test with a real order</td></tr>
+    <tr><td>First delay too short for synced data</td><td>The email sends before the event arrives</td><td>Allow at least 1 hour 15 minutes if your integration syncs hourly</td></tr>
+    <tr><td>Never retiring unengaged subscribers</td><td>Complaints and poor engagement drag down inbox placement</td><td>Run a sunset flow and suppress non-responders</td></tr>
+    <tr><td>No unsubscribe link or sender address</td><td>Legal and deliverability risk</td><td>Use the footer details and one-click unsubscribe described above</td></tr>
+  </tbody>
+</table>
+
+<h2 id="launch-checklist">Email flows launch checklist</h2>
+<p><strong>Tick every line before you turn a flow live; most mistakes show up in a ten-minute test.</strong></p>
+<ul>
+  <li>Domain authenticated with SPF, DKIM and DMARC, and a test email shows as authenticated.</li>
+  <li>Sender name, business name, reply-to address and postal address are in the footer; the unsubscribe link works.</li>
+  <li>Welcome series: buyer exit filter on, 3 to 4 emails written, first email delivers the signup promise.</li>
+  <li>Abandoned checkout: trigger is Started Checkout, first delay set (2 to 4 hours), second email 20 to 48 hours later, buyer filter on, platform duplicate off.</li>
+  <li>Post-purchase: thank you, usage help, review request after delivery, related products; no overlap with transactional emails.</li>
+  <li>Cart and browse flows: only subscribers, no discount, re-entry delay set, not stacked with abandoned checkout.</li>
+  <li>Win-back: trigger gap taken from your own reorder data, buyer filter on.</li>
+  <li>Sunset: segment and grace period set, Unengaged property created, suppression done on a schedule.</li>
+  <li>Every flow tested with a real shopper and a real order; product blocks show the correct item, price and image.</li>
+</ul>
+<p>If you want a second pair of eyes on your tracking, flows and store pages, request a free audit at <a href="/free-audit">our free audit page</a>, or run the <a href="/tools/website-audit">free website audit tool</a> to check the store itself. Our <a href="/services/email-whatsapp-marketing">email and WhatsApp marketing</a> service covers setting up and managing these flows, and our <a href="/services/ecommerce-marketing">ecommerce marketing</a> and <a href="/services/shopify-development">Shopify development</a> services cover the rest of the store. See the <a href="/industries/ecommerce">e-commerce page</a> for how we work with online brands. If you are still launching, read the <a href="/blog/d2c-brand-launch-checklist">D2C brand launch checklist</a> first.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+  <li><a href="https://help.klaviyo.com/hc/en-us/articles/115002779411" target="_blank" rel="noopener">Klaviyo Help Center: abandoned cart flow setup</a></li>
+  <li><a href="https://help.klaviyo.com/hc/en-us/articles/360017518492" target="_blank" rel="noopener">Klaviyo Help Center: how to create a sunset flow</a></li>
+  <li><a href="https://help.klaviyo.com/hc/en-us/articles/115002779071" target="_blank" rel="noopener">Klaviyo Help Center: how to use event data to personalize email and SMS flows</a></li>
+  <li><a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/abandoned-checkouts" target="_blank" rel="noopener">Shopify Help Center: abandoned checkouts</a></li>
+  <li><a href="https://support.google.com/a/answer/81126" target="_blank" rel="noopener">Google: email sender guidelines</a></li>
+  <li><a href="https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business" target="_blank" rel="noopener">US Federal Trade Commission: CAN-SPAM Act compliance guide for business</a></li>
+</ul>

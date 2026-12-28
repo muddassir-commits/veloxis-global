@@ -612,4 +612,8 @@ export const BLOG_MESSAGES: Record<string, { ref: string; message: string }> = {
     ref: 'blog-shopify-seo',
     message: 'I read your Shopify SEO checklist. I run an online store and want more organic traffic. Can you check my store and tell me what to fix first?',
   },
+  'ecommerce-email-marketing-flows': {
+    ref: 'blog-ecom-email-flows',
+    message: 'I read your guide on ecommerce email flows. I run an online store and want to set up welcome, abandoned checkout and post-purchase emails. Can you help?',
+  },
 };
