@@ -1,0 +1,76 @@
+{
+  "title": "Ecommerce Email Flows: Which to Set Up First, Step by Step",
+  "seoTitle": "Ecommerce Email Flows: What to Set Up First, in Order",
+  "excerpt": "Ecommerce email flows in build order: welcome, abandoned checkout, post-purchase, win-back and sunset, with triggers, delays, filters and a launch checklist.",
+  "date": "2027-01-06",
+  "category": "Guides",
+  "industry": "ecommerce",
+  "service": "ai-automation",
+  "image": "/images/people/blog/ecommerce-email-marketing-flows-cover.jpg",
+  "imageAlt": "A blue open envelope lying on dark wooden planks",
+  "inlineImages": [
+    {
+      "src": "/images/people/blog/ecommerce-email-marketing-flows-1.jpg",
+      "alt": "An open lined notebook with a black pen on a dark wooden surface",
+      "beforeHeading": "welcome-series",
+      "caption": "Write each email's one job on paper first; flows work when every message has a single purpose."
+    },
+    {
+      "src": "/images/people/blog/ecommerce-email-marketing-flows-2.jpg",
+      "alt": "A black gift box tied with a turquoise ribbon on a dark wooden table",
+      "beforeHeading": "post-purchase"
+    }
+  ],
+  "about": [
+    {
+      "name": "Email marketing",
+      "sameAs": "https://en.wikipedia.org/wiki/Email_marketing"
+    },
+    {
+      "name": "Marketing automation",
+      "sameAs": "https://en.wikipedia.org/wiki/Marketing_automation"
+    },
+    {
+      "name": "Shopping cart abandonment",
+      "sameAs": "https://en.wikipedia.org/wiki/Shopping_cart_abandonment"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which email flows should every online store set up first?",
+      "answer": "Start with a welcome series and an abandoned checkout flow, because both reach shoppers who have already shown interest. Then add post-purchase, cart or browse abandonment, win-back and a sunset flow. Authenticate your sending domain first so the emails reach the inbox rather than spam."
+    },
+    {
+      "question": "How many email flows does an ecommerce store need?",
+      "answer": "Six cover most stores: welcome, abandoned checkout, post-purchase, cart or browse abandonment, win-back and sunset. You do not need all of them on day one. Launch the first two, check they work with a test order, then add one flow at a time as your list and order history grow."
+    },
+    {
+      "question": "How long should you wait before sending an abandoned cart email?",
+      "answer": "Klaviyo's help article says to send the first abandoned cart message 2 to 4 hours after checkout starts and the next 20 to 48 hours later, with longer delays for big-ticket items. If your data syncs hourly, wait at least 1 hour and 15 minutes so the event has arrived."
+    },
+    {
+      "question": "Should the first abandoned cart email include a discount?",
+      "answer": "Klaviyo advises leaving coupons out of the first email and offering them in the final one, or only to people who have never purchased, using a conditional split. A plain reminder with the abandoned products often does the job and avoids discounting shoppers who would have bought anyway."
+    },
+    {
+      "question": "How do I stop customers getting flow emails after they buy?",
+      "answer": "Add the profile filter Placed Order zero times since starting this flow, under What someone has done (or not done). Klaviyo checks profile filters before each message, so a customer who orders leaves the flow even midway. Also switch off duplicate abandoned emails in your store platform."
+    },
+    {
+      "question": "What is a sunset flow in email marketing?",
+      "answer": "A sunset flow emails subscribers who never engage, asks whether they want to stay, and then suppresses those who do not respond. Klaviyo's recommended segment is profiles created at least 180 days ago, sent at least 5 emails in 72 weeks, with no opens, clicks or orders. It protects deliverability."
+    },
+    {
+      "question": "Do I need Klaviyo to run ecommerce email flows?",
+      "answer": "No. Shopify has built-in automations under Apps, then Messaging, then Automations, including abandoned checkout emails. A dedicated tool such as Klaviyo gives more flow types, filters and event data. Start with whatever you can run well, and move later if you need more control."
+    },
+    {
+      "question": "What do I need to set up so flow emails reach the inbox?",
+      "answer": "Authenticate your domain with SPF, DKIM and DMARC, send from an address on your own domain, include a visible unsubscribe link with one-click unsubscribe, and keep your spam rate under 0.30% in Google Postmaster Tools, ideally under 0.10%, as Google's sender guidelines state."
+    },
+    {
+      "question": "How do I know if an email flow is working?",
+      "answer": "Compare orders and revenue attributed to the flow against the period before launch, and look at click, unsubscribe and complaint rates for each message. Do not judge by opens alone, because email apps can load images automatically. Change one setting at a time, such as the first delay, and test it."
+    }
+  ]
+}
