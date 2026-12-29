@@ -69,5 +69,7 @@
       "name": "Real estate development",
       "sameAs": "https://en.wikipedia.org/wiki/Real_estate_development"
     }
-  ]
+  ],
+  "draft": true,
+  "archivedTo": "real-estate-landing-page"
 }

@@ -64,5 +64,7 @@
       "answer": "Time to first reply, leads with no contact after 24 hours, conversion from lead to qualified to site visit to booking by source, cost per site visit and per booking for each campaign, and the reasons leads were closed, so you can fix targeting."
     }
   ],
-  "updated": "2026-11-05"
+  "updated": "2026-11-05",
+  "draft": true,
+  "archivedTo": "real-estate-crm-india"
 }

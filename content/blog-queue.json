@@ -32,7 +32,7 @@
       ],
       "gaps": "Top results are vendor rankings that put their own product first. Missing: a neutral checklist, the exact fields and stages to track, how leads flow from Meta/portals/WhatsApp into the CRM, and DPDP consent.",
       "internalLinks": [
-        "/blog/real-estate-lead-management",
+        "/blog/real-estate-crm-india",
         "/blog/whatsapp-automation-for-real-estate-leads",
         "/blog/real-estate-lead-qualification-questions",
         "/real-estate-lead-system"
@@ -57,7 +57,7 @@
       "gaps": "Most checklists skip Google's own rules (business name, service-area businesses, categories, review incentives) and quote unsourced ranking stats. Ours cites Google's help pages for every rule.",
       "internalLinks": [
         "/local-business",
-        "/blog/real-estate-local-seo-ncr",
+        "/blog/google-business-profile-checklist",
         "/free-audit"
       ],
       "status": "done",
@@ -123,7 +123,7 @@
       "gaps": "Research at write time. Likely gap: practical low-budget steps for a one-office dealer in a tier-2 city (GBP, WhatsApp catalogue, society tie-ups, portal listing quality).",
       "internalLinks": [
         "/blog/how-to-generate-real-estate-leads",
-        "/blog/real-estate-social-media-marketing",
+        "/blog/instagram-reels-marketing",
         "/blog/real-estate-referral-program"
       ],
       "status": "done",
@@ -1451,7 +1451,7 @@
       "gaps": "Research at write time. Original examples only (like the slogans post), RERA number placement.",
       "internalLinks": [
         "/blog/real-estate-slogans-taglines",
-        "/blog/real-estate-social-media-marketing"
+        "/blog/instagram-reels-marketing"
       ],
       "status": "todo"
     },
@@ -1466,8 +1466,8 @@
       "competitors": [],
       "gaps": "Research at write time. Follow-up after the visit, price sheet, objection handling. No invented conversion rates.",
       "internalLinks": [
-        "/blog/how-to-book-real-estate-site-visits",
-        "/blog/real-estate-sales-scripts-india",
+        "/blog/real-estate-lead-qualification-questions",
+        "/blog/real-estate-whatsapp-message-templates",
         "/blog/real-estate-lead-qualification-questions"
       ],
       "status": "todo"
@@ -1484,7 +1484,7 @@
       "gaps": "Research at write time. Neutral questions: who owns the ad account and leads, reporting, RERA checks. No prices, no claims about us we can't prove.",
       "internalLinks": [
         "/real-estate-lead-system",
-        "/blog/real-estate-marketing-plan",
+        "/blog/real-estate-marketing-budget",
         "/blog/real-estate-marketing-budget"
       ],
       "status": "todo"
@@ -1552,7 +1552,7 @@
       "gaps": "Research at write time. Companion to real-estate-crm-india.",
       "internalLinks": [
         "/blog/real-estate-crm-india",
-        "/blog/real-estate-lead-management"
+        "/blog/real-estate-crm-india"
       ],
       "status": "todo"
     },
@@ -1569,7 +1569,7 @@
       "gaps": "Research at write time. Offer wording that stays RERA and ASCI compliant.",
       "internalLinks": [
         "/blog/pre-launch-real-estate-marketing",
-        "/blog/real-estate-marketing-plan"
+        "/blog/real-estate-marketing-budget"
       ],
       "status": "parked",
       "writeFrom": "2027-02-15",

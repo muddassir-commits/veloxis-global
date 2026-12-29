@@ -29,11 +29,7 @@ export const guideTopics: GuideTopic[] = [
       'meta-ads-for-real-estate-india',
       'google-ads-for-real-estate-india',
       'google-ads-vs-meta-ads-real-estate-india',
-      'real-estate-ad-examples',
-      'real-estate-retargeting-ads',
-      'nri-real-estate-marketing',
-      'real-estate-newspaper-ads-vs-digital-ads',
-    ],
+      'real-estate-ad-examples',      'nri-real-estate-marketing',    ],
   },
   {
     id: 'seo',
@@ -41,12 +37,8 @@ export const guideTopics: GuideTopic[] = [
     intro:
       'Search engine optimization (SEO) gets your pages found on Google without paying per click. Local SEO and a verified Google Business Profile decide whether you appear in the map results for searches in your city.',
     slugs: [
-      'real-estate-seo-india',
-      'real-estate-local-seo-ncr',
-      'google-business-profile-checklist',
-      'local-seo-for-dentists',
-      'real-estate-website-examples',
-    ],
+      'real-estate-seo-india',      'google-business-profile-checklist',
+      'local-seo-for-dentists',    ],
   },
   {
     id: 'whatsapp-automation',
@@ -67,7 +59,7 @@ export const guideTopics: GuideTopic[] = [
     title: 'Social media and Reels',
     intro:
       'Organic social media builds trust before a buyer ever fills a form. Short video (Instagram Reels, YouTube Shorts) is now the format that reaches the most people for free.',
-    slugs: ['instagram-reels-marketing', 'real-estate-social-media-marketing', 'real-estate-video-marketing'],
+    slugs: ['instagram-reels-marketing', 'real-estate-video-marketing'],
   },
   {
     id: 'landing-pages-creative',
@@ -103,9 +95,7 @@ export const guideTopics: GuideTopic[] = [
     title: 'Marketing plans, budgets and launches',
     intro:
       'A marketing plan decides who you are selling to, which channels you use, how much you spend and how you will measure it. These guides cover the plan, the budget and how to run a launch from pre-launch to sales.',
-    slugs: [
-      'real-estate-marketing-plan',
-      'real-estate-marketing-budget',
+    slugs: [      'real-estate-marketing-budget',
       'pre-launch-real-estate-marketing',
       'luxury-real-estate-marketing',
       'how-to-sell-plots-online',
@@ -117,12 +107,7 @@ export const guideTopics: GuideTopic[] = [
     title: 'Lead handling, sales and site visits',
     intro:
       'Leads only turn into bookings when someone answers fast, asks the right questions and books the visit. These guides cover lead management, qualification, sales scripts, site visits and referrals.',
-    slugs: [
-      'real-estate-lead-management',
-      'real-estate-lead-qualification-questions',
-      'real-estate-sales-scripts-india',
-      'how-to-book-real-estate-site-visits',
-      'real-estate-referral-program',
+    slugs: [      'real-estate-lead-qualification-questions',      'real-estate-referral-program',
     ],
   },
 ];

@@ -28,6 +28,9 @@ post stays online. Unknown slugs return 404 (`dynamicParams = false`), and `app/
 and `app/blog/[slug]/error.tsx` contain any runtime error inside the blog section.
 
 - `"draft": true` → never published (use while writing).
+- **Archive a post:** `"draft": true` + `"archivedTo": "<live slug>"` → page offline, old URL 301s to that post. Point links
+  in other posts and in `data/` to a live post first (`blog:check` fails on a leftover link in a post). Remove both lines to
+  bring it back. Nine posts were archived on 29 Dec 2026: live 60+ days, 0 clicks, under 60 impressions.
 - Folders starting with `_` (like `_template`) are ignored.
 
 ## Adding a post

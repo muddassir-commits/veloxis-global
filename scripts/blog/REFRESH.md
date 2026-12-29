@@ -1,5 +1,7 @@
 # Weekly "1% better" refresh (for a scheduled Claude cloud agent)
 
+> Since 29 Dec 2026 this is one part of the weekly run in `scripts/seo/WEEKLY.md`. Start there.
+
 Once a week, improve the 2 existing posts with the most to gain in Google, then open ONE pull request.
 Same hard rules as `scripts/blog/WRITER.md` (no invented numbers, never name the founder, no prices of
 ours, never push to main, never merge).

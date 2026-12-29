@@ -458,7 +458,7 @@ export const servicesData: ServiceData[] = [
       { title: 'Real estate', desc: 'Project walkthroughs and buyer education.', href: RE, linkLabel: 'Real estate marketing' },
     ],
     relatedServices: ['paid-ads', 'ecommerce-marketing', 'email-whatsapp-marketing', 'ai-automation'],
-    relatedPosts: ['instagram-reels-marketing', 'ugc-ads-for-d2c', 'real-estate-social-media-marketing', 'real-estate-video-marketing'],
+    relatedPosts: ['instagram-reels-marketing', 'ugc-ads-for-d2c', 'real-estate-video-marketing'],
     cta: 'Get a free social media review',
     faqs: [
       { question: 'Which platforms do you work on?', answer: 'Mainly Instagram and Facebook, with YouTube Shorts and LinkedIn where they suit your audience.' },
@@ -736,7 +736,7 @@ export const servicesData: ServiceData[] = [
     ],
     relatedServices: ['paid-ads', 'seo', 'ai-automation'],
     relatedPlaybook: 'project-landing-page-blueprint',
-    relatedPosts: ['shopify-store-conversion-checklist', 'real-estate-landing-page', 'real-estate-landing-page-conversion-hacks', 'real-estate-website-examples'],
+    relatedPosts: ['shopify-store-conversion-checklist', 'real-estate-landing-page', 'real-estate-landing-page-conversion-hacks'],
     cta: 'Get a free website review',
     faqs: [
       {
