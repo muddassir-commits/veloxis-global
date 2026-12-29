@@ -165,7 +165,7 @@ export const audiences: Record<AudienceData['key'], AudienceData> = {
       { title: 'Registration records that hold up', desc: 'Every lead is logged with the time it arrived and when it was registered with the developer.' },
     ],
     relatedPlaybooks: ['channel-partner-lead-registration', 'whatsapp-lead-response-flow'],
-    relatedPosts: ['channel-partner-in-real-estate', 'how-to-generate-real-estate-leads', 'real-estate-local-seo-ncr', 'whatsapp-automation-for-real-estate-leads'],
+    relatedPosts: ['channel-partner-in-real-estate', 'how-to-generate-real-estate-leads', 'google-business-profile-checklist', 'whatsapp-automation-for-real-estate-leads'],
     faqs: [
       { question: 'Can a channel partner run ads for a developer’s project?', answer: 'Usually yes, if the developer allows it. Many developers set rules on project names, pricing and offers in CP ads. The ads should carry the project’s RERA number and your RERA agent registration number.' },
       { question: 'Do I need to be RERA-registered as an agent?', answer: 'Real estate agents who market or sell RERA-registered projects are generally required to register with the state RERA authority. Most developers also ask for it before onboarding a CP.' },
@@ -294,7 +294,7 @@ export const audiences: Record<AudienceData['key'], AudienceData> = {
       ],
     },
     relatedPlaybooks: ['new-launch-meta-google-ads-plan', 'project-landing-page-blueprint'],
-    relatedPosts: ['real-estate-local-seo-ncr', 'meta-ads-for-real-estate-india', 'rera-number-check', 'how-to-generate-real-estate-leads'],
+    relatedPosts: ['google-business-profile-checklist', 'meta-ads-for-real-estate-india', 'rera-number-check', 'how-to-generate-real-estate-leads'],
     faqs: [
       { question: 'Do you work only with real estate businesses in Lucknow?', answer: 'Real estate is our main focus. In Lucknow we work with developers, builders, brokers and channel partners. Beyond property, we only take on D2C brands and local businesses, nothing else.' },
       { question: 'Do you have an office in Lucknow?', answer: 'No. We are a team based in Noida and work with Lucknow businesses on WhatsApp, email and video calls. Your ads, pages and leads are all set up in accounts you own.' },
@@ -432,7 +432,7 @@ export const audiences: Record<AudienceData['key'], AudienceData> = {
       ],
     },
     relatedPlaybooks: ['new-launch-meta-google-ads-plan', 'channel-partner-lead-registration'],
-    relatedPosts: ['google-ads-vs-meta-ads-real-estate-india', 'channel-partner-in-real-estate', 'what-is-eoi-in-real-estate', 'real-estate-local-seo-ncr'],
+    relatedPosts: ['google-ads-vs-meta-ads-real-estate-india', 'channel-partner-in-real-estate', 'what-is-eoi-in-real-estate', 'google-business-profile-checklist'],
     faqs: [
       { question: 'Do you work only with real estate businesses in Noida?', answer: 'Real estate is our main focus. In Noida and Greater Noida we work with developers, builders, brokers and channel partners. Beyond property, we only take on D2C brands and local businesses, nothing else.' },
       { question: 'Are you based in Noida?', answer: 'Yes. Veloxis Global is a team based in Noida. We don’t have a public walk-in office: we work on WhatsApp, email and video calls, and can meet in person in Noida and Greater Noida. Your ads, pages and leads are all set up in accounts you own.' },

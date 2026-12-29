@@ -4,7 +4,9 @@
 import { loadPosts } from '../../lib/blog.ts';
 import { BLOG_MESSAGES } from '../../data/whatsapp-messages.ts';
 
-const { posts, skipped, drafts, scheduled } = loadPosts();
+const { posts, skipped, drafts: unpublished, scheduled } = loadPosts();
+const archived = unpublished.filter((d) => d.archivedTo);
+const drafts = unpublished.filter((d) => !d.archivedTo);
 
 console.log(`\nPublished posts (${posts.length}), newest first:`);
 for (const p of posts) console.log(`  ✓ ${p.displayDate.padEnd(20)} ${p.slug}`);
@@ -16,6 +18,7 @@ const noIndustry = posts.filter((p) => !p.industry).map((p) => p.slug);
 if (noIndustry.length) console.log(`NOTE: no "industry" set (counts as general): ${noIndustry.join(', ')}`);
 if (scheduled.length) console.log(`
 Scheduled (hidden until their date, IST): ${scheduled.join(', ')}`);
+if (archived.length) console.log(`\nArchived (URL redirects): ${archived.map((d) => `${d.slug} -> ${d.archivedTo}`).join(', ')}`);
 if (drafts.length) {
   console.log(`\nDrafts (not published):`);
   for (const d of drafts) {
@@ -31,6 +34,9 @@ for (const p of posts) {
   for (const m of p.htmlContent.matchAll(/href="\/blog\/([a-z0-9-]+)\/?(?:#[^"]*)?"/g)) {
     if (!live.has(m[1])) badLinks.push(`${p.slug} links to /blog/${m[1]}, which is not live`);
   }
+}
+for (const d of archived) {
+  if (!live.has(d.archivedTo)) badLinks.push(`archived ${d.slug} redirects to /blog/${d.archivedTo}, which is not live`);
 }
 if (badLinks.length) {
   console.log(`\nBROKEN LINKS — live posts linking to posts that are not live yet:`);

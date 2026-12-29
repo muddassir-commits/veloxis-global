@@ -63,5 +63,7 @@
       "answer": "Check the profile's Performance view for calls, chats, direction requests and website clicks. Add UTM parameters to the website link so profile visits show separately in Google Analytics, and record \"Google Maps\" as the source in your CRM or lead sheet, because many profile leads call directly."
     }
   ],
-  "updated": "2026-11-05"
+  "updated": "2026-11-05",
+  "draft": true,
+  "archivedTo": "google-business-profile-checklist"
 }

@@ -1,6 +1,8 @@
 # Auto-merge blog PRs, so the owner never has to merge them by hand.
 # A PR is merged only when ALL of these are true:
-#   - its title starts with "Blog:" and its branch starts with "blog/" (what the daily writer opens)
+#   - its title starts with "Blog:" and its branch with "blog/" (daily writer), or its title starts with
+#     "SEO refresh:" and its branch with "seo/refresh-" (weekly SEO agent, scripts/seo/WEEKLY.md)
+#   - a refresh changes at most 6 posts and deletes, adds or archives none
 #   - it only touches blog files (posts, blog images, photo markers, blog queue, WhatsApp messages)
 #   - npm run blog:check, the TypeScript check and lint all pass
 # Anything else (a code change, a failed check) is left open with a comment for the owner.
@@ -43,7 +45,7 @@ jobs:
           git config user.email "41898900+github-actions[bot]@users.noreply.github.com"
           allowed='^(content/blog/|content/blog-queue\.json$|public/images/people/blog/|public/images/blog/|scripts/images/pixabay-used/|data/whatsapp-messages\.ts$)'
           prs=$(gh pr list --state open --json number,title,headRefName,isDraft,isCrossRepository \
-            --jq '.[] | select((.title|startswith("Blog:")) and (.headRefName|startswith("blog/")) and (.isDraft|not) and (.isCrossRepository|not)) | .number')
+            --jq '.[] | select((((.title|startswith("Blog:")) and (.headRefName|startswith("blog/"))) or ((.title|startswith("SEO refresh:")) and (.headRefName|startswith("seo/refresh-")))) and (.isDraft|not) and (.isCrossRepository|not)) | .number')
           if [ -z "$prs" ]; then echo "No open blog PRs"; exit 0; fi
           for n in $prs; do
             echo "::group::PR #$n"
@@ -55,6 +57,16 @@ jobs:
             fi
             git checkout -q --detach origin/main
             gh pr checkout "$n" --force
+            case "$(gh pr view "$n" --json headRefName --jq .headRefName)" in seo/refresh-*)
+              posts=$(git diff --name-only origin/main...HEAD -- content/blog/ | cut -d/ -f3 | sort -u | wc -l)
+              moved=$(git diff --name-status origin/main...HEAD -- content/blog/ | grep -Ev '^M' || true)
+              hidden=$(git diff origin/main...HEAD -- content/blog/ | grep -E '^\+.*"(draft|archivedTo)"' || true)
+              if [ "$posts" -gt 6 ] || [ -n "$moved" ] || [ -n "$hidden" ]; then
+                echo "Not auto-merged: more than 6 posts, or a post added, deleted or archived"
+                gh pr comment "$n" --body "Auto-merge skipped: a weekly refresh may only edit up to 6 existing posts. The owner must review and merge it." || true
+                echo "::endgroup::"; continue
+              fi ;;
+            esac
             if npm run blog:check && npx tsc --noEmit && npm run lint; then
               gh pr merge "$n" --squash --delete-branch && echo "Merged #$n" || echo "Merge of #$n failed (conflict?)"
             else

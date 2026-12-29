@@ -138,7 +138,7 @@ export default function LeadFinderPage() {
             <p>
               Send one follow-up after a few days and one more a few days later, then stop. Note every reply and every &ldquo;no&rdquo; in your sheet,
               and never contact a business again after it says no. A good follow-up adds something useful rather than &ldquo;just checking in&rdquo;. See our{' '}
-              <Link href="/blog/real-estate-lead-management" className={a}>lead management guide</Link> for how to track it.
+              <Link href="/blog/real-estate-crm-india" className={a}>real estate CRM guide</Link> for how to track it.
             </p>
 
             <h3 className="text-xl font-bold text-slate-900">When a list is not the answer</h3>

@@ -1,3 +1,22 @@
+import { readdirSync, readFileSync } from 'node:fs';
+
+// Archived posts (docs/BLOG.md): "draft": true + "archivedTo": "<live slug>" in post.json takes the page
+// offline and sends its old URL to the closest live post. Remove both lines to bring the post back.
+function archivedPosts() {
+  const dir = 'content/blog';
+  const map = {};
+  for (const d of readdirSync(dir, { withFileTypes: true })) {
+    if (!d.isDirectory() || d.name.startsWith('_')) continue;
+    try {
+      const meta = JSON.parse(readFileSync(`${dir}/${d.name}/post.json`, 'utf8'));
+      if (meta.draft && meta.archivedTo) map[`/blog/${d.name}`] = `/blog/${meta.archivedTo}`;
+    } catch {
+      // A broken post.json is reported by blog:check; it must not stop the build.
+    }
+  }
+  return map;
+}
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
@@ -134,7 +153,7 @@ const nextConfig = {
       '/blog/instagram-reels-funnel-local-brands': '/blog',
       '/blog/meta-performance-max-best-practices': '/blog',
     };
-    return Object.entries(map).map(([source, destination]) => ({
+    return Object.entries({ ...map, ...archivedPosts() }).map(([source, destination]) => ({
       source,
       destination,
       permanent: true,

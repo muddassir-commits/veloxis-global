@@ -82,6 +82,24 @@ async function searchConsole(tok) {
   return s;
 }
 
+// Kept on purpose: holds our 749-website research, which the homepage and llms.txt cite.
+const KEEP = ['real-estate-landing-page-conversion-hacks'];
+// Posts that never found readers: live 60+ days, no click in 16 months of data and under 60 impressions.
+async function deadPosts(tok) {
+  const seen = new Map();
+  for (const r of await search(tok, 480, 3, { dimensions: ['page'] })) {
+    const u = r.keys[0].split('#')[0];
+    const s = seen.get(u) ?? { c: 0, i: 0 };
+    seen.set(u, { c: s.c + r.clicks, i: s.i + r.impressions });
+  }
+  const live = readFileSync('content/blog/published.txt', 'utf8').split('\n').map((x) => x.trim()).filter(Boolean);
+  const dead = live
+    .map((slug) => ({ slug, date: JSON.parse(readFileSync(`content/blog/${slug}/post.json`, 'utf8')).date, ...(seen.get(`${BASE}/blog/${slug}`) ?? { c: 0, i: 0 }) }))
+    .filter((p) => !KEEP.includes(p.slug) && p.date <= day(60) && p.c === 0 && p.i < 60);
+  if (dead.length) action.push(`${dead.length} post(s) could be archived: owner decides`);
+  return dead.length ? dead.map((p) => `  /blog/${p.slug}: live since ${p.date}, 0 clicks, ${p.i} impressions`) : ['None'];
+}
+
 async function indexing(tok, urls) {
   const rows = await pool(urls, 24, async (u) => {
     try {
@@ -164,6 +182,7 @@ const google = (fn) => (tok ? fn() : Promise.reject(new Error(tokError)));
 const jobs = [
   ['Site health', health()],
   ['Google Search Console', google(() => searchConsole(tok))],
+  ['Posts nobody finds (60+ days, 0 clicks, under 60 impressions)', google(() => deadPosts(tok))],
   ['Google index', google(() => indexing(tok, urls))],
   ['Crawl', crawl(urls)],
   ['AI crawlers and llms.txt', aiAccess(urls)],

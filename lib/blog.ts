@@ -67,11 +67,13 @@ const PostMetaSchema = z.object({
   about: z.array(z.object({ name: z.string(), sameAs: z.string().url() })).optional(),
   faqs: z.array(z.object({ question: z.string().min(5), answer: z.string().min(10) })).min(7).max(9),
   draft: z.boolean().optional(),
+  /** Archived post: with "draft": true, its URL redirects (301) to this live post (next.config.mjs). */
+  archivedTo: z.string().regex(/^[a-z0-9-]+$/).optional(),
 });
 
 export type PostMeta = z.infer<typeof PostMetaSchema>;
 
-export interface Post extends Omit<PostMeta, 'draft'> {
+export interface Post extends Omit<PostMeta, 'draft' | 'archivedTo'> {
   slug: string;
   author: string;
   authorPhoto: string;
@@ -88,7 +90,7 @@ export interface LoadResult {
   posts: Post[];
   skipped: { slug: string; problems: string[] }[];
   /** Unpublished drafts, with what is still missing (empty = ready to publish). */
-  drafts: { slug: string; problems: string[] }[];
+  drafts: { slug: string; problems: string[]; archivedTo?: string }[];
   /** Valid posts dated in the future; hidden until their day. */
   scheduled: string[];
 }
@@ -98,7 +100,7 @@ const formatDay = (day: string) =>
   new Date(`${day}T00:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 const stripTags = (html: string) => html.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').trim();
 
-function loadOne(slug: string): { post?: Post; draft?: boolean; problems: string[] } {
+function loadOne(slug: string): { post?: Post; draft?: boolean; archivedTo?: string; problems: string[] } {
   const dir = path.join(BLOG_DIR, slug);
   const problems: string[] = [];
 
@@ -151,9 +153,10 @@ function loadOne(slug: string): { post?: Post; draft?: boolean; problems: string
 
   if (problems.length) return { draft: isDraft, problems };
 
-  const { draft, ...rest } = meta;
+  const { draft, archivedTo, ...rest } = meta;
   return {
     draft: !!draft,
+    archivedTo,
     problems,
     post: {
       ...rest,
@@ -195,9 +198,9 @@ export function loadPosts(): LoadResult {
 
   for (const slug of slugs) {
     try {
-      const { post, draft, problems } = loadOne(slug);
+      const { post, draft, archivedTo, problems } = loadOne(slug);
       if (draft) {
-        result.drafts.push({ slug, problems });
+        result.drafts.push({ slug, problems, archivedTo });
       } else if (!post) {
         result.skipped.push({ slug, problems });
         console.warn(`[blog] skipped "${slug}":\n  - ${problems.join('\n  - ')}`);

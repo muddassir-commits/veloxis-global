@@ -160,7 +160,7 @@ export default function LeadLeakCheckerPage() {
               <Link href="/industries/ecommerce" className={a}>e-commerce brands</Link>,{' '}
               <Link href="/industries/local-business" className={a}>local businesses and clinics</Link> and{' '}
               <Link href="/industries/real-estate" className={a}>real estate</Link>. Lead follow-up matters as much as capture: see{' '}
-              <Link href="/blog/real-estate-lead-management" className={a}>lead management</Link>. More free tools are on the{' '}
+              <Link href="/blog/real-estate-crm-india" className={a}>choosing a real estate CRM</Link>. More free tools are on the{' '}
               <Link href="/tools" className={a}>Free Tools page</Link>.
             </p>
           </article>

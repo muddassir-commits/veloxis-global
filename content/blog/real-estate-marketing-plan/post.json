@@ -68,5 +68,7 @@
       "question": "Does a real estate marketing plan need to cover RERA?",
       "answer": "Yes. Under Section 11 of the RERA Act every ad must carry the project's registration number and the authority's website, some states such as UP have also required a QR code, and every claim must match the approved plans, because Section 12 makes the promoter liable for false statements."
     }
-  ]
+  ],
+  "draft": true,
+  "archivedTo": "real-estate-marketing-budget"
 }
