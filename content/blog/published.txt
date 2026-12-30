@@ -77,5 +77,6 @@ what-to-post-on-google-business-profile
 whatsapp-ai-chatbot-for-business
 whatsapp-automation-for-real-estate-leads
 whatsapp-business-api-for-real-estate
+whatsapp-link-and-qr-code-for-business
 white-label-google-ads-management
 white-label-meta-ads-management
