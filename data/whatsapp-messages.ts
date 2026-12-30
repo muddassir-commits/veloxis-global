@@ -616,4 +616,8 @@ export const BLOG_MESSAGES: Record<string, { ref: string; message: string }> = {
     ref: 'blog-ecom-email-flows',
     message: 'I read your guide on ecommerce email flows. I run an online store and want to set up welcome, abandoned checkout and post-purchase emails. Can you help?',
   },
+  'small-business-website-checklist': {
+    ref: 'blog-website-checklist',
+    message: 'I read your small business website checklist. I want my website to bring more calls and enquiries. Can you help?',
+  },
 };

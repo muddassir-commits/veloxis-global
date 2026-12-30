@@ -1,0 +1,72 @@
+{
+  "title": "Small Business Website Checklist: What Your Site Needs to Get Calls",
+  "seoTitle": "Small Business Website Checklist: What Every Site Needs",
+  "excerpt": "A small business website checklist for local shops and clinics: first screen, call and WhatsApp buttons, pages, trust, speed, SEO basics and tracking.",
+  "date": "2027-01-07",
+  "category": "Landing Pages",
+  "industry": "local-business",
+  "service": "high-converting-landing-pages",
+  "image": "/images/people/blog/small-business-website-checklist-cover.jpg",
+  "imageAlt": "A spiral notebook with a short handwritten to-do list and a pen lying on it",
+  "inlineImages": [
+    {
+      "src": "/images/people/blog/small-business-website-checklist-1.jpg",
+      "alt": "A hand holding a smartphone sideways with a blank white screen",
+      "beforeHeading": "mobile-speed-https",
+      "caption": "Check every page on your own phone, on mobile data."
+    },
+    {
+      "src": "/images/people/blog/small-business-website-checklist-2.jpg",
+      "alt": "A silver OPEN sign hanging on a chain behind a shop window",
+      "beforeHeading": "launch-checklist"
+    }
+  ],
+  "about": [
+    {
+      "name": "Web design",
+      "sameAs": "https://en.wikipedia.org/wiki/Web_design"
+    },
+    {
+      "name": "Local search engine optimization",
+      "sameAs": "https://en.wikipedia.org/wiki/Local_search_engine_optimization"
+    },
+    {
+      "name": "Responsive web design",
+      "sameAs": "https://en.wikipedia.org/wiki/Responsive_web_design"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What should a small business website include?",
+      "answer": "A small business website should include a clear first screen with your service and area, tap-to-call and WhatsApp buttons, one page for each main service, real photos and reviews, accurate contact details, fast mobile pages on HTTPS, basic SEO tags and a way to count enquiries. Keep it short and clear."
+    },
+    {
+      "question": "How many pages does a small business website need?",
+      "answer": "Five is enough to start: Home, one page for each main service, About, Contact, and a page of reviews or your work. Add more only when you have something useful and true to say. A few strong pages beat many thin ones that repeat the same text."
+    },
+    {
+      "question": "Does a small business need a website if it has a Google Business Profile?",
+      "answer": "Yes, in most cases. A profile gives customers your basics, while a website explains each service, shows proof and gives you a place to track enquiries. Google also asks for a website or phone number that represents the business, so keep both accurate and matching."
+    },
+    {
+      "question": "How fast should a small business website load?",
+      "answer": "Google's Core Web Vitals give targets for the 75th percentile of page loads: Largest Contentful Paint of 2.5 seconds or less, Interaction to Next Paint of 200 milliseconds or less and Cumulative Layout Shift of 0.1 or less. Compress images and remove heavy sliders and pop-ups first."
+    },
+    {
+      "question": "Is a mobile-friendly website really necessary?",
+      "answer": "Yes. Google says it uses the mobile version of your content for indexing and ranking, and only content shown on the mobile site is used for indexing. Make sure the mobile pages have the same headings, text, titles and descriptions as the desktop pages, and that buttons are easy to tap."
+    },
+    {
+      "question": "Should I put my phone number on every page?",
+      "answer": "Yes. Put a tap-to-call button near the top of every page and repeat it in the footer, so visitors never hunt for it. Add a WhatsApp button and a short form as alternatives. Test all of them on your own phone, because a wrong number or link loses customers."
+    },
+    {
+      "question": "Does my website need structured data?",
+      "answer": "It is not required, but it helps search engines read your business details. Google's LocalBusiness documentation lists name and address as required properties, with telephone, URL, location and opening hours recommended. Only mark up details that are true and visible on the page, and keep them the same as your Google profile."
+    },
+    {
+      "question": "How do I know if my small business website is working?",
+      "answer": "Count enquiries, not just visits. Record call taps, WhatsApp taps and form submissions as separate events in Google Analytics, check queries in Google Search Console, and ask each new customer how they found you. Review the numbers monthly and fix the weakest page first."
+    }
+  ]
+}
