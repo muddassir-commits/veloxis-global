@@ -1,0 +1,63 @@
+{
+  "title": "How to Scale Meta Ads Budget Without Breaking Results",
+  "seoTitle": "How to Scale Meta Ads Without Resetting Learning",
+  "excerpt": "How to scale Meta ads: raise budget in safe steps, know when an increase resets learning, duplicate winners, and when not to scale, plus a 7-day check.",
+  "date": "2027-01-08",
+  "category": "Paid Ads",
+  "industry": "ecommerce",
+  "service": "paid-ads",
+  "image": "/images/people/blog/scale-meta-ads-budget-cover.jpg",
+  "imageAlt": "A concrete staircase rising towards a dark blue sky",
+  "inlineImages": [
+    {
+      "src": "/images/people/blog/scale-meta-ads-budget-1.jpg",
+      "alt": "Two hands holding a small seedling in a clump of soil in the rain",
+      "beforeHeading": "how-much-should-you-increase-your-meta-ads-budget-at-a-time",
+      "caption": "Grow in small steps and give each one time to settle."
+    },
+    {
+      "src": "/images/people/blog/scale-meta-ads-budget-2.jpg",
+      "alt": "A long warehouse aisle lined with tall shelves of cardboard boxes",
+      "beforeHeading": "when-should-you-not-scale-a-meta-campaign"
+    }
+  ],
+  "about": [
+    { "name": "Facebook", "sameAs": "https://en.wikipedia.org/wiki/Facebook" },
+    { "name": "Online advertising", "sameAs": "https://en.wikipedia.org/wiki/Online_advertising" },
+    { "name": "Direct-to-consumer", "sameAs": "https://en.wikipedia.org/wiki/Direct-to-consumer" }
+  ],
+  "faqs": [
+    {
+      "question": "How much should I increase my Facebook ad budget at a time?",
+      "answer": "Meta publishes no official percentage. Many media buyers use steps of roughly 10 to 20% every few days on ad sets that have left learning, and watch the Last significant edit column to see whether a step counted as significant. That figure is a rule of thumb, so start smaller if results are close to break-even."
+    },
+    {
+      "question": "Does increasing budget reset the learning phase?",
+      "answer": "It can. Meta says changes to budget and bid strategy may count as a significant edit depending on how large they are, and a significant edit restarts learning. Small increases usually do not. Check the Last significant edit column in Ads Manager after each change to see what Meta counted."
+    },
+    {
+      "question": "What is horizontal vs vertical scaling on Meta?",
+      "answer": "Vertical scaling raises the budget on an existing campaign or ad set. Horizontal scaling adds new ad sets, audiences or creatives next to the winner, often by duplicating it. Vertical is simpler; horizontal avoids editing a winner but can split budget so thinly that no ad set gets enough results."
+    },
+    {
+      "question": "When should I not scale a Meta campaign?",
+      "answer": "Do not scale when tracking is incomplete, when the ad set is still in learning or learning limited, when frequency is rising and click-through is falling, when stock or fulfilment cannot keep up, or when profit at the current spend is thin. Extra budget makes each of these problems bigger, so fix them first."
+    },
+    {
+      "question": "How long should I wait between budget increases?",
+      "answer": "Wait until the ad set has had a full week of results after the change, or at least three to four days if it is clearly stable and well above break-even. Meta's daily budget can swing up to 75% above the set amount on some days, so one day of data tells you very little."
+    },
+    {
+      "question": "Should I duplicate an ad set or raise its budget?",
+      "answer": "Raise the budget for small steps on a stable ad set. Duplicate the ad set at a higher budget for a large jump, because the original keeps its learning and the copy starts its own. The two will overlap in the same auction, so keep the stronger one once you can compare results."
+    },
+    {
+      "question": "Why did my results get worse after I scaled?",
+      "answer": "Common reasons are a significant edit that restarted learning, extra spend reaching colder or more saturated audiences, creative fatigue, tracking gaps, or stock and delivery limits. Compare a full week against your before numbers, rule out outside causes, then roll the budget back to the last level that worked."
+    },
+    {
+      "question": "Is it safe to scale Meta ads before a sale or festival?",
+      "answer": "It is safer to step budgets up in the weeks before, so ad sets are stable and out of learning when demand peaks. Sharp increases on the first day of a sale risk restarting learning at the worst time. Use duplication for the peak, prepare fresh creative, and check stock and tracking first."
+    }
+  ]
+}

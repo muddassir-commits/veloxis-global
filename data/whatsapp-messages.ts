@@ -468,6 +468,10 @@ export const BLOG_MESSAGES: Record<string, { ref: string; message: string }> = {
     ref: 'blog-meta-rejected',
     message: 'I read your guide on rejected Meta ads. One of my store ads was rejected and I am not sure whether to edit it or request a review. Can you help?',
   },
+  'scale-meta-ads-budget': {
+    ref: 'blog-scale-meta-ads',
+    message: 'I read your guide on scaling Meta ads. One of my campaigns is profitable and I want to raise the budget without breaking results. Can you help me plan it?',
+  },
   'meta-ads-not-spending': {
     ref: 'blog-meta-not-spending',
     message: 'I read your guide on Meta ads not spending. My ads show active but are hardly spending. Can you help me find what is blocking them?',
